@@ -268,6 +268,22 @@
   }
 </style>
 
+<style>
+/* Lab / Theory badges (F palette) */
+.lab-badge, .theory-badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.04em;
+  padding: 1px 8px; border-radius: 999px; margin-right: 4px; white-space: nowrap; vertical-align: 1px; }
+.lab-badge { color: #cf9bff; background: #ba70ff24; border: 1px solid #ba70ff99; }
+.theory-badge { color: #c8a3ab; background: transparent; border: 1px dashed #ff5c705c; }
+.nuance-list { list-style: none; padding: 0; margin: 0.5rem 0 1.5rem; display: flex; flex-direction: column; gap: 6px; }
+.nuance-list li { background: linear-gradient(180deg, #420c199e, #1a060cc2); border: 1px solid #ff5c7026; border-radius: 10px;
+  padding: 8px 12px; font-size: 13px; line-height: 1.45; color: #f0dfe3; }
+.nuance-list .nuance-sec { color: #c8a3ab; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; margin-right: 6px; }
+.nuance-list a { color: #cf9bff; text-decoration: none; white-space: nowrap; }
+.nuance-list a:hover { color: #ffffff; }
+.nuance-intro { color: #c8a3ab; font-size: 13px; margin: 0 0 0.5rem; }
+[id^="nu-"] { scroll-margin-top: 12px; }
+@media print { .lab-badge, .theory-badge { color: #000; background: none; border: 1px solid #555; } .nuance-list a { display: none; } }
+</style>
 </head>
 <body>
 <header class="guide-head">
@@ -291,6 +307,7 @@
   <a href="#power-crush">Power Crush &amp; Rage</a>
   <a href="#counterplay">Counter Play</a>
   <a href="#stance-check">Stance Check</a>
+  <a href="#nuances">Nuances</a>
   <a href="#sources">Sources</a>
 </nav>
 <script>
@@ -462,7 +479,7 @@ function icons(...notations) {
   <span class="frame-data">,i27 | <span class="blk">-10</span> | Mid, Mid | Heat Engager | Balcony Break</span>
 </div>
 <div class="note"><span class="mono">qcf+2,2</span> ends in a low instead (-18, see Lows)</div>
-<div class="note"><strong>Mike's drill (14 Nov 2026):</strong> −10 punish. Victor: <b>1,2</b></div>
+<div class="note"><span class="lab-badge" id="nu-1">Mike's drill (14 Nov 2026):</span> −10 punish. Victor: <b>1,2</b></div>
 <div class="entry t-low">
   <script>document.write(icons('db1'))</script>
   <span class="frame-data">i14~15 | <span class="blk">-10</span> | High | +9 on CH</span>
@@ -530,7 +547,7 @@ function icons(...notations) {
   <script>document.write(icons('1+2'))</script>
   <span class="frame-data">i13~14 | <span class="blk">-13</span> | Mid | Heat Engager | Balcony Break | Forces crouch on hit</span>
 </div>
-<div class="note"><strong>Mike's drill (14 Nov 2026):</strong> −13 punish. Victor: <b>uf+1,1</b></div>
+<div class="note"><span class="lab-badge" id="nu-2">Mike's drill (14 Nov 2026):</span> −13 punish. Victor: <b>uf+1,1</b></div>
 <div class="entry t-mid">
   <script>document.write(icons('f2'))</script>
   <span class="frame-data">i12 | <span class="blk">-13</span> | High</span>
@@ -624,7 +641,7 @@ function icons(...notations) {
   <span class="frame-data">i19~22 | <span class="blk">-15</span> | Mid | Tornado</span>
 </div>
 <div class="note">Pushback (anti-strat: -15~-12). Not the HBS throw (that's HBS.f+1+2)</div>
-<div class="note"><strong>Mike's drill (14 Nov 2026):</strong> launch or best punish. Victor: <b>df+2</b> (i15) launch</div>
+<div class="note"><span class="lab-badge" id="nu-3">Mike's drill (14 Nov 2026):</span> launch or best punish. Victor: <b>df+2</b> (i15) launch</div>
 <div class="entry t-high">
   <script>document.write(icons('f3+4','1+2'))</script>
   <span class="frame-data">,i50~60 | <span class="blk">-16</span> | Low, Mid (M) | Hip | Interrupt with i31 from 1st block</span>
@@ -653,7 +670,7 @@ function icons(...notations) {
   <span class="frame-data">i19~21 | <span class="blk">-19</span> | Mid</span>
 </div>
 <div class="note">Pushback (anti-strat). Panda's Wavu entry lists no crouch frames (Kuma's does)</div>
-<div class="note"><strong>Mike's drill (14 Nov 2026):</strong> launch or best punish. Victor: <b>df+2</b> launch</div>
+<div class="note"><span class="lab-badge" id="nu-4">Mike's drill (14 Nov 2026):</span> launch or best punish. Victor: <b>df+2</b> launch</div>
 <div class="entry t-high">
   <script>document.write(icons('b3+4'))</script>
   <span class="frame-data">i22~23 | <span class="blk">-28</span> | Mid | Tornado | Alt input ws3+4</span>
@@ -724,7 +741,7 @@ function icons(...notations) {
   <span class="react r-mostly">Mostly reactable</span>
 </div>
 <div class="note">Anti-strat: -15~-12</div>
-<div class="note"><strong>Mike's drill (14 Nov 2026):</strong> block and launch or best punish. Victor: <b>ws1</b></div>
+<div class="note"><span class="lab-badge" id="nu-5">Mike's drill (14 Nov 2026):</span> block and launch or best punish. Victor: <b>ws1</b></div>
 <div class="entry t-high">
   <script>document.write(icons('d3'))</script>
   <span class="frame-data">i20 | <span class="blk">-17</span> | Low (L) | Crouching 4~</span>
@@ -742,7 +759,7 @@ function icons(...notations) {
   <span class="react r-yes">Reactable</span>
 </div>
 <div class="note">Anti-strat: "-18, reactable / 6f fuzzy". Panda's Wavu page has no <span class="mono">c</span> suffix here (Kuma's has -18c)</div>
-<div class="note"><strong>Mike's drill ⚠️ (14 Nov 2026):</strong> react, block and launch. Victor: Crouch-block the low → <b>ws1</b>. <em>Changed: the notes file says −18c (from Kuma's page); Panda's Wavu says −18. You crouch-blocked anyway, so ws1 still fits.</em></div>
+<div class="note"><span class="lab-badge" id="nu-6">Mike's drill ⚠️ (14 Nov 2026):</span> react, block and launch. Victor: Crouch-block the low → <b>ws1</b>. <em>Changed: the notes file says −18c (from Kuma's page); Panda's Wavu says −18. You crouch-blocked anyway, so ws1 still fits.</em></div>
 <div class="entry t-high">
   <script>document.write(icons('ROL.3'))</script>
   <span class="frame-data">i18~26 | <span class="blk">-18</span> | Low | Recovers FUFT</span>
@@ -755,7 +772,7 @@ function icons(...notations) {
   <span class="react r-mostly">Mostly reactable</span>
 </div>
 <div class="note">Hellsweep. In Heat, <span class="mono">db+4,H.1</span> follows on hit only</div>
-<div class="note"><strong>Mike's drill (14 Nov 2026):</strong> block and launch. Victor: <b>ws1</b></div>
+<div class="note"><span class="lab-badge" id="nu-7">Mike's drill (14 Nov 2026):</span> block and launch. Victor: <b>ws1</b></div>
 <div class="entry t-high">
   <script>document.write(icons('f3+4'))</script>
   <span class="frame-data">i28~30 | <span class="blk">-23</span> | Low (L) | Crouching 6~70</span>
@@ -826,7 +843,7 @@ function icons(...notations) {
   <span class="frame-data">i20 | -5 | High, High | Combo from 1st hit with 9F delay | Delay up to 13F</span>
 </div>
 <div class="note">Duck either hit. Anti-strat lists it as duckable</div>
-<div class="note"><strong>Mike's drill (14 Nov 2026):</strong> crouch and launch. Victor: Duck → launch the whiff (<b>ws1</b>)</div>
+<div class="note"><span class="lab-badge" id="nu-8">Mike's drill (14 Nov 2026):</span> crouch and launch. Victor: Duck → launch the whiff (<b>ws1</b>)</div>
 <div class="entry">
   <script>document.write(icons('1','2'))</script>
   <span class="frame-data">,i22~24 | -5 | High, High | Jail from 1st hit | Duckable</span>
@@ -1028,7 +1045,7 @@ function icons(...notations) {
   <script>document.write(icons('HBS.f1+2'))</script>
   <span class="frame-data">i26~27 | <strong>No break</strong> | 30 dmg | Removes recoverable health</span>
 </div>
-<div class="note"><strong>Theory (Ledger):</strong> Wavu marks it th(h) — a high throw — so crouching should beat it, and i26 gives time to see it. Anti-strat: "Has an i26 unbreakable throw from HBS (reactable?)". Wavu: Panda's version has less range and a lower hitbox than Kuma's</div>
+<div class="note"><span class="theory-badge" id="nu-9">Theory (Ledger):</span> Wavu marks it th(h) — a high throw — so crouching should beat it, and i26 gives time to see it. Anti-strat: "Has an i26 unbreakable throw from HBS (reactable?)". Wavu: Panda's version has less range and a lower hitbox than Kuma's</div>
 <div class="entry">
   <script>document.write(icons('H.db1+3'))</script>
   <span class="frame-data">i15 | <strong>No break</strong> | Heat only | 10 dmg</span>
@@ -1185,7 +1202,7 @@ function icons(...notations) {
 <div class="note">The c in u+3+4's +14c is Wavu's mark that you recover crouching. Not tabled: SS.1+2 ("Transition to +12 +3 HBS with D" — Wavu doesn't say which number is block and which is hit), f,f,F+1+2~D (no HBS advantage stated on Wavu; anti-strat says +3), and the Heat rolls (+1~+6 on block, too small to matter except vs ROL.1+2).</div>
 <div class="note">Summary: in HBS at any listed plus, HBS.1 (i12) and HBS.df+2 (i15) beat a jab; from +7, HBS.d+1+2 does too. After the +13g Heat Smash HBS entry, everything but the throw, HBS.df+1 and HBS.b+1+2 does. From ROL at +5, ROL.1+2 beats a jab and ROL.1 trades; at +8 only ROL.4 is jab-able. In SIT after u+3+4 or the wake-up punch, SIT.1 and SIT.2 can't be jabbed; SIT.3+4 can at +12 and +14.</div>
 
-<div class="sources" id="sources">
+<section id="nuances"><h2 id="nuances-h"><span>Defensive Nuances</span><a class="to-top" href="#top">↑ Return to Top</a></h2><p class="nuance-intro">Every Lab (Mike) and Theory (Ledger) note in this guide, in page order. Each link jumps to the note in place.</p><ul class="nuance-list"><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov 2026): −10 punish. Victor: 1,2 <a href="#nu-1">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov 2026): −13 punish. Victor: uf+1,1 <a href="#nu-2">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov 2026): launch or best punish. Victor: df+2 (i15) launch <a href="#nu-3">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov 2026): launch or best punish. Victor: df+2 launch <a href="#nu-4">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Low Block Punishment</span>Mike's drill (14 Nov 2026): block and launch or best punish. Victor: ws1 <a href="#nu-5">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Low Block Punishment</span>Mike's drill ⚠️ (14 Nov 2026): react, block and launch. Victor: Crouch-block the low → ws1. Changed: the notes file says −18c (from Kuma's page); Panda's Wavu… <a href="#nu-6">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Low Block Punishment</span>Mike's drill (14 Nov 2026): block and launch. Victor: ws1 <a href="#nu-7">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Duck and Launch</span>Mike's drill (14 Nov 2026): crouch and launch. Victor: Duck → launch the whiff (ws1) <a href="#nu-8">Go to note →</a></li><li><span class="theory-badge">Theory</span><span class="nuance-sec">Throws</span>Theory (Ledger): Wavu marks it th(h) — a high throw — so crouching should beat it, and i26 gives time to see it. Anti-strat: "Has an i26 unbreakable throw from… <a href="#nu-9">Go to note →</a></li></ul></section><div class="sources" id="sources">
   <div class="sources-head"><strong>Sources</strong><a class="to-top" href="#top">↑ Return to Top</a></div>
   Frame data from <a href="https://wavu.wiki/t/Panda_movelist">Wavu Wiki — Panda movelist</a> (144 entries) and <a href="https://wavu.wiki/t/Panda_counterplay">Wavu Wiki — Panda counterplay</a> (3 standing punishment buckets, 40 moves, no prose sections), downloaded and parsed with the repo's <span class="mono">scripts/fetch_sources.py</span> on 18 November 2026. <a href="https://tekkendocs.com/t8/panda">TekkenDocs — Panda</a> frame data (132 rows) was parsed by the same script and compared to Wavu: 129 moves matched, <strong>no block-frame disagreements</strong> (the 3 unmatched rows on each side are the left/right/back throws, named differently). The Panda-vs-Kuma differences come from the same script run on <a href="https://wavu.wiki/t/Kuma_movelist">Kuma's Wavu movelist</a>.<br>
   <strong>TekkenDocs anti-strat page</strong> (<a href="https://tekkendocs.com/t8/panda/antistrat">community-written</a>, 9 sections), parsed by the script: used for the Tier 2 Movement default ("SSR"), the charge-move step notes, string notes and the punishment / plus / duckable checklists. Its frame numbers are claims; Wavu wins. Differences found: Heat Smash (page "+7 / +6 ROL", Wavu +9 / +8 ROL, +13g HBS); u3+4 (page +10, Wavu +14c); FUFT d1+2 (page +20, Wavu +17); f+3+4 (page -28, Wavu -23); HBS3+4 (page -12~-7, Wavu -14); HBS d1+2 (page "-9~5 oB", Wavu -3); SIT1 and SIT2 (page -15~-14, Wavu -12); b1 into HBS (page -15, Wavu -13); u1+2 (page "+4 oH, -3 oB", Wavu -8 / -7 HBS on block, +6 / +7 HBS on hit); Heat Engager list (page: 1+2, b1, b1+2, WR1+2, HBS d1+2; Wavu tags: 1+2, b+1+2, qcf+2,1, f,f,F+1+2, HBS.3+4); "10 hit: Low at #4" (no 10-hit string for Panda on Wavu or TekkenDocs); "Low minus: 2,1(-3)" (Wavu has 2,1 as high, mid).<br>

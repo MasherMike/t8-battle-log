@@ -253,6 +253,22 @@
   }
 </style>
 
+<style>
+/* Lab / Theory badges (F palette) */
+.lab-badge, .theory-badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.04em;
+  padding: 1px 8px; border-radius: 999px; margin-right: 4px; white-space: nowrap; vertical-align: 1px; }
+.lab-badge { color: #cf9bff; background: #ba70ff24; border: 1px solid #ba70ff99; }
+.theory-badge { color: #c8a3ab; background: transparent; border: 1px dashed #ff5c705c; }
+.nuance-list { list-style: none; padding: 0; margin: 0.5rem 0 1.5rem; display: flex; flex-direction: column; gap: 6px; }
+.nuance-list li { background: linear-gradient(180deg, #420c199e, #1a060cc2); border: 1px solid #ff5c7026; border-radius: 10px;
+  padding: 8px 12px; font-size: 13px; line-height: 1.45; color: #f0dfe3; }
+.nuance-list .nuance-sec { color: #c8a3ab; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; margin-right: 6px; }
+.nuance-list a { color: #cf9bff; text-decoration: none; white-space: nowrap; }
+.nuance-list a:hover { color: #ffffff; }
+.nuance-intro { color: #c8a3ab; font-size: 13px; margin: 0 0 0.5rem; }
+[id^="nu-"] { scroll-margin-top: 12px; }
+@media print { .lab-badge, .theory-badge { color: #000; background: none; border: 1px solid #555; } .nuance-list a { display: none; } }
+</style>
 </head>
 <body>
 <header class="guide-head">
@@ -892,7 +908,7 @@ function icons(...notations) {
   <script>document.write(icons('DBT.1'))</script>
   <span class="frame-data">High ×6 | i24~28 | <strong>+9</strong> into DES | Jail from 1st attack | 3 chip (12 in Heat)</span>
 </div>
-<div class="note">Her best plus-on-block tool, and it's all high. <strong>Theory (Ledger):</strong> ducking it on read should whiff the whole thing and leave her recovering</div>
+<div class="note">Her best plus-on-block tool, and it's all high. <span class="theory-badge" id="nu-1">Theory (Ledger):</span> ducking it on read should whiff the whole thing and leave her recovering</div>
 <h3>Naked highs — duck on read</h3>
 <div class="entry">
   <script>document.write(icons('4'))</script>
@@ -1317,7 +1333,7 @@ function icons(...notations) {
 <div class="note">Wavu also says ws3 is "actionable after 15 frames" and gives the two-spin CLK.3 an effective start of i32~33? — spinning longer only makes the jab interrupt easier. Wavu's "interrupt with i8" for CLK.3 is one frame tighter than this arithmetic (i9); trust Wavu's note</div>
 <div class="note">Summary: in DES, <span class="mono">DES.f+1</span> (i11 high) trades with the jab at +1 and beats it from +3 up; <span class="mono">DES.1</span> beats it from +4, <span class="mono">DES.f+2</span> from +6. Her slow DES moves (DES.2, DES.d+1, DES.d+2, DES.f+1+2, DES.uf+1+2) stay jab-able even at +9 — but DES.2 has jab evasion and DES.d+1 crouches, so a standing jab may whiff against both. From the Boot stances at +10, only SBT.1+2 and DBT.1 (both highs) are slow enough to jab</div>
 
-<div class="sources">
+<section id="nuances"><h2 id="nuances-h"><span>Defensive Nuances</span></h2><p class="nuance-intro">Every Lab (Mike) and Theory (Ledger) note in this guide, in page order. Each link jumps to the note in place.</p><ul class="nuance-list"><li><span class="theory-badge">Theory</span><span class="nuance-sec">Duck and Launch</span>Theory (Ledger): ducking it on read should whiff the whole thing and leave her recovering <a href="#nu-1">Go to note →</a></li></ul></section><div class="sources">
   <strong>Sources</strong><br>
   Frame data from <a href="https://wavu.wiki/t/Alisa_movelist">Wavu Wiki — Alisa movelist</a> (198 entries) and <a href="https://wavu.wiki/t/Alisa_counterplay">Wavu Wiki — Alisa counterplay</a> (3 standing punishment buckets, no prose sections), downloaded and parsed with the repo's <span class="mono">scripts/fetch_sources.py</span> on 6 November 2026. The script downloaded the <a href="https://tekkendocs.com/t8/alisa">TekkenDocs — Alisa</a> frame-data page but couldn't parse it (the page no longer uses a table); its embedded move data (188 rows) was decoded from that same download and compared to Wavu: 181 moves matched by command and <strong>no block-frame disagreements</strong> were found. TekkenDocs carries the same single step note (2,3,4).<br>
   <strong>TekkenDocs anti-strat page</strong> (<a href="https://tekkendocs.com/t8/alisa/antistrat">community-written</a>), parsed by the script: used for the Movement default (Tier 2), the SWL-vs-chainsaws exception, DES blocking, string notes and the plus/minus checklists. Its frame numbers are treated as claims; Wavu wins where they differ. Differences: f2,1 (page -10, Wavu -12), db4 (-17 vs -14), DBT f2 (-16 vs -12), DES d1 (-12 vs -13), DBT f1 (-11 vs -9), d3 (page "-20~11"; Wavu -10~-1, with -19~-10 only for the FC recovery transition). The page also names "DES ss1" and "WR" moves that aren't separate entries in the parsed Wavu list.<br>

@@ -268,6 +268,22 @@
   }
 </style>
 
+<style>
+/* Lab / Theory badges (F palette) */
+.lab-badge, .theory-badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.04em;
+  padding: 1px 8px; border-radius: 999px; margin-right: 4px; white-space: nowrap; vertical-align: 1px; }
+.lab-badge { color: #cf9bff; background: #ba70ff24; border: 1px solid #ba70ff99; }
+.theory-badge { color: #c8a3ab; background: transparent; border: 1px dashed #ff5c705c; }
+.nuance-list { list-style: none; padding: 0; margin: 0.5rem 0 1.5rem; display: flex; flex-direction: column; gap: 6px; }
+.nuance-list li { background: linear-gradient(180deg, #420c199e, #1a060cc2); border: 1px solid #ff5c7026; border-radius: 10px;
+  padding: 8px 12px; font-size: 13px; line-height: 1.45; color: #f0dfe3; }
+.nuance-list .nuance-sec { color: #c8a3ab; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; margin-right: 6px; }
+.nuance-list a { color: #cf9bff; text-decoration: none; white-space: nowrap; }
+.nuance-list a:hover { color: #ffffff; }
+.nuance-intro { color: #c8a3ab; font-size: 13px; margin: 0 0 0.5rem; }
+[id^="nu-"] { scroll-margin-top: 12px; }
+@media print { .lab-badge, .theory-badge { color: #000; background: none; border: 1px solid #555; } .nuance-list a { display: none; } }
+</style>
 </head>
 <body>
 <header class="guide-head">
@@ -290,6 +306,7 @@
   <a href="#throws">Throws</a>
   <a href="#power-crush">Power Crush &amp; Rage</a>
   <a href="#counterplay">Counter Play</a>
+  <a href="#nuances">Nuances</a>
   <a href="#sources">Sources</a>
 </nav>
 <script>
@@ -762,7 +779,7 @@ function icons(...notations) {
   <script>document.write(icons('SNK.d','u2'))</script>
   <span class="frame-data">Al-Ghul from SNK | High | +6</span>
 </div>
-<div class="callout callout-key"><strong>How to deal with it:</strong> after his −1 to −3 entries, he's in SNK with one high (i12) and slow mids and lows. <strong>Theory (Ledger):</strong> after a −3 entry (<span class="mono">db+2</span> or <span class="mono">f+3</span> into SNK), your i10 jab arrives on your frame 10, before his fastest option <span class="mono">SNK.1</span> can land (his frame 12 + 3 = your frame 15). That only holds if SNK is a standing state that a jab can hit; nothing says whether SNK crouches, so check it in the lab before relying on it. Against −1 entries the margin is one frame; just block. After a <strong>plus</strong> entry (<span class="mono">SNK.1+2</span>, <span class="mono">f+3+4</span>) it's his turn: stand-block, duck if you see Al-Ghul coming.</div>
+<div class="callout callout-key"><strong>How to deal with it:</strong> after his −1 to −3 entries, he's in SNK with one high (i12) and slow mids and lows. <span class="theory-badge" id="nu-1">Theory (Ledger):</span> after a −3 entry (<span class="mono">db+2</span> or <span class="mono">f+3</span> into SNK), your i10 jab arrives on your frame 10, before his fastest option <span class="mono">SNK.1</span> can land (his frame 12 + 3 = your frame 15). That only holds if SNK is a standing state that a jab can hit; nothing says whether SNK crouches, so check it in the lab before relying on it. Against −1 entries the margin is one frame; just block. After a <strong>plus</strong> entry (<span class="mono">SNK.1+2</span>, <span class="mono">f+3+4</span>) it's his turn: stand-block, duck if you see Al-Ghul coming.</div>
 
 <!-- ── HEAT ── -->
 
@@ -858,7 +875,7 @@ function icons(...notations) {
 <h2 id="counterplay"><span>General Counter Play</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <h3 id="practice">Practice priorities (19 Nov 2026)</h3>
 <div class="callout callout-key"><strong>What your battle log says:</strong> ranked as Victor vs Shaheen you're 8–13 across 9 sets. You've won the <strong>first game of only one set</strong> (1–8) and gone 7–5 in the games after it. Against everyone else your game one is 267–206 (56%), so this is about him, not your openers in general. The losses are close: 7 of your 13 were 2–3, and you're 4–7 in deciding rounds. Five of the nine sets were against higher-rated players, and by rating you'd expect about 9.4 wins, so you're only one or two games under par. The leak is game one.<br><br>
-<strong>Theory (Ledger):</strong> the game-one pattern suggests you learn him mid-set, which is what a guide is for. The log records results, not the moves that hit you, and none of your ranked Shaheen games is on video, so these three are the matchup knowledge most likely to win that first game, not a diagnosis.<br><br>
+<span class="theory-badge" id="nu-2">Theory (Ledger):</span> the game-one pattern suggests you learn him mid-set, which is what a guide is for. The log records results, not the moves that hit you, and none of your ranked Shaheen games is on video, so these three are the matchup knowledge most likely to win that first game, not a diagnosis.<br><br>
 <strong>If you only drill three things:</strong><br>
 1. <strong>Punish −13 every time.</strong> Eleven of his moves are exactly −13 (<span class="mono">1,2,4</span>, <span class="mono">4,4</span>, <span class="mono">df+3</span>, <span class="mono">df+4,1,3</span>, <span class="mono">db+4</span>, <span class="mono">uf+4</span>, <span class="mono">uf,n,4</span>, <span class="mono">ws3,3</span>, <span class="mono">SNK.df+1,3</span>, <span class="mono">d+1</span>, <span class="mono">f+2,4</span>). Standing that's your <span class="mono">uf+1,1</span>; crouching after a low it's <span class="mono">ws1+2</span> or <span class="mono">uf+1,1</span>. <span class="mono">ws2</span> at −17 is <span class="mono">b+3,1</span>, and <span class="mono">db+3</span> (−17) and the slide (−23) are a <span class="mono">ws1</span> launch.<br>
 2. <strong>Duck his highs.</strong> Al-Ghul <span class="mono">D*,u+2</span> (+6, a guard break in Heat), the power crush <span class="mono">b+3+4</span>, homing <span class="mono">f+4</span>, and <span class="mono">db+2,1</span>, which Wavu says to duck and launch on reaction. And after blocking any of his lows, stay down: <span class="mono">f+2,4,4</span>, <span class="mono">FC.df+4,1</span> and <span class="mono">db+3,4</span> all end in a high.<br>
@@ -936,7 +953,7 @@ function icons(...notations) {
 </div>
 <div class="note">Parries punches only — check him with kicks or lows if he's fishing for it</div>
 
-<div class="sources" id="sources">
+<section id="nuances"><h2 id="nuances-h"><span>Defensive Nuances</span><a class="to-top" href="#top">↑ Return to Top</a></h2><p class="nuance-intro">Every Lab (Mike) and Theory (Ledger) note in this guide, in page order. Each link jumps to the note in place.</p><ul class="nuance-list"><li><span class="theory-badge">Theory</span><span class="nuance-sec">Stance Counterplay</span>Theory (Ledger): after a −3 entry (db+2 or f+3 into SNK), your i10 jab arrives on your frame 10, before his fastest option SNK.1 can land (his frame 12 + 3 =… <a href="#nu-1">Go to note →</a></li><li><span class="theory-badge">Theory</span><span class="nuance-sec">General Counter Play</span>Theory (Ledger): the game-one pattern suggests you learn him mid-set, which is what a guide is for. The log records results, not the moves that hit you, and… <a href="#nu-2">Go to note →</a></li></ul></section><div class="sources" id="sources">
   <div class="sources-head"><strong>Sources</strong><a class="to-top" href="#top">↑ Return to Top</a></div>
   Punishment buckets from <a href="https://wavu.wiki/t/Shaheen_counterplay">Wavu Wiki — Shaheen counterplay</a> (standing-block tables, read 19 November 2026). Every other frame value, hit level, state, jail, interrupt window, whiff note and SNK cancel from the Wavu Shaheen movelist, read from the copy of its wikitext in the open-source TekkenDocs repository (downloaded from Wavu 18 November 2026), because Wavu itself couldn't be reached directly. Every counterplay value matched that copy.<br>
   <strong>Cross-check:</strong> about 50 rows against <a href="https://tekkendocs.com/t8/shaheen">TekkenDocs — Shaheen</a> frame data, read 19 November 2026. No block-frame disagreements found. TekkenDocs carries the same three SSR whiff notes and the same homing moves.<br>

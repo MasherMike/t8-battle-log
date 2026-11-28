@@ -268,6 +268,22 @@
   }
 </style>
 
+<style>
+/* Lab / Theory badges (F palette) */
+.lab-badge, .theory-badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.04em;
+  padding: 1px 8px; border-radius: 999px; margin-right: 4px; white-space: nowrap; vertical-align: 1px; }
+.lab-badge { color: #cf9bff; background: #ba70ff24; border: 1px solid #ba70ff99; }
+.theory-badge { color: #c8a3ab; background: transparent; border: 1px dashed #ff5c705c; }
+.nuance-list { list-style: none; padding: 0; margin: 0.5rem 0 1.5rem; display: flex; flex-direction: column; gap: 6px; }
+.nuance-list li { background: linear-gradient(180deg, #420c199e, #1a060cc2); border: 1px solid #ff5c7026; border-radius: 10px;
+  padding: 8px 12px; font-size: 13px; line-height: 1.45; color: #f0dfe3; }
+.nuance-list .nuance-sec { color: #c8a3ab; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; margin-right: 6px; }
+.nuance-list a { color: #cf9bff; text-decoration: none; white-space: nowrap; }
+.nuance-list a:hover { color: #ffffff; }
+.nuance-intro { color: #c8a3ab; font-size: 13px; margin: 0 0 0.5rem; }
+[id^="nu-"] { scroll-margin-top: 12px; }
+@media print { .lab-badge, .theory-badge { color: #000; background: none; border: 1px solid #555; } .nuance-list a { display: none; } }
+</style>
 </head>
 <body>
 <header class="guide-head">
@@ -290,6 +306,7 @@
   <a href="#throws">Throws</a>
   <a href="#power-crush">Power Crush &amp; Rage</a>
   <a href="#counterplay">Counter Play</a>
+  <a href="#nuances">Nuances</a>
   <a href="#sources">Sources</a>
 </nav>
 <script>
@@ -702,7 +719,7 @@ function icons(...notations) {
   <script>document.write(icons('cd4'))</script>
   <span class="frame-data">Low | i16 | <strong>−23</strong> | Hellsweep</span>
 </div>
-<div class="note">His big low. Block and <span class="mono">ws1</span>. If he extends: ,1 is a mid (−16, stand to block it) and ,4 is a high (−9). Theory (Ledger): staying crouched should make the high whiff. Anti-strat: "4f fuzzy, mid first"</div>
+<div class="note">His big low. Block and <span class="mono">ws1</span>. If he extends: ,1 is a mid (−16, stand to block it) and ,4 is a high (−9). <span class="theory-badge" id="nu-1">Theory (Ledger):</span> staying crouched should make the high whiff. Anti-strat: "4f fuzzy, mid first"</div>
 <div class="entry t-high">
   <script>document.write(icons('uf4','4'))</script>
   <span class="frame-data">Mid, Low | −23</span>
@@ -758,7 +775,7 @@ function icons(...notations) {
   <script>document.write(icons('cd4','4'))</script>
   <span class="frame-data">Low, High | −9 | Hellsweep, Illusive Demon</span>
 </div>
-<div class="note">Theory (Ledger): you're already crouching from blocking the low, so staying down should make the high whiff — but staying down loses to ,1</div>
+<div class="note"><span class="theory-badge" id="nu-2">Theory (Ledger):</span> you're already crouching from blocking the low, so staying down should make the high whiff — but staying down loses to ,1</div>
 <h3>Full-high strings — duck the opener</h3>
 <div class="entry">
   <script>document.write(icons('1','2','2'))</script>
@@ -785,7 +802,7 @@ function icons(...notations) {
   <script>document.write(icons('b4'))</script>
   <span class="frame-data">High | i17~18 | −5 | Homing | Heat Engager | 6 chip</span>
 </div>
-<div class="note">Ducking denies Heat. Theory (Ledger): if it whiffs over you, its t44 recovery should give you a crouching launcher</div>
+<div class="note">Ducking denies Heat. <span class="theory-badge" id="nu-3">Theory (Ledger):</span> if it whiffs over you, its t44 recovery should give you a crouching launcher</div>
 <div class="entry">
   <script>document.write(icons('SS.1+2'))</script>
   <span class="frame-data">High | i19~20 | <strong>+5</strong> | Homing | 7 chip</span>
@@ -818,7 +835,7 @@ function icons(...notations) {
 <strong>Its one low:</strong> the hellsweep <span class="mono">cd4</span>, i16, −23 on block. Everything else from it is mid or high, so <strong>stand-block is the default</strong> and you react low.<br>
 <strong>Fastest move out:</strong> EWGF, "actual startup i14 (i13 if done from Mist Step)" (Wavu), +5 on block.<br>
 <strong>Power crush from it:</strong> none outside Heat.<br>
-<strong>Theory (Ledger):</strong> his wavedash is crouching, so a jab thrown into it likely whiffs and gets EWGF'd. Check a wavedash with a quick mid, not a jab. Still to lab test.</div>
+<span class="theory-badge" id="nu-4">Theory (Ledger):</span> his wavedash is crouching, so a jab thrown into it likely whiffs and gets EWGF'd. Check a wavedash with a quick mid, not a jab. Still to lab test.</div>
 <div class="entry">
   <script>document.write(icons('cd1'))</script>
   <span class="frame-data">Mid | i20~22 | −16 | Thunder God Fist | Jumps 20~41</span>
@@ -852,7 +869,7 @@ function icons(...notations) {
 <div class="note">Plus on block; the TekkenDocs Kazuya guide says it's meant to break fuzzy guard out of wavedash</div>
 <h3>Devil form (DVK) — Heat only</h3>
 <div class="callout callout-key"><strong>Entered</strong> by activating Heat. Every DVK move spends some of his remaining Heat time (Wavu gives the cost per move), so the big ones end his Heat early.<br>
-<strong>The ones that matter:</strong> <span class="mono">DVK.ub+1+2</span> is an unblockable high laser (duck). <span class="mono">DVK.3+4</span> Devil Blaster is an unblockable mid, i60~90, airborne 20~134 and −49c~−19c if it misses — Theory (Ledger): step or back off and punish the landing; still to lab test. <span class="mono">DVK.1+4</span> is a special-mid power crush (see Power Crush &amp; Rage Art). His hit-throw extensions (<span class="mono">1,1,2,DVK.F</span> and <span class="mono">DVK.f,F+2</span>) only grab on hit, so blocking the first hit stops them.</div>
+<strong>The ones that matter:</strong> <span class="mono">DVK.ub+1+2</span> is an unblockable high laser (duck). <span class="mono">DVK.3+4</span> Devil Blaster is an unblockable mid, i60~90, airborne 20~134 and −49c~−19c if it misses — <span class="theory-badge" id="nu-5">Theory (Ledger):</span> step or back off and punish the landing; still to lab test. <span class="mono">DVK.1+4</span> is a special-mid power crush (see Power Crush &amp; Rage Art). His hit-throw extensions (<span class="mono">1,1,2,DVK.F</span> and <span class="mono">DVK.f,F+2</span>) only grab on hit, so blocking the first hit stops them.</div>
 <div class="entry">
   <script>document.write(icons('DVK.cd3'))</script>
   <span class="frame-data">High, Throw | −2~+8 | Tempest Blaster | 16 chip</span>
@@ -970,7 +987,7 @@ function icons(...notations) {
 <h3 id="practice">Practice priorities (18 Nov 2026)</h3>
 <div class="callout callout-key"><strong>What your battle log says:</strong> ranked vs Kazuya over the last 60 days you're 11–11 (22 games), 7–7 as Victor and 4–4 as King. As Victor, 4 of your 7 losses were 0–3, including two in a row on 1 November. Unlike Reina, you aren't losing game 1 in particular (4–3 in game 1 as Victor). The pattern is getting swept, which fits a vortex character: once his knockdown loop starts, rounds go fast. The log records results, not the moves that hit you, so these three are the matchup knowledge that most often stops that loop.<br><br>
 <strong>If you only drill three things:</strong><br>
-1. <strong>Block the hellsweep, then ws1.</strong> <span class="mono">cd4</span> is −23. If he extends, stand for the <span class="mono">,1</span> (−16 → <span class="mono">df+2</span>); the <span class="mono">,4</span> is a high (−9); <strong>Theory (Ledger):</strong> staying down after the low should make it whiff.<br>
+1. <strong>Block the hellsweep, then ws1.</strong> <span class="mono">cd4</span> is −23. If he extends, stand for the <span class="mono">,1</span> (−16 → <span class="mono">df+2</span>); the <span class="mono">,4</span> is a high (−9); <span class="theory-badge" id="nu-6">Theory (Ledger):</span> staying down after the low should make it whiff.<br>
 2. <strong>Step LEFT by default.</strong> Hellsweep and his strings lose to SSL/SWL. Exceptions: <span class="mono">b+2</span> tracks SSL, the homing moves, and the Heat Smash.<br>
 3. <strong>Punish his knockdown starters with <span class="mono">b+3,1</span>.</strong> <span class="mono">1,1,2</span> is −17 and <span class="mono">db+1,2</span> is −19 (it jails, so just block). That's 40 damage each time he goes for the vortex.</div>
 <div class="note">Record (battle log, ranked, 18 Sep to 16 Nov 2026, the last logged game): 11–11 overall, 7–7 as Victor across 7 sets, 4–4 as King. Lifetime vs Kazuya in the log: 41–46 across 87 games. Sets are grouped by time (games under 10 minutes apart); the log has no opponent names. Where the log records rank, opponents were God of Destruction I to V</div>
@@ -996,7 +1013,7 @@ function icons(...notations) {
   <script>document.write(icons('db1','2'))</script>
   <span class="frame-data">Jails | 1st hit −10</span>
 </div>
-<div class="note">Anti-strat: "first hit is -10, so you can always try to punish early." Wavu says it jails with 1F delay, so the early punish only works if he delays — Theory (Ledger), still to lab test</div>
+<div class="note">Anti-strat: "first hit is -10, so you can always try to punish early." Wavu says it jails with 1F delay, so the early punish only works if he delays — <span class="theory-badge" id="nu-7">Theory (Ledger)</span>, still to lab test</div>
 <h3>Plus-on-block tools — respect the next turn</h3>
 <div class="entry">
   <script>document.write(icons('df3','2','1*'))</script>
@@ -1039,7 +1056,7 @@ function icons(...notations) {
   <span class="frame-data">Heat Burst | +1</span>
 </div>
 
-<div class="sources" id="sources">
+<section id="nuances"><h2 id="nuances-h"><span>Defensive Nuances</span><a class="to-top" href="#top">↑ Return to Top</a></h2><p class="nuance-intro">Every Lab (Mike) and Theory (Ledger) note in this guide, in page order. Each link jumps to the note in place.</p><ul class="nuance-list"><li><span class="theory-badge">Theory</span><span class="nuance-sec">Low Block Punishment</span>Theory (Ledger): staying crouched should make the high whiff. Anti-strat: "4f fuzzy, mid first" <a href="#nu-1">Go to note →</a></li><li><span class="theory-badge">Theory</span><span class="nuance-sec">Duck and Launch</span>Theory (Ledger): you're already crouching from blocking the low, so staying down should make the high whiff — but staying down loses to ,1 <a href="#nu-2">Go to note →</a></li><li><span class="theory-badge">Theory</span><span class="nuance-sec">Duck and Launch</span>Theory (Ledger): if it whiffs over you, its t44 recovery should give you a crouching launcher <a href="#nu-3">Go to note →</a></li><li><span class="theory-badge">Theory</span><span class="nuance-sec">Stance Counterplay</span>Theory (Ledger): his wavedash is crouching, so a jab thrown into it likely whiffs and gets EWGF'd. Check a wavedash with a quick mid, not a jab. Still to lab test. <a href="#nu-4">Go to note →</a></li><li><span class="theory-badge">Theory</span><span class="nuance-sec">Stance Counterplay</span>Theory (Ledger): step or back off and punish the landing; still to lab test. DVK.1+4 is a special-mid power crush (see Power Crush &amp; Rage Art). His hit-throw… <a href="#nu-5">Go to note →</a></li><li><span class="theory-badge">Theory</span><span class="nuance-sec">General Counter Play</span>Theory (Ledger): staying down after the low should make it whiff. <a href="#nu-6">Go to note →</a></li><li><span class="theory-badge">Theory</span><span class="nuance-sec">General Counter Play</span>Anti-strat: "first hit is -10, so you can always try to punish early." Wavu says it jails with 1F delay, so the early punish only works if he delays — Theory… <a href="#nu-7">Go to note →</a></li></ul></section><div class="sources" id="sources">
   <div class="sources-head"><strong>Sources</strong><a class="to-top" href="#top">↑ Return to Top</a></div>
   Punishment buckets from <a href="https://wavu.wiki/t/Kazuya_counterplay">Wavu Wiki — Kazuya counterplay</a> (standing-block tables, read in full), plus its prose on stepping, okizeme, throws, strings, Heat Smash and Devil form. Hit levels, startup, jails, interrupt gaps, "Whiffs vs" notes, homing, crush states and Heat costs from <a href="https://wavu.wiki/t/Kazuya_movelist">Wavu Wiki — Kazuya movelist</a>. All read 18 November 2026.<br>
   <strong>How the data was read:</strong> the repo's <span class="mono">scripts/fetch_sources.py</span> couldn't reach Wavu or TekkenDocs from this session (both blocked), so pages were read through a summarizing fetch tool, and the live Wavu movelist cut off partway through the f moves. For the rest of the movelist, this guide used the copy of Wavu's Kazuya movelist that TekkenDocs keeps in its open-source repository (<a href="https://github.com/pbruvoll/tekkendocs">pbruvoll/tekkendocs</a>, file <span class="mono">utils/wavu-wikitext/data/kazuya.txt</span>, pulled 18 November 2026). Every block value in that copy that the live counterplay page also lists matched it, and the live <a href="https://tekkendocs.com/t8/kazuya">TekkenDocs Kazuya frame data</a> matched on the 19 moves checked (hellsweep and both follow-ups, the Wind God Fists, Rage Art, throws, the lows, b+4, SS.1+2, DVK.1+4).<br>

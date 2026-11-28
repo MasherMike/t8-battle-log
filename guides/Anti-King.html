@@ -268,6 +268,22 @@
   }
 </style>
 
+<style>
+/* Lab / Theory badges (F palette) */
+.lab-badge, .theory-badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.04em;
+  padding: 1px 8px; border-radius: 999px; margin-right: 4px; white-space: nowrap; vertical-align: 1px; }
+.lab-badge { color: #cf9bff; background: #ba70ff24; border: 1px solid #ba70ff99; }
+.theory-badge { color: #c8a3ab; background: transparent; border: 1px dashed #ff5c705c; }
+.nuance-list { list-style: none; padding: 0; margin: 0.5rem 0 1.5rem; display: flex; flex-direction: column; gap: 6px; }
+.nuance-list li { background: linear-gradient(180deg, #420c199e, #1a060cc2); border: 1px solid #ff5c7026; border-radius: 10px;
+  padding: 8px 12px; font-size: 13px; line-height: 1.45; color: #f0dfe3; }
+.nuance-list .nuance-sec { color: #c8a3ab; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; margin-right: 6px; }
+.nuance-list a { color: #cf9bff; text-decoration: none; white-space: nowrap; }
+.nuance-list a:hover { color: #ffffff; }
+.nuance-intro { color: #c8a3ab; font-size: 13px; margin: 0 0 0.5rem; }
+[id^="nu-"] { scroll-margin-top: 12px; }
+@media print { .lab-badge, .theory-badge { color: #000; background: none; border: 1px solid #555; } .nuance-list a { display: none; } }
+</style>
 </head>
 <body>
 <header class="guide-head">
@@ -291,6 +307,7 @@
   <a href="#power-crush">Power Crush &amp; Rage</a>
   <a href="#counterplay">Counter Play</a>
   <a href="#stance-check">Stance Check</a>
+  <a href="#nuances">Nuances</a>
   <a href="#sources">Sources</a>
 </nav>
 <script>
@@ -445,7 +462,7 @@ function icons(...notations) {
   <span class="frame-data">i14 | -9 | Mid | +6 on hit</span>
 </div>
 <div class="note">Wavu: "Has good right sidestep tracking". Extends to <span class="mono">df+3,4</span> (high, +0, duckable on normal hit)</div>
-<div class="note"><strong>Mike's drill (16 Nov 2026):</strong> stopped my SSR, +6 into Tomahawk. Victor: Don't SSR his df+3 range; block it. +6 on hit means don't press after.</div>
+<div class="note"><span class="lab-badge" id="nu-1">Mike's drill (16 Nov 2026):</span> stopped my SSR, +6 into Tomahawk. Victor: Don't SSR his df+3 range; block it. +6 on hit means don't press after.</div>
 
 <div class="note"><strong>Mike's note ⚠️ — weak side (16 Nov 2026):</strong> "move toward his weak side". Ledger: the sidestep chart says SSR, but df+3 tracks right. Victor: Step right by default, except into df+3 range. Lab-check. (Fresh data: the anti-strat page now says the same thing — "Generally SSR. SSL: … df3" — so the answer stands; still untested in the lab.)</div>
 <h3>Homing — don't step these at all</h3>
@@ -454,14 +471,14 @@ function icons(...notations) {
   <span class="frame-data">i18~20 | -9 | Mid | +12a (+3) on hit | Low crush 9~25 (TekkenDocs)</span>
 </div>
 <div class="note">Homing, Balcony Break. -9: no standard punish</div>
-<div class="note"><strong>Mike's drill (16 Nov 2026):</strong> homing, so it still catches me moving to his weak side. Victor: f+4 −9: no punish.</div>
+<div class="note"><span class="lab-badge" id="nu-2">Mike's drill (16 Nov 2026):</span> homing, so it still catches me moving to his weak side. Victor: f+4 −9: no punish.</div>
 
 <div class="entry">
   <script>document.write(icons('uf1'))</script>
   <span class="frame-data">i20~23 | -3 | High | +36a (+27) on hit</span>
 </div>
 <div class="note">Homing, Balcony Break. It's <strong>high</strong> — duck it on a read, don't step it</div>
-<div class="note"><strong>Mike's drill (16 Nov 2026):</strong> homing, so it still catches me moving to his weak side. Victor: uf+1 is high: duck it on read.</div>
+<div class="note"><span class="lab-badge" id="nu-3">Mike's drill (16 Nov 2026):</span> homing, so it still catches me moving to his weak side. Victor: uf+1 is high: duck it on read.</div>
 
 <div class="entry">
   <script>document.write(icons('ff1'))</script>
@@ -546,7 +563,7 @@ function icons(...notations) {
   <span class="frame-data">i15~16 | <span class="blk">-13</span> | Mid | +33a (+23) on hit | Airborne 9~23</span>
 </div>
 <div class="note">Hop knee — airborne 9~23 beats your lows. Anti-strat: steps both ways</div>
-<div class="note"><strong>Mike's drill (16 Nov 2026):</strong> launched me after he sidestepped my delayed f+1+2. Victor: −13 → <b>uf+1,1</b>.</div>
+<div class="note"><span class="lab-badge" id="nu-4">Mike's drill (16 Nov 2026):</span> launched me after he sidestepped my delayed f+1+2. Victor: −13 → <b>uf+1,1</b>.</div>
 
 <div class="entry t-mid">
   <script>document.write(icons('ufn4'))</script>
@@ -905,7 +922,7 @@ function icons(...notations) {
   <span class="frame-data">i22~23 | -9 | Mid | +12d (+2) on hit | Airborne 11~30</span>
 </div>
 <div class="note">Homing. Charged: +2 on block</div>
-<div class="note"><strong>Mike's drill (16 Nov 2026):</strong> ate it reading a high. Victor: Block standing.</div>
+<div class="note"><span class="lab-badge" id="nu-5">Mike's drill (16 Nov 2026):</span> ate it reading a high. Victor: Block standing.</div>
 
 <div class="entry">
   <script>document.write(icons('JGR.4'))</script>
@@ -1042,20 +1059,20 @@ function icons(...notations) {
   <span class="frame-data">i10 | Break 1+2 | Wavu block column -5 | +1d on hit</span>
 </div>
 <div class="note">Tomahawk (Shining Wizard). Bluespark (just-frame) version: 18f break window, 7f on CH. Homing during Heat</div>
-<div class="note"><strong>Mike's drill ⚠️ (16 Nov 2026):</strong> looks like Giant Swing; counter-hit made the break harder. Victor: Break 1+2. <em>(Fresh Wavu: the 18f / 7f-on-CH windows are listed for the <strong>bluespark</strong> version, not every Tomahawk — the notes file gave them unqualified.)</em></div>
+<div class="note"><span class="lab-badge" id="nu-6">Mike's drill ⚠️ (16 Nov 2026):</span> looks like Giant Swing; counter-hit made the break harder. Victor: Break 1+2. <em>(Fresh Wavu: the 18f / 7f-on-CH windows are listed for the <strong>bluespark</strong> version, not every Tomahawk — the notes file gave them unqualified.)</em></div>
 
 <div class="entry">
   <span class="mono">f,hcf+1</span>
   <span class="frame-data">i10 | Break 1 | Wavu block column -13 | Side switch</span>
 </div>
 <div class="note">Giant Swing. Bluespark: 18f window, 7f on CH. Homing during Heat. Tech roll to cut 5 damage. 70 damage on wall splat</div>
-<div class="note"><strong>Mike's drill (16 Nov 2026):</strong> same animation as Tomahawk; it grabbed my b+1+2 power crush. Victor: Break 1. Throws beat power crushes, so don't PC into his throw range. <em>(Wavu Throw page, 19 Nov: "A throw landing on an armored move, such as against a power crush or during a parry, becomes unbreakable." So this one wasn't a missed break: the b+1+2 handed it to him.)</em></div>
+<div class="note"><span class="lab-badge" id="nu-7">Mike's drill (16 Nov 2026):</span> same animation as Tomahawk; it grabbed my b+1+2 power crush. Victor: Break 1. Throws beat power crushes, so don't PC into his throw range. <em>(Wavu Throw page, 19 Nov: "A throw landing on an armored move, such as against a power crush or during a parry, becomes unbreakable." So this one wasn't a missed break: the b+1+2 handed it to him.)</em></div>
 <div class="entry">
   <span class="mono">f,hcf+2</span>
   <span class="frame-data">i12~14 | Break 2 | Wavu block column -6</span>
 </div>
 <div class="note">Tijuana Twister. Bluespark: 18f window, 7f on CH. Homing during Heat</div>
-<div class="note"><strong>Mike's drill (16 Nov 2026):</strong> failed to break after Tomahawk. Victor: Break 2.</div>
+<div class="note"><span class="lab-badge" id="nu-8">Mike's drill (16 Nov 2026):</span> failed to break after Tomahawk. Victor: Break 2.</div>
 <h3>The rest (Wavu)</h3>
 <div class="table-wrap"><table class="step-table">
   <thead>
@@ -1094,7 +1111,7 @@ function icons(...notations) {
   <span class="frame-data">Power crush 6~59 | no hit of its own</span>
 </div>
 <div class="note">Muscle Armor: cancels into <span class="mono">db+1+2,2</span> (Emerald Elbow, attack throw, -9) on frames 17~60, to JGR with 3+4 on frame 35, or into any move from frame 40. Anti-strat: <em>"The actual attack doesn't have armor… If you started a string, just finish it, if you did something with quick recovery, do more jabs or step."</em></div>
-<div class="note"><strong>Mike's drill (16 Nov 2026):</strong> tanked my WR2 challenge, punished with the ,2. Victor: Don't strike into it: throw it or wait. Wavu counterplay (19 Nov): <em>"Use lows or throws to challenge it."</em> <strong>Theory (Ledger):</strong> by the Throw page's armor rule, your throw on Muscle Armor's armor frames should be unbreakable. See To test.</div>
+<div class="note"><span class="lab-badge" id="nu-9">Mike's drill (16 Nov 2026):</span> tanked my WR2 challenge, punished with the ,2. Victor: Don't strike into it: throw it or wait. Wavu counterplay (19 Nov): <em>"Use lows or throws to challenge it."</em> <span class="theory-badge" id="nu-10">Theory (Ledger):</span> by the Throw page's armor rule, your throw on Muscle Armor's armor frames should be unbreakable. See To test.</div>
 
 <div class="entry">
   <script>document.write(icons('b3'))</script>
@@ -1134,14 +1151,14 @@ function icons(...notations) {
   <span class="frame-data">i31~32 | +7 | Mid | +12c on hit (forces crouch)</span>
 </div>
 <div class="note">Beast Elbow. 6 chip on block (8 in Heat). Allows a crouch throw on hit</div>
-<div class="note"><strong>Mike's drill (16 Nov 2026):</strong> took his frames after Muscle Armor. Victor: He's +7: don't press.</div>
+<div class="note"><span class="lab-badge" id="nu-11">Mike's drill (16 Nov 2026):</span> took his frames after Muscle Armor. Victor: He's +7: don't press.</div>
 
 <div class="entry">
   <script>document.write(icons('u1+2'))</script>
   <span class="frame-data">i35~36 | +2c | Mid | +22a on hit | Airborne 9~33</span>
 </div>
 <div class="note">Capital Punishment — low-crushing mid launcher, slow. "Parryable by traditional punch parries"</div>
-<div class="note"><strong>Mike's drill (16 Nov 2026):</strong> low-evading mid launcher; caught my IAI movement and my WR1+2. Victor: Slow: block it. Don't throw lows or move in IAI (can't block in stance) when he might go for it.</div>
+<div class="note"><span class="lab-badge" id="nu-12">Mike's drill (16 Nov 2026):</span> low-evading mid launcher; caught my IAI movement and my WR1+2. Victor: Slow: block it. Don't throw lows or move in IAI (can't block in stance) when he might go for it.</div>
 
 <div class="entry">
   <script>document.write(icons('fff3+4'))</script>
@@ -1219,7 +1236,7 @@ function icons(...notations) {
 </table></div>
 <div class="callout ">Read: after blocking <span class="mono">3,2,2*</span> (+9c) only JGR.1 and JGR.2 beat a 10f jab on arithmetic; after the Heat Smash (+12) JGR.1, JGR.2, JGR.4 and JGR.1+2 all beat it, JGR.3 trades, and only the RKO (effective i11) loses to a jab. After <span class="mono">b+4</span> on block (+2) a jab interrupts every BT attack. Wavu marks <span class="mono">3,2,2*</span> as +9<strong>c</strong> (you are left crouching), and Heat can add armor to the sprint — both are untested here (see To test).</div>
 
-<div class="sources" id="sources">
+<section id="nuances"><h2 id="nuances-h"><span>Defensive Nuances</span><a class="to-top" href="#top">↑ Return to Top</a></h2><p class="nuance-intro">Every Lab (Mike) and Theory (Ledger) note in this guide, in page order. Each link jumps to the note in place.</p><ul class="nuance-list"><li><span class="lab-badge">Lab</span><span class="nuance-sec">Movement — Which Way to Step</span>Mike's drill (16 Nov 2026): stopped my SSR, +6 into Tomahawk. Victor: Don't SSR his df+3 range; block it. +6 on hit means don't press after. <a href="#nu-1">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Movement — Which Way to Step</span>Mike's drill (16 Nov 2026): homing, so it still catches me moving to his weak side. Victor: f+4 −9: no punish. <a href="#nu-2">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Movement — Which Way to Step</span>Mike's drill (16 Nov 2026): homing, so it still catches me moving to his weak side. Victor: uf+1 is high: duck it on read. <a href="#nu-3">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (16 Nov 2026): launched me after he sidestepped my delayed f+1+2. Victor: −13 → uf+1,1. <a href="#nu-4">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Stance Counterplay</span>Mike's drill (16 Nov 2026): ate it reading a high. Victor: Block standing. <a href="#nu-5">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Throws</span>Mike's drill ⚠️ (16 Nov 2026): looks like Giant Swing; counter-hit made the break harder. Victor: Break 1+2. (Fresh Wavu: the 18f / 7f-on-CH windows are listed… <a href="#nu-6">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Throws</span>Mike's drill (16 Nov 2026): same animation as Tomahawk; it grabbed my b+1+2 power crush. Victor: Break 1. Throws beat power crushes, so don't PC into his throw… <a href="#nu-7">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Throws</span>Mike's drill (16 Nov 2026): failed to break after Tomahawk. Victor: Break 2. <a href="#nu-8">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Power Crush &amp; Rage Art</span>Mike's drill (16 Nov 2026): tanked my WR2 challenge, punished with the ,2. Victor: Don't strike into it: throw it or wait. Wavu counterplay (19 Nov): "Use lows… <a href="#nu-9">Go to note →</a></li><li><span class="theory-badge">Theory</span><span class="nuance-sec">Power Crush &amp; Rage Art</span>Theory (Ledger): by the Throw page's armor rule, your throw on Muscle Armor's armor frames should be unbreakable. See To test. <a href="#nu-10">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">General Counter Play</span>Mike's drill (16 Nov 2026): took his frames after Muscle Armor. Victor: He's +7: don't press. <a href="#nu-11">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">General Counter Play</span>Mike's drill (16 Nov 2026): low-evading mid launcher; caught my IAI movement and my WR1+2. Victor: Slow: block it. Don't throw lows or move in IAI (can't block… <a href="#nu-12">Go to note →</a></li></ul></section><div class="sources" id="sources">
   <div class="sources-head"><strong>Sources</strong><a class="to-top" href="#top">↑ Return to Top</a></div>
   Frame data from <a href="https://wavu.wiki/t/King_movelist">Wavu Wiki — King movelist</a> (234 entries, some listed twice) and <a href="https://wavu.wiki/t/King_counterplay">Wavu Wiki — King counterplay</a> (18 buckets, 48 moves; 4 prose sections — Understanding King's Throws, Key Defensive Principles, In Neutral, After Heat Smash), downloaded and parsed with the repo's <span class="mono">scripts/fetch_sources.py</span> on 17 November 2026. <a href="https://tekkendocs.com/t8/king">TekkenDocs — King</a> frame data (215 rows) was parsed by the same script and compared to Wavu: 191 moves matched, <strong>no block-frame disagreements</strong> (24 entries only on Wavu, 24 only on TekkenDocs). TekkenDocs notes supplied the low-crush / high-crush / floating wording.<br>
   <strong>TekkenDocs anti-strat page</strong> (<a href="https://tekkendocs.com/t8/king/antistrat">community-written</a>), parsed by the script: used for the SSR default and its df3 / db3 exceptions, the "SS both ways" list, 1,2,1 SSR, the Heat and JGR notes, Muscle Armor handling, the JGS fuzzy, and the punishment / duckable / plus-on-block checklists. Its frame numbers are claims; Wavu wins. Differences found: wr3 (page +3~+8; Wavu f,f,F+3 +3); JAG2 in Heat (page +6; Wavu JGR.2* +8 charged); wr3+4 (page +17~+23 grounded; Wavu +17); JGS.3 (page "5 → -1"; Wavu -5 / -1); JGS.df4 (page -16 → +8~+10; Wavu -16 / +8); 3+4,4 (page +8~+9; Wavu JGS.4 +8 / +15); 1+2,1 cancel (page -16; Wavu -18); JGS throws (page "1+4 / 2+3"; Wavu JGS.1+3_2+4); db3 step direction (page SSL or SWR; Wavu "Tracks left side").<br>

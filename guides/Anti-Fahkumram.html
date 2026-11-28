@@ -268,6 +268,22 @@
   }
 </style>
 
+<style>
+/* Lab / Theory badges (F palette) */
+.lab-badge, .theory-badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.04em;
+  padding: 1px 8px; border-radius: 999px; margin-right: 4px; white-space: nowrap; vertical-align: 1px; }
+.lab-badge { color: #cf9bff; background: #ba70ff24; border: 1px solid #ba70ff99; }
+.theory-badge { color: #c8a3ab; background: transparent; border: 1px dashed #ff5c705c; }
+.nuance-list { list-style: none; padding: 0; margin: 0.5rem 0 1.5rem; display: flex; flex-direction: column; gap: 6px; }
+.nuance-list li { background: linear-gradient(180deg, #420c199e, #1a060cc2); border: 1px solid #ff5c7026; border-radius: 10px;
+  padding: 8px 12px; font-size: 13px; line-height: 1.45; color: #f0dfe3; }
+.nuance-list .nuance-sec { color: #c8a3ab; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; margin-right: 6px; }
+.nuance-list a { color: #cf9bff; text-decoration: none; white-space: nowrap; }
+.nuance-list a:hover { color: #ffffff; }
+.nuance-intro { color: #c8a3ab; font-size: 13px; margin: 0 0 0.5rem; }
+[id^="nu-"] { scroll-margin-top: 12px; }
+@media print { .lab-badge, .theory-badge { color: #000; background: none; border: 1px solid #555; } .nuance-list a { display: none; } }
+</style>
 </head>
 <body>
 <header class="guide-head">
@@ -290,6 +306,7 @@
   <a href="#throws">Throws</a>
   <a href="#power-crush">Power Crush &amp; Rage</a>
   <a href="#counterplay">Counter Play</a>
+  <a href="#nuances">Nuances</a>
   <a href="#sources">Sources</a>
 </nav>
 <script>
@@ -684,7 +701,7 @@ function icons(...notations) {
   <script>document.write(icons('ff4','3'))</script>
   <span class="frame-data">Low | i19~20 (i37~38) | -23 | <strong>Staggers on block</strong></span>
 </div>
-<div class="note">Wavu lists −23 but also "stagger on block", and f,F+4~3,2 continues low-mid at +0~+1. Theory (Ledger): the stagger may stop you taking the −23. Lab it</div>
+<div class="note">Wavu lists −23 but also "stagger on block", and f,F+4~3,2 continues low-mid at +0~+1. <span class="theory-badge" id="nu-1">Theory (Ledger):</span> the stagger may stop you taking the −23. Lab it</div>
 <div class="entry">
   <script>document.write(icons('d2'))</script>
   <span class="frame-data">Special low | i12 | -9 | High crush (TekkenDocs)</span>
@@ -789,7 +806,7 @@ function icons(...notations) {
   <script>document.write(icons('db4'))</script>
   <span class="frame-data">High | i20~21 | -6 | Crouching state cs6~19 | +35 on hit</span>
 </div>
-<div class="note">Theory (Ledger): its crouch frames duck your highs, so a jab check loses to it</div>
+<div class="note"><span class="theory-badge" id="nu-2">Theory (Ledger):</span> its crouch frames duck your highs, so a jab check loses to it</div>
 <div class="entry">
   <script>document.write(icons('2'))</script>
   <span class="frame-data">High | i12~13 | -8</span>
@@ -830,9 +847,9 @@ function icons(...notations) {
   <span class="frame-data">Naga Devourer | -9 | +13 into RAM on hit | Interrupt with i8 from 1st block</span>
 </div>
 <h3>RAM — after a guard break or an absorbed hit</h3>
-<div class="callout "><strong>Entered at +13 for him</strong> from a blocked GRF charged knee or tornado, from <span class="mono">GRF.1+2</span> after it absorbs, or from <span class="mono">df+3+4,GRF.3</span> on hit. Wavu's stance notes: moves can be delayed by 75F, and he goes back to blocking (i23) with b or db or after 197F. Wavu also writes "Cannot block i10 moves" under the stance; Theory (Ledger): that reads as "he can't block in RAM until he leaves it", so if you get a turn, take it. Untested.<br><br>
+<div class="callout "><strong>Entered at +13 for him</strong> from a blocked GRF charged knee or tornado, from <span class="mono">GRF.1+2</span> after it absorbs, or from <span class="mono">df+3+4,GRF.3</span> on hit. Wavu's stance notes: moves can be delayed by 75F, and he goes back to blocking (i23) with b or db or after 197F. Wavu also writes "Cannot block i10 moves" under the stance; <span class="theory-badge" id="nu-3">Theory (Ledger):</span> that reads as "he can't block in RAM until he leaves it", so if you get a turn, take it. Untested.<br><br>
 <strong>His options:</strong> one mid that's +1, one mid at −11, a low at −13, an unblockable, and an <strong>unbreakable throw that hits high</strong>.<br>
-Theory (Ledger): the throw is a high, so crouching beats it and crouch-blocks <span class="mono">RAM.4</span>; only the mids (<span class="mono">RAM.1</span>, <span class="mono">RAM.3</span>) hit a crouch. Step or backdash the i40 unblockable.</div>
+<span class="theory-badge" id="nu-4">Theory (Ledger):</span> the throw is a high, so crouching beats it and crouch-blocks <span class="mono">RAM.4</span>; only the mids (<span class="mono">RAM.1</span>, <span class="mono">RAM.3</span>) hit a crouch. Step or backdash the i40 unblockable.</div>
 <div class="entry">
   <script>document.write(icons('RAM.1'))</script>
   <span class="frame-data">Mid | i19~20 | +1 | Balcony Break</span>
@@ -970,7 +987,7 @@ Theory (Ledger): the throw is a high, so crouching beats it and crouch-blocks <s
 <h3 id="practice">Practice priorities (19 Nov 2026)</h3>
 <div class="callout callout-key"><strong>What your battle log says: Fahkumram isn't a problem matchup at your level.</strong> Ranked over the last 60 days you're 13–9 (59%) against him, vs 52% against everyone. Against Fahkumrams within 100 of your rating you're 7–1. As Victor it's 5–3, and 5–0 against every Fahkumram who wasn't far above you; lifetime as Victor you're 19–5, your best matchup in the session reviews. Game one is 8–5, so there's none of the first-game leak you have against Reina.<br><br>
 <strong>Where the losses are:</strong> 5 of the 9 came against Fahkumrams rated 262 to 364 above you (2070–2275), and you won 2 rounds to their 15. You're 3–30 against everyone that far above you, so that's par, not a matchup hole. The other four came on King and Paul, including the 31 Oct Paul set where he took the next two games after you won the first (your coach note that night: "late opponents adapted, you didn't").<br><br>
-<strong>So this guide is for the Fahkumram who's better than you.</strong> Theory (Ledger): the log can't say what the 2000+ players did differently. These three are the parts of his kit a stronger player leans on, picked from the frame data.<br><br>
+<strong>So this guide is for the Fahkumram who's better than you.</strong> <span class="theory-badge" id="nu-5">Theory (Ledger):</span> the log can't say what the 2000+ players did differently. These three are the parts of his kit a stronger player leans on, picked from the frame data.<br><br>
 <strong>If you only drill three things:</strong><br>
 1. <strong>Duck his highs.</strong> The jab strings (<span class="mono">1,2</span>, <span class="mono">1,2,4,3</span>, <span class="mono">2,1</span>), the second hit of <span class="mono">df+1,4</span>, <span class="mono">ws1,2</span> and <span class="mono">3,4~4</span>, naked <span class="mono">b+3</span> (homing Heat Engager), <span class="mono">b+2</span> (−15), <span class="mono">b,f+4</span> (+6) and his power crush <span class="mono">uf+2</span> are all high. Crouch, then <span class="mono">ws1</span> the whiff.<br>
 2. <strong>Block low and launch.</strong> <span class="mono">d+3</span> (−16), <span class="mono">d+4</span>, <span class="mono">1,2,4,4</span> and <span class="mono">3,1,d+4</span> (all −15) are a Victor <span class="mono">ws1</span>; <span class="mono">f,F+3</span>, <span class="mono">FC.df+2</span> (−14) and <span class="mono">df+3</span> (−13) are <span class="mono">uf+1,1</span>. Don't press into <span class="mono">d+4</span>: a counter hit becomes an attack throw and gives him GRF.<br>
@@ -1081,7 +1098,7 @@ Theory (Ledger): the throw is a high, so crouching beats it and crouch-blocks <s
 <div class="callout callout-key"><strong>Two parries, and they split by limb.</strong> <span class="mono">b+1+3</span> parries high, mid and low <strong>kicks</strong> (frames 5~12) and turns into an attack throw. <span class="mono">b+2+4</span> parries high and mid <strong>punches</strong> (frames 5~12), gives him GRF and 10 recoverable health. If he's fishing, check with the other limb, a low punch, or a throw.<br>
 <strong>Unblockables:</strong> <span class="mono">b+1+4</span> (i60) and <span class="mono">RAM.2</span> (i40). Step or hit him first.</div>
 
-<div class="sources" id="sources">
+<section id="nuances"><h2 id="nuances-h"><span>Defensive Nuances</span><a class="to-top" href="#top">↑ Return to Top</a></h2><p class="nuance-intro">Every Lab (Mike) and Theory (Ledger) note in this guide, in page order. Each link jumps to the note in place.</p><ul class="nuance-list"><li><span class="theory-badge">Theory</span><span class="nuance-sec">Low Block Punishment</span>Theory (Ledger): the stagger may stop you taking the −23. Lab it <a href="#nu-1">Go to note →</a></li><li><span class="theory-badge">Theory</span><span class="nuance-sec">Duck and Launch</span>Theory (Ledger): its crouch frames duck your highs, so a jab check loses to it <a href="#nu-2">Go to note →</a></li><li><span class="theory-badge">Theory</span><span class="nuance-sec">Stance Counterplay</span>Theory (Ledger): that reads as "he can't block in RAM until he leaves it", so if you get a turn, take it. Untested. <a href="#nu-3">Go to note →</a></li><li><span class="theory-badge">Theory</span><span class="nuance-sec">Stance Counterplay</span>Theory (Ledger): the throw is a high, so crouching beats it and crouch-blocks RAM.4; only the mids (RAM.1, RAM.3) hit a crouch. Step or backdash the i40 unblockable. <a href="#nu-4">Go to note →</a></li><li><span class="theory-badge">Theory</span><span class="nuance-sec">General Counter Play</span>Theory (Ledger): the log can't say what the 2000+ players did differently. These three are the parts of his kit a stronger player leans on, picked from the frame data. <a href="#nu-5">Go to note →</a></li></ul></section><div class="sources" id="sources">
   <div class="sources-head"><strong>Sources</strong><a class="to-top" href="#top">↑ Return to Top</a></div>
   Punishment buckets from <a href="https://wavu.wiki/t/Fahkumram_counterplay">Wavu Wiki — Fahkumram counterplay</a> (standing-block tables, read in full 19 November 2026). Hit levels, startup, notes, jails, interrupts, whiff and tracking notes, GRF and RAM, Heat, throws and parries from the <a href="https://wavu.wiki/t/Fahkumram_movelist">Wavu Wiki — Fahkumram movelist</a>, read from the copy of its wikitext kept in the open-source TekkenDocs repository (updated 18 November 2026). Every standing value in the counterplay page matched that copy. <span class="mono">d+2</span>, <span class="mono">db+1</span> and the hit levels for <span class="mono">db+2</span> came from <a href="https://tekkendocs.com/t8/fahkumram">TekkenDocs — Fahkumram</a>, because those rows sit outside the copy. The other 25 TekkenDocs rows read agree with Wavu, except <span class="mono">b+1</span> (Wavu −13~−12, TekkenDocs −13).<br>
   <strong>How the data was read:</strong> the repo's <span class="mono">scripts/fetch_sources.py</span> couldn't reach Wavu or TekkenDocs from this session (both blocked again). The <a href="https://tekkendocs.com/t8/fahkumram/antistrat">TekkenDocs anti-strat page</a> couldn't be read at all, so there's no community strategy in this guide. A re-run of the script on your PC would add it.<br>

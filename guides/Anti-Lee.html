@@ -253,6 +253,22 @@
   }
 </style>
 
+<style>
+/* Lab / Theory badges (F palette) */
+.lab-badge, .theory-badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.04em;
+  padding: 1px 8px; border-radius: 999px; margin-right: 4px; white-space: nowrap; vertical-align: 1px; }
+.lab-badge { color: #cf9bff; background: #ba70ff24; border: 1px solid #ba70ff99; }
+.theory-badge { color: #c8a3ab; background: transparent; border: 1px dashed #ff5c705c; }
+.nuance-list { list-style: none; padding: 0; margin: 0.5rem 0 1.5rem; display: flex; flex-direction: column; gap: 6px; }
+.nuance-list li { background: linear-gradient(180deg, #420c199e, #1a060cc2); border: 1px solid #ff5c7026; border-radius: 10px;
+  padding: 8px 12px; font-size: 13px; line-height: 1.45; color: #f0dfe3; }
+.nuance-list .nuance-sec { color: #c8a3ab; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; margin-right: 6px; }
+.nuance-list a { color: #cf9bff; text-decoration: none; white-space: nowrap; }
+.nuance-list a:hover { color: #ffffff; }
+.nuance-intro { color: #c8a3ab; font-size: 13px; margin: 0 0 0.5rem; }
+[id^="nu-"] { scroll-margin-top: 12px; }
+@media print { .lab-badge, .theory-badge { color: #000; background: none; border: 1px solid #555; } .nuance-list a { display: none; } }
+</style>
 </head>
 <body>
 <header class="guide-head">
@@ -528,13 +544,13 @@ function icons(...notations) {
   <script>document.write(icons('4','4','4'))</script>
   <span class="frame-data">,i10 | <span class="blk">-13</span> | High, High, High | -2 on hit | Jail from 1st block with 1F delay</span>
 </div>
-<div class="note"><strong>Mike's drill (14 Nov 2026):</strong> crouch, block and punish. Victor: Duck it, or block it all → <b>uf+1,1</b>.</div>
+<div class="note"><span class="lab-badge" id="nu-1">Mike's drill (14 Nov 2026):</span> crouch, block and punish. Victor: Duck it, or block it all → <b>uf+1,1</b>.</div>
 
 <div class="entry t-mid">
   <script>document.write(icons('4','3','3'))</script>
   <span class="frame-data">i19~21 | <span class="blk">-13</span> | High, High, Mid | +8d on hit | Spike | Can't be interrupted</span>
 </div>
-<div class="note"><strong>Mike's drill (14 Nov 2026):</strong> crouch, block and punish. Victor: Duck the highs, stand for the mid → <b>uf+1,1</b>.</div>
+<div class="note"><span class="lab-badge" id="nu-2">Mike's drill (14 Nov 2026):</span> crouch, block and punish. Victor: Duck the highs, stand for the mid → <b>uf+1,1</b>.</div>
 
 <div class="entry t-mid">
   <script>document.write(icons('f1+2'))</script>
@@ -546,7 +562,7 @@ function icons(...notations) {
   <script>document.write(icons('uf4'))</script>
   <span class="frame-data">i15 | <span class="blk">-13</span> | Mid | +31a (+21) on hit | Knee | Airborne (js) | Low crush (TekkenDocs)</span>
 </div>
-<div class="note"><strong>Mike's drill (14 Nov 2026):</strong> −13 punish. Victor: <b>uf+1,1</b>.</div>
+<div class="note"><span class="lab-badge" id="nu-3">Mike's drill (14 Nov 2026):</span> −13 punish. Victor: <b>uf+1,1</b>.</div>
 
 <div class="entry t-mid">
   <script>document.write(icons('ufn4'))</script>
@@ -646,7 +662,7 @@ function icons(...notations) {
   <span class="frame-data">i24~25 | <span class="blk">-20</span> | Low, Low, Low, Mid | +11a (+2) on hit | Interrupt with i4 from 3rd block</span>
 </div>
 <div class="note">Into HMS with 3 at <strong>-11</strong> — anti-strat: "-20 or -11 HIT, not a true punish". The lows are covered in Low Block Punishment</div>
-<div class="note"><strong>Mike's drill ⚠️ (14 Nov 2026):</strong> hold d/f + launch. Victor: The 4th hit is a mid: crouch-block the lows, stand for the mid → <b>df+2</b> launch. (Notes file: Wavu lists it as low, low, low, <b>mid</b> · −20 · i4 interrupt after the 3rd hit — the fresh 15 Nov data still says this)</div>
+<div class="note"><span class="lab-badge" id="nu-4">Mike's drill ⚠️ (14 Nov 2026):</span> hold d/f + launch. Victor: The 4th hit is a mid: crouch-block the lows, stand for the mid → <b>df+2</b> launch. (Notes file: Wavu lists it as low, low, low, <b>mid</b> · −20 · i4 interrupt after the 3rd hit — the fresh 15 Nov data still says this)</div>
 
 <div class="entry t-high">
   <script>document.write(icons('R.df1+2'))</script>
@@ -733,7 +749,7 @@ function icons(...notations) {
   <span class="react r-no">Not reactable</span>
 </div>
 <div class="note">Hold d for the 2nd kick. Anti-strat: low-parry it <em>on hit</em> — "can't interrupt even oB"</div>
-<div class="note"><strong>Mike's drill ⚠️ (14 Nov 2026):</strong> hold d/f + launch (d+4~4). Victor: Check the input. (Wavu has no d+4~4; the nearest entries are d+4,4 — "must hold D to input" — and d+4,n,4)</div>
+<div class="note"><span class="lab-badge" id="nu-5">Mike's drill ⚠️ (14 Nov 2026):</span> hold d/f + launch (d+4~4). Victor: Check the input. (Wavu has no d+4~4; the nearest entries are d+4,4 — "must hold D to input" — and d+4,n,4)</div>
 
 <div class="entry t-high">
   <script>document.write(icons('d4','4','4'))</script>
@@ -741,7 +757,7 @@ function icons(...notations) {
   <span class="react r-no">Not reactable</span>
 </div>
 <div class="note">Continues to the mid <span class="mono">d+4,4,4,4</span> (-20) — stand for it</div>
-<div class="note"><strong>Mike's drill ⚠️ (14 Nov 2026):</strong> hold d/f + launch (d+4,4,3,3). Victor: Check the input. (Wavu has no d+4,4,3,3; the d+4 strings it lists are d+4,4 / d+4,4,4 / d+4,4,4,4 / d+4,n,4)</div>
+<div class="note"><span class="lab-badge" id="nu-6">Mike's drill ⚠️ (14 Nov 2026):</span> hold d/f + launch (d+4,4,3,3). Victor: Check the input. (Wavu has no d+4,4,3,3; the d+4 strings it lists are d+4,4 / d+4,4,4 / d+4,4,4,4 / d+4,n,4)</div>
 
 <div class="entry t-high">
   <script>document.write(icons('db4'))</script>
@@ -826,14 +842,14 @@ function icons(...notations) {
   <span class="frame-data">,i20~21 | -9 | High, High, High | +15a (+6) on hit | Just-frame 3rd hit (4,4:4) | Heat Engager | Interrupt with i2 from 2nd block</span>
 </div>
 <div class="note">Only the just-frame version is safe (-9); it doesn't jail, so duck the 3rd kick. Anti-strat: "the JF kick is very high"</div>
-<div class="note"><strong>Mike's drill (14 Nov 2026):</strong> crouch and launch (4,4~4). Victor: Duck → <b>ws1</b>.</div>
+<div class="note"><span class="lab-badge" id="nu-7">Mike's drill (14 Nov 2026):</span> crouch and launch (4,4~4). Victor: Duck → <b>ws1</b>.</div>
 
 <div class="entry">
   <script>document.write(icons('4','u3'))</script>
   <span class="frame-data">i33~35 | -1 | High, Mid | +48a on hit | Airborne 25~46 | Interrupt with i14 from 2nd block | Whiffs vs SSR, SW from 2nd block</span>
 </div>
 <div class="note">Duck the 4, stand for the u+3. Into Mist Step with F at -9</div>
-<div class="note"><strong>Mike's drill (14 Nov 2026):</strong> crouch, stand block. Victor: Duck the 4, block the u+3. Not punishable.</div>
+<div class="note"><span class="lab-badge" id="nu-8">Mike's drill (14 Nov 2026):</span> crouch, stand block. Victor: Duck the 4, block the u+3. Not punishable.</div>
 
 <div class="entry">
   <script>document.write(icons('4','3','4'))</script>
@@ -1305,7 +1321,7 @@ Can't be interrupted (Wavu): <span class="mono">4,3</span>, <span class="mono">4
 <div class="note">Wavu says Mist Step "can perform standing actions except for 3 and 3+4?" — with a question mark and no frame data, so those aren't tabled. Other Mist Step entries with stated frames are minus on block (1,2 -2, b+2 -1, ws1,2 -3, b+1,1 -5, b+3,3 -7, 4,u+3 -9) or on hit only (ws1,2 +6, b+2 +5, b+3,3 +4, 4,u+3 +40, f,F+2 +21cg).</div>
 <div class="note">Summary: at +2 into HMS (after 1+2), only HMS.1 and the HMS throw beat a jab by timing (they trade at i10); at +6 into HMS, HMS.1, the throw and HMS.1+2 do, and HMS.3 armors through anyway. At +5 into Mist Step (after f,F+2~F), MS.3 trades; both MS lows are jab-able by timing.</div>
 
-<div class="sources">
+<section id="nuances"><h2 id="nuances-h"><span>Defensive Nuances</span></h2><p class="nuance-intro">Every Lab (Mike) and Theory (Ledger) note in this guide, in page order. Each link jumps to the note in place.</p><ul class="nuance-list"><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov 2026): crouch, block and punish. Victor: Duck it, or block it all → uf+1,1. <a href="#nu-1">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov 2026): crouch, block and punish. Victor: Duck the highs, stand for the mid → uf+1,1. <a href="#nu-2">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov 2026): −13 punish. Victor: uf+1,1. <a href="#nu-3">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill ⚠️ (14 Nov 2026): hold d/f + launch. Victor: The 4th hit is a mid: crouch-block the lows, stand for the mid → df+2 launch. (Notes file: Wavu lists… <a href="#nu-4">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Low Block Punishment</span>Mike's drill ⚠️ (14 Nov 2026): hold d/f + launch (d+4~4). Victor: Check the input. (Wavu has no d+4~4; the nearest entries are d+4,4 — "must hold D to input" — and d+4,n,4) <a href="#nu-5">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Low Block Punishment</span>Mike's drill ⚠️ (14 Nov 2026): hold d/f + launch (d+4,4,3,3). Victor: Check the input. (Wavu has no d+4,4,3,3; the d+4 strings it lists are d+4,4 / d+4,4,4 /… <a href="#nu-6">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Duck and Launch</span>Mike's drill (14 Nov 2026): crouch and launch (4,4~4). Victor: Duck → ws1. <a href="#nu-7">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Duck and Launch</span>Mike's drill (14 Nov 2026): crouch, stand block. Victor: Duck the 4, block the u+3. Not punishable. <a href="#nu-8">Go to note →</a></li></ul></section><div class="sources">
   <strong>Sources</strong><br>
   Frame data from <a href="https://wavu.wiki/t/Lee_movelist">Wavu Wiki — Lee movelist</a> (173 entries) and <a href="https://wavu.wiki/t/Lee_counterplay">Wavu Wiki — Lee counterplay</a> (29 buckets, 81 moves; 3 prose sections — Quick Gameplan, Main Threats, Flowchart 1), downloaded and parsed with the repo's <span class="mono">scripts/fetch_sources.py</span> on 15 November 2026. <a href="https://tekkendocs.com/t8/lee">TekkenDocs — Lee</a> frame data (156 rows) was parsed by the same script and compared to Wavu: 151 moves matched, <strong>no block-frame disagreements</strong>. TekkenDocs notes supplied the high-crush / low-crush / power-crush wording (e.g. b+3+4 power crush 7, HMS.3 8~17, f,f,F+3,4 low crush 1~22).<br>
   <strong>TekkenDocs anti-strat page</strong> (<a href="https://tekkendocs.com/t8/lee/antistrat">community-written</a>), parsed by the script: used for the SSR-close and df+1 SSL advice, the Magic 4 and kick-chain string handling, and the punishment / duckable / plus-on-block checklists. Its frame numbers are claims; Wavu wins. Differences found: df3,2,3 (page -16; Wavu -14); Heat Smash in the punish list (page -15; Wavu and the page's own HEAT section -14); HIT u4 (page "-5c"; Wavu HMS.u+4 <strong>+5c</strong>); 2,1,3 (page -3; Wavu -4); FC df4 into HMS (page "-3oH"; Wavu +3c); WR3 (page +3 on block; Wavu f,f,F+3 -9, f,f,F+3,4 +3); Mist Step low "~i23" (Wavu MS.b,n,4 i21); Heat engagers (page lists b3+4 and HIT u3; Wavu tags df+3,2,3 and HMS.1,1,1 instead); "d,db4 (-17)" has no matching Wavu entry.<br>

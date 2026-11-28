@@ -274,6 +274,22 @@
   }
 </style>
 
+<style>
+/* Lab / Theory badges (F palette) */
+.lab-badge, .theory-badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.04em;
+  padding: 1px 8px; border-radius: 999px; margin-right: 4px; white-space: nowrap; vertical-align: 1px; }
+.lab-badge { color: #cf9bff; background: #ba70ff24; border: 1px solid #ba70ff99; }
+.theory-badge { color: #c8a3ab; background: transparent; border: 1px dashed #ff5c705c; }
+.nuance-list { list-style: none; padding: 0; margin: 0.5rem 0 1.5rem; display: flex; flex-direction: column; gap: 6px; }
+.nuance-list li { background: linear-gradient(180deg, #420c199e, #1a060cc2); border: 1px solid #ff5c7026; border-radius: 10px;
+  padding: 8px 12px; font-size: 13px; line-height: 1.45; color: #f0dfe3; }
+.nuance-list .nuance-sec { color: #c8a3ab; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; margin-right: 6px; }
+.nuance-list a { color: #cf9bff; text-decoration: none; white-space: nowrap; }
+.nuance-list a:hover { color: #ffffff; }
+.nuance-intro { color: #c8a3ab; font-size: 13px; margin: 0 0 0.5rem; }
+[id^="nu-"] { scroll-margin-top: 12px; }
+@media print { .lab-badge, .theory-badge { color: #000; background: none; border: 1px solid #555; } .nuance-list a { display: none; } }
+</style>
 </head>
 <body>
 <header class="guide-head">
@@ -297,6 +313,7 @@
   <a href="#power-crush">Power Crush &amp; Rage</a>
   <a href="#counterplay">Counter Play</a>
   <a href="#stance-check">Stance Check</a>
+  <a href="#nuances">Nuances</a>
   <a href="#sources">Sources</a>
 </nav>
 <script>
@@ -832,7 +849,7 @@ function icons(...notations) {
   <span class="frame-data">Cossack Smash | Low, High | +14g on block | Interrupt with i14 from 1st block</span>
   <span class="react r-mostly">Mostly reactable</span>
 </div>
-<div class="note"><strong>Theory (Ledger):</strong> you block db+3 crouching, so if you stay down the high 1+2 should go over you; the +14g only matters if you stood up. To test</div>
+<div class="note"><span class="theory-badge" id="nu-1">Theory (Ledger):</span> you block db+3 crouching, so if you stay down the high 1+2 should go over you; the +14g only matters if you stood up. To test</div>
 <div class="entry t-high">
   <script>document.write(icons('ff1+2','1+2'))</script>
   <span class="frame-data">Mid, Low | <span class="blk">-19</span> | Interrupt with i9 from 1st block</span>
@@ -995,7 +1012,7 @@ function icons(...notations) {
   <script>document.write(icons('H.2+3'))</script>
   <span class="frame-data">Heat Smash | High, Mid, then throw | i10 | -9</span>
 </div>
-<div class="note"><strong>Theory (Ledger):</strong> the first hit is a high — test whether ducking it stops the rest</div>
+<div class="note"><span class="theory-badge" id="nu-2">Theory (Ledger):</span> the first hit is a high — test whether ducking it stops the rest</div>
 
 <!-- ── STANCE COUNTERPLAY ── -->
 
@@ -1417,9 +1434,9 @@ function icons(...notations) {
   </tbody>
 </table></div>
 <div class="note">Not tabled: <span class="mono">FUFT.d+1+2</span> (+18g, recovers in SIT then stands up) — a wake-up option, and Wavu doesn't say how long SIT lasts after it.</div>
-<div class="note">Summary: after his +4 GMH entries (<span class="mono">1,1~D</span>, <span class="mono">f,F+1~D</span>), only <span class="mono">GMH.4</span> (eff. i10) trades with your jab; every other GMH strike is eff. i13 or slower, so a 10f jab interrupts by timing, except that <span class="mono">GMH.3+4</span> armor absorbs it. After +8/+9 (<span class="mono">SS.2~D</span>, <span class="mono">H.f+3+4~D</span>), GMH.4 (eff. i5~6) and GMH.f+2 (eff. i8~9) beat a jab. After +2 (<span class="mono">3~D</span>), everything except the crouch throws is jab-able by timing. After <span class="mono">uf+3+4</span> into SIT (+13), SIT.1 (eff. i6) beats a jab; SIT.1+2 (eff. i11) loses to one.<br><strong>State check — Theory (Ledger):</strong> SIT is a sitting stance and GMH may have its own hurtbox; a standing jab is a high. If either state ducks highs, the jab whiffs regardless of the numbers. Nothing in the sources says, so check with a mid in the lab.</div>
+<div class="note">Summary: after his +4 GMH entries (<span class="mono">1,1~D</span>, <span class="mono">f,F+1~D</span>), only <span class="mono">GMH.4</span> (eff. i10) trades with your jab; every other GMH strike is eff. i13 or slower, so a 10f jab interrupts by timing, except that <span class="mono">GMH.3+4</span> armor absorbs it. After +8/+9 (<span class="mono">SS.2~D</span>, <span class="mono">H.f+3+4~D</span>), GMH.4 (eff. i5~6) and GMH.f+2 (eff. i8~9) beat a jab. After +2 (<span class="mono">3~D</span>), everything except the crouch throws is jab-able by timing. After <span class="mono">uf+3+4</span> into SIT (+13), SIT.1 (eff. i6) beats a jab; SIT.1+2 (eff. i11) loses to one.<br><span class="theory-badge" id="nu-3">State check — Theory (Ledger):</span> SIT is a sitting stance and GMH may have its own hurtbox; a standing jab is a high. If either state ducks highs, the jab whiffs regardless of the numbers. Nothing in the sources says, so check with a mid in the lab.</div>
 
-<div class="sources" id="sources">
+<section id="nuances"><h2 id="nuances-h"><span>Defensive Nuances</span><a class="to-top" href="#top">↑ Return to Top</a></h2><p class="nuance-intro">Every Lab (Mike) and Theory (Ledger) note in this guide, in page order. Each link jumps to the note in place.</p><ul class="nuance-list"><li><span class="theory-badge">Theory</span><span class="nuance-sec">Low Block Punishment</span>Theory (Ledger): you block db+3 crouching, so if you stay down the high 1+2 should go over you; the +14g only matters if you stood up. To test <a href="#nu-1">Go to note →</a></li><li><span class="theory-badge">Theory</span><span class="nuance-sec">Duck and Launch</span>Theory (Ledger): the first hit is a high — test whether ducking it stops the rest <a href="#nu-2">Go to note →</a></li><li><span class="theory-badge">Theory</span><span class="nuance-sec">Stance Check — can a jab interrupt his plus stance entries?</span>State check — Theory (Ledger): SIT is a sitting stance and GMH may have its own hurtbox; a standing jab is a high. If either state ducks highs, the jab whiffs… <a href="#nu-3">Go to note →</a></li></ul></section><div class="sources" id="sources">
   <div class="sources-head"><strong>Sources</strong><a class="to-top" href="#top">↑ Return to Top</a></div>
   Frame data from <a href="https://wavu.wiki/t/Jack-8_movelist">Wavu Wiki — Jack-8 movelist</a> (219 entries) and <a href="https://wavu.wiki/t/Jack-8_counterplay">Wavu Wiki — Jack-8 counterplay</a> (3 standing-punishment buckets, 49 moves; no prose sections), downloaded and parsed with the repo's <span class="mono">scripts/fetch_sources.py</span> on 20 November 2026. Every frame value, hit level, state, interrupt window, whiff note and stance transition in this guide is from Wavu.<br>
   <strong>Cross-check:</strong> <a href="https://tekkendocs.com/t8/jack-8">TekkenDocs — Jack-8</a> frame data (199 rows), parsed by the same script: 193 moves on both sites, <strong>no block-frame disagreements</strong> (6 moves only on Wavu, 6 only on TekkenDocs). TekkenDocs notes supplied the high-crush and low-crush frames.<br>

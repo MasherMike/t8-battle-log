@@ -268,6 +268,22 @@
   }
 </style>
 
+<style>
+/* Lab / Theory badges (F palette) */
+.lab-badge, .theory-badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.04em;
+  padding: 1px 8px; border-radius: 999px; margin-right: 4px; white-space: nowrap; vertical-align: 1px; }
+.lab-badge { color: #cf9bff; background: #ba70ff24; border: 1px solid #ba70ff99; }
+.theory-badge { color: #c8a3ab; background: transparent; border: 1px dashed #ff5c705c; }
+.nuance-list { list-style: none; padding: 0; margin: 0.5rem 0 1.5rem; display: flex; flex-direction: column; gap: 6px; }
+.nuance-list li { background: linear-gradient(180deg, #420c199e, #1a060cc2); border: 1px solid #ff5c7026; border-radius: 10px;
+  padding: 8px 12px; font-size: 13px; line-height: 1.45; color: #f0dfe3; }
+.nuance-list .nuance-sec { color: #c8a3ab; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; margin-right: 6px; }
+.nuance-list a { color: #cf9bff; text-decoration: none; white-space: nowrap; }
+.nuance-list a:hover { color: #ffffff; }
+.nuance-intro { color: #c8a3ab; font-size: 13px; margin: 0 0 0.5rem; }
+[id^="nu-"] { scroll-margin-top: 12px; }
+@media print { .lab-badge, .theory-badge { color: #000; background: none; border: 1px solid #555; } .nuance-list a { display: none; } }
+</style>
 </head>
 <body>
 <header class="guide-head">
@@ -291,6 +307,7 @@
   <a href="#power-crush">Power Crush &amp; Rage</a>
   <a href="#counterplay">Counter Play</a>
   <a href="#stance-check">Stance Check</a>
+  <a href="#nuances">Nuances</a>
   <a href="#sources">Sources</a>
 </nav>
 <script>
@@ -1331,7 +1348,7 @@ function icons(...notations) {
     <tr><td class="mono">PAB.b+2</td><td>Mid</td><td class="mono">i28~29</td><td class="mono">i27 — interrupts</td><td class="mono">i26 — interrupts</td><td class="mono">i20 — interrupts</td><td class="mono">i15 — interrupts</td><td class="swr">A 10f jab interrupts</td><td>-13</td></tr>
   </tbody>
 </table></div>
-<div class="note">At +2 only the i11 throw beats a jab on paper; PAB.1 and PAB.f+1+2 trade; PAB.2 is slower but parries the jab. Note PAB auto-blocks highs and mids (Wavu), so a jab that comes out first is blocked anyway — lows are the PAB check. <strong>Theory (Ledger):</strong> PAB.uf+2 is airborne from frame 9, so at +2 a 10f jab may be jumped and then whiff — untested.</div>
+<div class="note">At +2 only the i11 throw beats a jab on paper; PAB.1 and PAB.f+1+2 trade; PAB.2 is slower but parries the jab. Note PAB auto-blocks highs and mids (Wavu), so a jab that comes out first is blocked anyway — lows are the PAB check. <span class="theory-badge" id="nu-1">Theory (Ledger):</span> PAB.uf+2 is airborne from frame 9, so at +2 a 10f jab may be jumped and then whiff — untested.</div>
 <h3>FLK — LWV.1,f+1,1~b (+4 on block), 2,1~b / H five-fox ~B (+3 on block), f+2,1~b (+1 on block), b+1~B / FLK.1~b (+10 on hit)</h3>
 <div class="table-wrap"><table class="step-table">
   <thead>
@@ -1345,7 +1362,7 @@ function icons(...notations) {
     <tr><td class="mono">FLK.2</td><td>Mid</td><td class="mono">i18~19</td><td class="mono">i17 — interrupts</td><td class="mono">i15 — interrupts</td><td class="mono">i14 — interrupts</td><td class="mono">i8 — can't</td><td class="swr">A 10f jab interrupts</td><td>-5c</td></tr>
   </tbody>
 </table></div>
-<div class="note">At +3 FLK.1 and the throw beat a jab. FLK.b+2 is eff. i11 on paper — a jab gets there first — but it is a power crush from frame 8, so it absorbs the jab. <strong>Theory (Ledger):</strong> FLK.1 and FLK.b+2 are both highs, so crouching (not jabbing) should beat them; FLK.2 (i18 mid) is what beats a crouch.</div>
+<div class="note">At +3 FLK.1 and the throw beat a jab. FLK.b+2 is eff. i11 on paper — a jab gets there first — but it is a power crush from frame 8, so it absorbs the jab. <span class="theory-badge" id="nu-2">Theory (Ledger):</span> FLK.1 and FLK.b+2 are both highs, so crouching (not jabbing) should beat them; FLK.2 (i18 mid) is what beats a crouch.</div>
 <h3>Weaves / Sway — 1,2~3_4 (+7 on hit), 1,1,2~3_4 (+6 on hit), df+2~3_4 (+10 on hit)</h3>
 <div class="table-wrap"><table class="step-table">
   <thead>
@@ -1388,7 +1405,7 @@ function icons(...notations) {
 </table></div>
 <div class="note">Wavu lists a "g" on these block numbers. Even at +17 both ALB attacks are slow enough to see; the anti-strat calls ALB "only one mid/low mixup".</div>
 
-<div class="sources" id="sources">
+<section id="nuances"><h2 id="nuances-h"><span>Defensive Nuances</span><a class="to-top" href="#top">↑ Return to Top</a></h2><p class="nuance-intro">Every Lab (Mike) and Theory (Ledger) note in this guide, in page order. Each link jumps to the note in place.</p><ul class="nuance-list"><li><span class="theory-badge">Theory</span><span class="nuance-sec">Stance Check — can a jab interrupt his plus stance entries?</span>Theory (Ledger): PAB.uf+2 is airborne from frame 9, so at +2 a 10f jab may be jumped and then whiff — untested. <a href="#nu-1">Go to note →</a></li><li><span class="theory-badge">Theory</span><span class="nuance-sec">Stance Check — can a jab interrupt his plus stance entries?</span>Theory (Ledger): FLK.1 and FLK.b+2 are both highs, so crouching (not jabbing) should beat them; FLK.2 (i18 mid) is what beats a crouch. <a href="#nu-2">Go to note →</a></li></ul></section><div class="sources" id="sources">
   <div class="sources-head"><strong>Sources</strong><a class="to-top" href="#top">↑ Return to Top</a></div>
   Frame data from <a href="https://wavu.wiki/t/Steve_movelist">Wavu Wiki — Steve movelist</a> (189 entries) and <a href="https://wavu.wiki/t/Steve_counterplay">Wavu Wiki — Steve counterplay</a> (4 buckets, 53 moves, 3 prose sections: General Advice, countering b1, throws), downloaded and parsed with the repo's <span class="mono">scripts/fetch_sources.py</span> on 19 November 2026. <a href="https://tekkendocs.com/t8/steve">TekkenDocs — Steve</a> frame data (171 rows) was parsed by the same script and compared to Wavu: 164 moves matched, <strong>no block-frame disagreements</strong> (8 Wavu-only and 7 TekkenDocs-only rows are naming differences). The per-move whiff notes are the same text on both sites.<br>
   <strong>TekkenDocs anti-strat page</strong> (<a href="https://tekkendocs.com/t8/steve/antistrat">community-written</a>, 10 sections), parsed by the script: used for the Tier 2 Movement default ("SSR better close"), the PAB / FLK step notes, LNH "can't block", string notes, and the punishment / plus / duckable checklists. Its frame numbers are claims; Wavu wins. Differences found: Heat Smash (page "+7 LNH", Wavu +8 LNH); LNH.1 (page "-4" in Low minus, Wavu -9, and it is a mid); f,f,F+2 (page +6~+10, Wavu +6); FC.df+2 / PAB.uf+2 (page "-15~-14 / -15~-13, almost always -15", Wavu -15); f+2,2 / ws2,2 (page "-15 ... (-6 LNH)", Wavu -6 into LNH, -10 cancelled to standing). The page's "While standing block punishment" section is empty headings.<br>

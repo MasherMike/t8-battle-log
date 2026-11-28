@@ -253,6 +253,22 @@
   }
 </style>
 
+<style>
+/* Lab / Theory badges (F palette) */
+.lab-badge, .theory-badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.04em;
+  padding: 1px 8px; border-radius: 999px; margin-right: 4px; white-space: nowrap; vertical-align: 1px; }
+.lab-badge { color: #cf9bff; background: #ba70ff24; border: 1px solid #ba70ff99; }
+.theory-badge { color: #c8a3ab; background: transparent; border: 1px dashed #ff5c705c; }
+.nuance-list { list-style: none; padding: 0; margin: 0.5rem 0 1.5rem; display: flex; flex-direction: column; gap: 6px; }
+.nuance-list li { background: linear-gradient(180deg, #420c199e, #1a060cc2); border: 1px solid #ff5c7026; border-radius: 10px;
+  padding: 8px 12px; font-size: 13px; line-height: 1.45; color: #f0dfe3; }
+.nuance-list .nuance-sec { color: #c8a3ab; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; margin-right: 6px; }
+.nuance-list a { color: #cf9bff; text-decoration: none; white-space: nowrap; }
+.nuance-list a:hover { color: #ffffff; }
+.nuance-intro { color: #c8a3ab; font-size: 13px; margin: 0 0 0.5rem; }
+[id^="nu-"] { scroll-margin-top: 12px; }
+@media print { .lab-badge, .theory-badge { color: #000; background: none; border: 1px solid #555; } .nuance-list a { display: none; } }
+</style>
 </head>
 <body>
 <header class="guide-head">
@@ -544,7 +560,7 @@ function icons(...notations) {
   <script>document.write(icons('FC.df4'))</script>
   <span class="frame-data">i15~16 | <span class="blk">-10</span> | Mid | +13g on hit | Balcony Break</span>
 </div>
-<div class="note"><strong>Mike's drill (14 Nov 2026):</strong> −10 punish. Victor: <b>1,2</b>.</div>
+<div class="note"><span class="lab-badge" id="nu-1">Mike's drill (14 Nov 2026):</span> −10 punish. Victor: <b>1,2</b>.</div>
 
 <div class="entry t-low">
   <script>document.write(icons('ws2'))</script>
@@ -555,7 +571,7 @@ function icons(...notations) {
   <script>document.write(icons('ws3'))</script>
   <span class="frame-data">i12 | <span class="blk">-10</span> | Mid | +4 on hit | Knee</span>
 </div>
-<div class="note"><strong>Mike's drill (14 Nov 2026):</strong> −10 punish. Victor: <b>1,2</b>.</div>
+<div class="note"><span class="lab-badge" id="nu-2">Mike's drill (14 Nov 2026):</span> −10 punish. Victor: <b>1,2</b>.</div>
 
 <div class="entry t-low">
   <script>document.write(icons('ws3','4'))</script>
@@ -602,7 +618,7 @@ function icons(...notations) {
   <script>document.write(icons('SWA.4'))</script>
   <span class="frame-data">i17~18 | <span class="blk">-12</span> | Mid | +31a (+21) on hit | Ordinary mid (M)</span>
 </div>
-<div class="note"><strong>Mike's drill (14 Nov 2026):</strong> −12 punish. Victor: <b>2,2,2</b> / 2,1~F.</div>
+<div class="note"><span class="lab-badge" id="nu-3">Mike's drill (14 Nov 2026):</span> −12 punish. Victor: <b>2,2,2</b> / 2,1~F.</div>
 
 <div class="tier-label t-mid"><span class="tier-text">-13 to -14</span></div>
 <div class="entry t-mid">
@@ -627,7 +643,7 @@ function icons(...notations) {
   <span class="frame-data">,i23 | <span class="blk">-13</span> | Mid, Mid | +8 on hit | Interrupt with i3 from 1st block</span>
 </div>
 <div class="note">The mid half of the <span class="mono">df+2,1</span> / <span class="mono">df+2,3</span> mix — anti-strat: "7f fuzzy"</div>
-<div class="note"><strong>Mike's drill (14 Nov 2026):</strong> −13 punish, tap d/b. Victor: Tap d/b then stand (fuzzy) → <b>uf+1,1</b>.</div>
+<div class="note"><span class="lab-badge" id="nu-4">Mike's drill (14 Nov 2026):</span> −13 punish, tap d/b. Victor: Tap d/b then stand (fuzzy) → <b>uf+1,1</b>.</div>
 
 <div class="entry t-mid">
   <script>document.write(icons('f2','1','4'))</script>
@@ -793,7 +809,7 @@ function icons(...notations) {
   <span class="frame-data">i20 | <span class="blk">-13</span> | Low | +7 on hit | Snake Eyes | Unparryable</span>
   <span class="react r-no">Not reactable</span>
 </div>
-<div class="note"><strong>Mike's drill (14 Nov 2026):</strong> −13 punish (visual and sound cue). Victor: Crouch-block → <b>ws1+2</b> / uf+1,1.</div>
+<div class="note"><span class="lab-badge" id="nu-5">Mike's drill (14 Nov 2026):</span> −13 punish (visual and sound cue). Victor: Crouch-block → <b>ws1+2</b> / uf+1,1.</div>
 <div class="note">Needs Snake Eyes; reachable from his SLS transitions (Wavu)</div>
 
 <div class="tier-label t-high"><span class="tier-pill">-15+</span></div>
@@ -810,7 +826,7 @@ function icons(...notations) {
   <span class="frame-data">,i21 | -7 | Low, High | +35a (+9) on hit | Combo from 1st CH | Interrupt with i1 from 1st block</span>
   <span class="react r-no">Not reactable</span>
 </div>
-<div class="note"><strong>Mike's drill (14 Nov 2026):</strong> crouch and launch. Victor: Duck the ,2 → <b>ws1</b>.</div>
+<div class="note"><span class="lab-badge" id="nu-6">Mike's drill (14 Nov 2026):</span> crouch and launch. Victor: Duck the ,2 → <b>ws1</b>.</div>
 
 
 <!-- ── DUCK AND LAUNCH ── -->
@@ -822,7 +838,7 @@ function icons(...notations) {
   <span class="frame-data">,i16 | -4 | Mid, High | +5 on hit | Combo from 1st hit | Can&#x27;t be interrupted | Can enter SWA (-1) with b</span>
 </div>
 <div class="note">True combo on hit, so ducking only works after you block df+2. Mix with <span class="mono">df+2,3</span> (mid, -13) — anti-strat: "mix, but 7f fuzzy"</div>
-<div class="note"><strong>Mike's drill (14 Nov 2026):</strong> launch, tap d/b. Victor: Tap d/b to duck the ,1 → <b>ws1</b>.</div>
+<div class="note"><span class="lab-badge" id="nu-7">Mike's drill (14 Nov 2026):</span> launch, tap d/b. Victor: Tap d/b to duck the ,1 → <b>ws1</b>.</div>
 
 <div class="entry">
   <script>document.write(icons('1+2','1'))</script>
@@ -834,7 +850,7 @@ function icons(...notations) {
   <script>document.write(icons('FC.df2','1'))</script>
   <span class="frame-data">i22~23 | -8 | Mid, High | +34a (+8) on hit | Combo from 1st hit with 7f delay | Interrupt with i1 from 1st block</span>
 </div>
-<div class="note"><strong>Mike's drill (14 Nov 2026):</strong> crouch and launch. Victor: Duck the ,1 → <b>ws1</b>.</div>
+<div class="note"><span class="lab-badge" id="nu-8">Mike's drill (14 Nov 2026):</span> crouch and launch. Victor: Duck the ,1 → <b>ws1</b>.</div>
 
 <div class="entry">
   <script>document.write(icons('SS.2','1'))</script>
@@ -882,7 +898,7 @@ function icons(...notations) {
   <span class="frame-data">,i21 | -7 | Low, High | +35a (+9) on hit | Combo from 1st CH</span>
 </div>
 <div class="note">You're already crouching after blocking the low — stay down. Anti-strat lists it as duckable</div>
-<div class="note"><strong>Mike's drill (14 Nov 2026):</strong> crouch and launch. Victor: Duck the ,2 → <b>ws1</b>.</div>
+<div class="note"><span class="lab-badge" id="nu-9">Mike's drill (14 Nov 2026):</span> crouch and launch. Victor: Duck the ,2 → <b>ws1</b>.</div>
 
 <div class="entry">
   <script>document.write(icons('db1+2'))</script>
@@ -1302,7 +1318,7 @@ function icons(...notations) {
 <div class="note">Not tabled: <span class="mono">4,1~B</span> — Wavu: "Transition to +8 +0 r15 SWA with B", without saying which number is block and which is hit. Sway entries on block are <span class="mono">1+2,1~b</span> +0, <span class="mono">df+2,1~b</span> -1 and <span class="mono">d+1+2~b</span> -5 — none plus, so not tabled.</div>
 <div class="note">Summary: after +7 into SLS on block (<span class="mono">1,4,2,1</span> / <span class="mono">b+2,1</span> with f), SLS.2 and SLS.1+2 (eff. i8) beat a jab; only SLS.4 (eff. i11) and SNE.FC.df+3 (eff. i13) are jab-able by timing. After b+3~f at +1, everything is jab-able by timing. On hit into SLS (+10/+12) nothing is jab-able except SNE.FC.df+3, which trades at +10. On hit into Sway (+7/+8), SWA.3 (the low) is the only move a jab interrupts; SWA.4 trades at +7.</div>
 
-<div class="sources">
+<section id="nuances"><h2 id="nuances-h"><span>Defensive Nuances</span></h2><p class="nuance-intro">Every Lab (Mike) and Theory (Ledger) note in this guide, in page order. Each link jumps to the note in place.</p><ul class="nuance-list"><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov 2026): −10 punish. Victor: 1,2. <a href="#nu-1">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov 2026): −10 punish. Victor: 1,2. <a href="#nu-2">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov 2026): −12 punish. Victor: 2,2,2 / 2,1~F. <a href="#nu-3">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov 2026): −13 punish, tap d/b. Victor: Tap d/b then stand (fuzzy) → uf+1,1. <a href="#nu-4">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Low Block Punishment</span>Mike's drill (14 Nov 2026): −13 punish (visual and sound cue). Victor: Crouch-block → ws1+2 / uf+1,1. <a href="#nu-5">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Low Block Punishment</span>Mike's drill (14 Nov 2026): crouch and launch. Victor: Duck the ,2 → ws1. <a href="#nu-6">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Duck and Launch</span>Mike's drill (14 Nov 2026): launch, tap d/b. Victor: Tap d/b to duck the ,1 → ws1. <a href="#nu-7">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Duck and Launch</span>Mike's drill (14 Nov 2026): crouch and launch. Victor: Duck the ,1 → ws1. <a href="#nu-8">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Duck and Launch</span>Mike's drill (14 Nov 2026): crouch and launch. Victor: Duck the ,2 → ws1. <a href="#nu-9">Go to note →</a></li></ul></section><div class="sources">
   <strong>Sources</strong><br>
   Frame data from <a href="https://wavu.wiki/t/Bryan_movelist">Wavu Wiki — Bryan movelist</a> (175 entries) and <a href="https://wavu.wiki/t/Bryan_counterplay">Wavu Wiki — Bryan counterplay</a> (3 standing-punishment buckets, 58 moves; no prose sections on the page), downloaded and parsed with the repo's <span class="mono">scripts/fetch_sources.py</span> on 14 November 2026. <a href="https://tekkendocs.com/t8/bryan">TekkenDocs — Bryan</a> frame data (168 rows) was parsed by the same script and compared to Wavu: 155 moves matched, <strong>no block-frame disagreements</strong>. TekkenDocs notes supplied the "High crush" / "Low crush" wording for SLS, Sway, df+3 and the Heat Smash.<br>
   <strong>TekkenDocs anti-strat page</strong> (<a href="https://tekkendocs.com/t8/bryan/antistrat">community-written</a>), parsed by the script: used for the SSR-in-neutral and SSL-at-minus-4 advice, the "hits SSL" list, string notes, and the punishment / plus / duckable checklists. Its frame numbers are claims; Wavu wins. Differences found: Heat Smash (page "+15oB" in the HEAT section, "+9" in Plus on block; Wavu +9); ff1+2 (page +5 oB; Wavu SNE.f,F+1+2 -9, ,P ±0); QCB1 (page +5; Wavu SWA.1 +1); f2,1,2,3,2 last hit (page -10; Wavu -13); d1+2~f (page -1oB; Wavu -3); d1+2~b (page -3oB; Wavu -5); b3 listed as a Sway transition (Wavu: SLS with f); "Fastest move i12m" for SLS (Wavu's SLS moves start at i15; ws4 i11~12 from a manual entry); 3+4,2* called homing (Wavu: whiffs vs SS/SW from 1st block); "1,4,3,4" in Duckable highs (Wavu has 1,4,3,3); d3+4,2 cancel "at least -19" (Wavu -23).<br>

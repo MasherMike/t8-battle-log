@@ -274,6 +274,22 @@
   }
 </style>
 
+<style>
+/* Lab / Theory badges (F palette) */
+.lab-badge, .theory-badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.04em;
+  padding: 1px 8px; border-radius: 999px; margin-right: 4px; white-space: nowrap; vertical-align: 1px; }
+.lab-badge { color: #cf9bff; background: #ba70ff24; border: 1px solid #ba70ff99; }
+.theory-badge { color: #c8a3ab; background: transparent; border: 1px dashed #ff5c705c; }
+.nuance-list { list-style: none; padding: 0; margin: 0.5rem 0 1.5rem; display: flex; flex-direction: column; gap: 6px; }
+.nuance-list li { background: linear-gradient(180deg, #420c199e, #1a060cc2); border: 1px solid #ff5c7026; border-radius: 10px;
+  padding: 8px 12px; font-size: 13px; line-height: 1.45; color: #f0dfe3; }
+.nuance-list .nuance-sec { color: #c8a3ab; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; margin-right: 6px; }
+.nuance-list a { color: #cf9bff; text-decoration: none; white-space: nowrap; }
+.nuance-list a:hover { color: #ffffff; }
+.nuance-intro { color: #c8a3ab; font-size: 13px; margin: 0 0 0.5rem; }
+[id^="nu-"] { scroll-margin-top: 12px; }
+@media print { .lab-badge, .theory-badge { color: #000; background: none; border: 1px solid #555; } .nuance-list a { display: none; } }
+</style>
 </head>
 <body>
 <header class="guide-head">
@@ -297,6 +313,7 @@
   <a href="#power-crush">Power Crush &amp; Rage</a>
   <a href="#counterplay">Counter Play</a>
   <a href="#stance-check">Stance Check</a>
+  <a href="#nuances">Nuances</a>
   <a href="#sources">Sources</a>
 </nav>
 <script>
@@ -555,7 +572,7 @@ function icons(...notations) {
   <script>document.write(icons('df2'))</script>
   <span class="frame-data">Rising Moon Slash | Ordinary mid (M) | i15~16 | <span class="blk">-14</span> | Launches crouchers</span>
 </div>
-<div class="note"><strong>Mike's drill (2026-11-14):</strong> −14 punish. Victor: <b>uf+1,1</b>.</div>
+<div class="note"><span class="lab-badge" id="nu-1">Mike's drill (2026-11-14):</span> −14 punish. Victor: <b>uf+1,1</b>.</div>
 <div class="entry t-mid">
   <script>document.write(icons('1','2','4'))</script>
   <span class="frame-data">High, High, Mid | <span class="blk">-14</span> | Interrupt with i3 from 1st block | Airborne 12~32</span>
@@ -618,7 +635,7 @@ function icons(...notations) {
   <span class="frame-data">Raging Blizzard | Mid, High | <span class="blk">-17~-16</span> | Jails from 1st attack | Spike</span>
 </div>
 <div class="note">The high jails: you can't duck the ,2 on reaction | f,F+4 alone is −17~−15</div>
-<div class="note"><strong>Mike's drill (2026-11-14):</strong> jails: as soon as you see f,f+4, mash your punish. Victor: Block both (you can't duck the ,2) → <b>df+2</b> launch.</div>
+<div class="note"><span class="lab-badge" id="nu-2">Mike's drill (2026-11-14):</span> jails: as soon as you see f,f+4, mash your punish. Victor: Block both (you can't duck the ,2) → <b>df+2</b> launch.</div>
 <div class="entry t-high">
   <script>document.write(icons('ff4'))</script>
   <span class="frame-data">Knee | Mid | i9~11 | <span class="blk">-17~-15</span> | Airborne 9~25</span>
@@ -728,7 +745,7 @@ function icons(...notations) {
   <span class="react r-no">Not reactable</span>
 </div>
 <div class="note">Wavu: the sidestep adds 9f, so from neutral it's effectively i29~31 — by the same rule that's reactable once you see the step | Tag uses Wavu's listed i20</div>
-<div class="note"><strong>Mike's drill (2026-11-14):</strong> react and launch. Victor: Crouch-block → <b>ws1</b>.</div>
+<div class="note"><span class="lab-badge" id="nu-3">Mike's drill (2026-11-14):</span> react and launch. Victor: Crouch-block → <b>ws1</b>.</div>
 <div class="entry t-high">
   <script>document.write(icons('db3'))</script>
   <span class="frame-data">Low | i18 | <span class="blk">-15</span> | Crouching from 6 | She recovers FC</span>
@@ -740,8 +757,8 @@ function icons(...notations) {
   <span class="react r-no">Not reactable</span>
 </div>
 <div class="note">Every stop after the 2nd to 5th low is −19 FC; all six lows is −47 | A <strong>mid</strong> ender (the 4, same animation as ws4, −8) can follow any of the lows except the first and last — stand for it</div>
-<div class="note"><strong>Mike's drill ⚠️ (2026-11-14):</strong> d/b+3,3,3,4 — after the 3rd hit mash your 11f punish. Victor: Check the input in practice mode. <em>Fresh Wavu (21 Nov): db+3,3,3,4 has no row of its own, but the db+3,3,3,3,3,4 entry says the 4 "can be performed following any number of db+3 lows except the first and last", so db+3,3,3,4 exists: three lows then a mid at −8 — not punishable. If she stops after the 3rd low instead, it's −19 (launch). Wavu doesn't state a gap before the 4, so whether an 11f move gets in is a lab question.</em></div>
-<div class="note"><strong>Mike's drill ⚠️ (2026-11-14):</strong> d/b+3,3,4 — react and stand block. Victor: Check the input in practice mode. <em>Fresh Wavu (21 Nov): same entry as above — db+3,3,4 is two lows then the mid 4 (−8). Standing for the 4 is right; it isn't punishable.</em></div>
+<div class="note"><span class="lab-badge" id="nu-4">Mike's drill ⚠️ (2026-11-14):</span> d/b+3,3,3,4 — after the 3rd hit mash your 11f punish. Victor: Check the input in practice mode. <em>Fresh Wavu (21 Nov): db+3,3,3,4 has no row of its own, but the db+3,3,3,3,3,4 entry says the 4 "can be performed following any number of db+3 lows except the first and last", so db+3,3,3,4 exists: three lows then a mid at −8 — not punishable. If she stops after the 3rd low instead, it's −19 (launch). Wavu doesn't state a gap before the 4, so whether an 11f move gets in is a lab question.</em></div>
+<div class="note"><span class="lab-badge" id="nu-5">Mike's drill ⚠️ (2026-11-14):</span> d/b+3,3,4 — react and stand block. Victor: Check the input in practice mode. <em>Fresh Wavu (21 Nov): same entry as above — db+3,3,4 is two lows then the mid 4 (−8). Standing for the 4 is right; it isn't punishable.</em></div>
 <div class="entry t-high">
   <script>document.write(icons('MUS.2'))</script>
   <span class="frame-data">Sasabi Barai | Low | i25 | <span class="blk">-18</span> | Crouching 11~43 | From Musasabi (uf+3+4)</span>
@@ -845,7 +862,7 @@ function icons(...notations) {
   <script>document.write(icons('f2','3'))</script>
   <span class="frame-data">Phoenix Tail | High, High | -6 | Combo from 1st hit</span>
 </div>
-<div class="note"><strong>Mike's drill (2026-11-14):</strong> crouch and launch. Victor: Duck → <b>ws1</b>.</div>
+<div class="note"><span class="lab-badge" id="nu-6">Mike's drill (2026-11-14):</span> crouch and launch. Victor: Duck → <b>ws1</b>.</div>
 <div class="entry">
   <script>document.write(icons('b1','1','1'))</script>
   <span class="frame-data">High ×3 (up to ×6) | +5 on block until the last hit | 6th hit −72</span>
@@ -974,7 +991,7 @@ function icons(...notations) {
 <h3>BT — Back-turned (b+3+4)</h3>
 <div class="callout "><strong>Entry:</strong> raw <span class="mono">b+3+4</span> (r20), KAT with B, and after <span class="mono">4,2</span> (−3 / +6), <span class="mono">b+4</span> (−8 / +6), <span class="mono">df+3+4</span> (−2 / +5), <span class="mono">SS.2</span> (−5 / +6), <span class="mono">f+3+4</span>, <span class="mono">H.u+1+2</span>; <span class="mono">BT.1</span> stays BT (−8 / +8). All minus on block.<br>
 <strong>Can she block in BT?</strong> No source says she can. <strong>Lows:</strong> <span class="mono">BT.d+2</span> (−13) and <span class="mono">BT.d+4</span> (−14), both crouching early.<br>
-<strong>Fastest move:</strong> <span class="mono">BT.1</span> i11 (high). <strong>Power crush:</strong> <span class="mono">BT.2</span> (high, 7~18) — duck it. <strong>Parry:</strong> <span class="mono">BT.3+4</span> parries mid and high punches and kicks on frames 5~18. So a jab check into BT can be absorbed or parried; a low isn't covered by either (Theory (Ledger) — see To test).</div>
+<strong>Fastest move:</strong> <span class="mono">BT.1</span> i11 (high). <strong>Power crush:</strong> <span class="mono">BT.2</span> (high, 7~18) — duck it. <strong>Parry:</strong> <span class="mono">BT.3+4</span> parries mid and high punches and kicks on frames 5~18. So a jab check into BT can be absorbed or parried; a low isn't covered by either (<span class="theory-badge" id="nu-7">Theory (Ledger)</span> — see To test).</div>
 <div class="entry">
   <script>document.write(icons('BT.1'))</script>
   <span class="frame-data">Elbow | High | i11 | -8 | Stays BT</span>
@@ -1024,7 +1041,7 @@ function icons(...notations) {
   <script>document.write(icons('SS.2'))</script>
   <span class="frame-data">Mid | i17~18 (i26~27 with the step) | -5 | She recovers BT</span>
 </div>
-<div class="note"><strong>Mike's drill (2026-11-14):</strong> react and block. Victor: Block it; not punishable.</div>
+<div class="note"><span class="lab-badge" id="nu-8">Mike's drill (2026-11-14):</span> react and block. Victor: Block it; not punishable.</div>
 <div class="entry">
   <script>document.write(icons('SS.2','1+2'))</script>
   <span class="frame-data">Spiral Sunder | Mid, Mid (M), Mid (M) | -12 | Interrupt with i4 from 1st block</span>
@@ -1168,7 +1185,7 @@ function icons(...notations) {
   <script>document.write(icons('1','1','2'))</script>
   <span class="frame-data">Memai Tsuki &gt; Dark Clutch | High, Mid, Mid | -9 | Interrupt with i8 from 2nd block | Whiffs vs SSR / SWR from 2nd block</span>
 </div>
-<div class="note"><strong>Mike's drill ⚠️ (2026-11-14):</strong> buffer sidestep after 2nd hit. Victor: Wavu shows the gap (i8) but no step note; the sidestep is from your notes. <em>Fresh Wavu (21 Nov) now lists "Whiffs vs SSR, SWR from 2nd block" — step right.</em></div>
+<div class="note"><span class="lab-badge" id="nu-9">Mike's drill ⚠️ (2026-11-14):</span> buffer sidestep after 2nd hit. Victor: Wavu shows the gap (i8) but no step note; the sidestep is from your notes. <em>Fresh Wavu (21 Nov) now lists "Whiffs vs SSR, SWR from 2nd block" — step right.</em></div>
 <div class="entry">
   <script>document.write(icons('1','1','1'))</script>
   <span class="frame-data">High, Mid, Mid (M) | -11 | Interrupt with i10 from 2nd block | 3rd hit airborne 5~15</span>
@@ -1351,9 +1368,9 @@ function icons(...notations) {
 <div class="note">Not tabled: every BT entry on block is minus (<span class="mono">4,2</span> −3, <span class="mono">b+4</span> −8, <span class="mono">df+3+4</span> −2, <span class="mono">SS.2</span> −5, <span class="mono">BT.1</span> −8, <span class="mono">BT.3</span> −3). <span class="mono">f+3+4</span> and <span class="mono">H.u+1+2</span> are knockdowns/airborne on hit; <span class="mono">BT.3</span> on hit is +11d. <span class="mono">1,2,2~B</span> and <span class="mono">SET.1,2~B</span> have no stated advantage.</div>
 
 <div class="note">Not tabled: full crouch (FC). <span class="mono">d+1</span> (+3c) and <span class="mono">KAT.2~D</span> leave her crouching, but FC isn't a unique stance (she can crouch-block), so the rule above doesn't apply. Her hFC options are listed under Low Block and the d+1 entry.</div>
-<div class="note">Summary: after <span class="mono">f+4~SET</span> (+3 on block), <span class="mono">SET.1</span> (eff. i7) and <span class="mono">SET.2</span> (eff. i9) beat your jab and <span class="mono">SET.uf+4</span> (eff. i10) trades; her SET.1+2, throws and SET.3/4 are slow enough to jab. After <span class="mono">BT.4~SET</span> (+6) everything up to SET.1+4 / SET.uf+1+2 (eff. i9~10) beats or trades. On hit, KAT after <span class="mono">1,1</span>, <span class="mono">2,2</span> or <span class="mono">BT.1,2</span> gives her <span class="mono">KAT.1</span> (eff. i6~8) before your jab; BT on hit (+5~+8) gives her <span class="mono">BT.1</span>, the BT throw and <span class="mono">BT.1+2</span> first.<br><strong>State check — Theory (Ledger):</strong> the sources don't say whether SET or BT changes her hurtbox. If a high jab whiffs in either stance, the numbers above don't matter — check with a mid in the lab.</div>
+<div class="note">Summary: after <span class="mono">f+4~SET</span> (+3 on block), <span class="mono">SET.1</span> (eff. i7) and <span class="mono">SET.2</span> (eff. i9) beat your jab and <span class="mono">SET.uf+4</span> (eff. i10) trades; her SET.1+2, throws and SET.3/4 are slow enough to jab. After <span class="mono">BT.4~SET</span> (+6) everything up to SET.1+4 / SET.uf+1+2 (eff. i9~10) beats or trades. On hit, KAT after <span class="mono">1,1</span>, <span class="mono">2,2</span> or <span class="mono">BT.1,2</span> gives her <span class="mono">KAT.1</span> (eff. i6~8) before your jab; BT on hit (+5~+8) gives her <span class="mono">BT.1</span>, the BT throw and <span class="mono">BT.1+2</span> first.<br><span class="theory-badge" id="nu-10">State check — Theory (Ledger):</span> the sources don't say whether SET or BT changes her hurtbox. If a high jab whiffs in either stance, the numbers above don't matter — check with a mid in the lab.</div>
 
-<div class="sources" id="sources">
+<section id="nuances"><h2 id="nuances-h"><span>Defensive Nuances</span><a class="to-top" href="#top">↑ Return to Top</a></h2><p class="nuance-intro">Every Lab (Mike) and Theory (Ledger) note in this guide, in page order. Each link jumps to the note in place.</p><ul class="nuance-list"><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (2026-11-14): −14 punish. Victor: uf+1,1. <a href="#nu-1">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (2026-11-14): jails: as soon as you see f,f+4, mash your punish. Victor: Block both (you can't duck the ,2) → df+2 launch. <a href="#nu-2">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Low Block Punishment</span>Mike's drill (2026-11-14): react and launch. Victor: Crouch-block → ws1. <a href="#nu-3">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Low Block Punishment</span>Mike's drill ⚠️ (2026-11-14): d/b+3,3,3,4 — after the 3rd hit mash your 11f punish. Victor: Check the input in practice mode. Fresh Wavu (21 Nov): db+3,3,3,4… <a href="#nu-4">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Low Block Punishment</span>Mike's drill ⚠️ (2026-11-14): d/b+3,3,4 — react and stand block. Victor: Check the input in practice mode. Fresh Wavu (21 Nov): same entry as above — db+3,3,4… <a href="#nu-5">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Duck and Launch</span>Mike's drill (2026-11-14): crouch and launch. Victor: Duck → ws1. <a href="#nu-6">Go to note →</a></li><li><span class="theory-badge">Theory</span><span class="nuance-sec">Stance Counterplay</span>So a jab check into BT can be absorbed or parried; a low isn't covered by either (Theory (Ledger) — see To test). <a href="#nu-7">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Stance Counterplay</span>Mike's drill (2026-11-14): react and block. Victor: Block it; not punishable. <a href="#nu-8">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">General Counter Play</span>Mike's drill ⚠️ (2026-11-14): buffer sidestep after 2nd hit. Victor: Wavu shows the gap (i8) but no step note; the sidestep is from your notes. Fresh Wavu (21… <a href="#nu-9">Go to note →</a></li><li><span class="theory-badge">Theory</span><span class="nuance-sec">Stance Check — can a jab interrupt her plus stance entries?</span>State check — Theory (Ledger): the sources don't say whether SET or BT changes her hurtbox. If a high jab whiffs in either stance, the numbers above don't… <a href="#nu-10">Go to note →</a></li></ul></section><div class="sources" id="sources">
   <div class="sources-head"><strong>Sources</strong><a class="to-top" href="#top">↑ Return to Top</a></div>
   Frame data from <a href="https://wavu.wiki/t/Kunimitsu_movelist">Wavu Wiki — Kunimitsu movelist</a> (175 entries) and <a href="https://wavu.wiki/t/Kunimitsu_counterplay">Wavu Wiki — Kunimitsu counterplay</a> (3 standing-punishment buckets, 35 moves; no prose sections), downloaded and parsed with the repo's <span class="mono">scripts/fetch_sources.py</span> on 21 November 2026. Every frame value, hit level, state, interrupt window, whiff note and stance transition in this guide is from Wavu.<br>
   <strong>Cross-check:</strong> <a href="https://tekkendocs.com/t8/kunimitsu">TekkenDocs — Kunimitsu</a> frame data (167 rows), parsed by the same script: 167 moves on both sites, <strong>no block-frame disagreements</strong>. TekkenDocs notes supplied the high-crush and low-crush frames.<br>
