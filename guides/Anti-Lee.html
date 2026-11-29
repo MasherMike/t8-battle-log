@@ -124,10 +124,30 @@
   }
   .sources a { color: var(--accent); text-decoration: none; }
 
+  .toc { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: -0.5rem 0 1.5rem; }
+  .toc-label { font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); margin-right: 4px; }
+  .toc a {
+    font-size: 12px; font-weight: 600; letter-spacing: 0.04em; color: var(--accent); text-decoration: none;
+    background: var(--bg2); border: 0.5px solid var(--border); border-radius: 4px; padding: 3px 9px;
+  }
+  .toc a:hover, .toc a:focus-visible { border-color: var(--accent); outline: none; }
+  .toc a.toc-key { color: var(--green); }
+  h2[id], h3[id], .callout[id], .sources[id] { scroll-margin-top: 12px; }
+  html { scroll-behavior: smooth; }
+
+  h2[id], .sources-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .to-top {
+    font-size: 11px; font-weight: 600; letter-spacing: 0.04em; text-transform: none; white-space: nowrap;
+    color: var(--text-muted); text-decoration: none; border: 0.5px solid var(--border);
+    border-radius: 4px; padding: 1px 8px; background: var(--bg2);
+  }
+  .to-top:hover, .to-top:focus-visible { color: var(--accent); border-color: var(--accent); outline: none; }
+  h1[id] { scroll-margin-top: 12px; }
+
   @media print {
     body { background: white; color: black; padding: 1rem; }
     .entry:hover { background: none; }
-    .toggle-bar { display: none; }
+    .toggle-bar, .toc, .to-top { display: none; }
   }
 </style>
 <style id="f-theme">
@@ -272,13 +292,28 @@
 </head>
 <body>
 <header class="guide-head">
-<h1>Anti-Lee &nbsp;|&nbsp; SSR Close &nbsp;|&nbsp; Duck the Magic 4 &nbsp;|&nbsp; High Power Crushes</h1>
+<h1 id="top">Anti-Lee &nbsp;|&nbsp; SSR Close &nbsp;|&nbsp; Duck the Magic 4 &nbsp;|&nbsp; High Power Crushes</h1>
 <div class="toggle-bar">
   <button class="toggle-btn active" id="p1btn" onclick="setSide(1)">P1 Side</button>
   <button class="toggle-btn" id="p2btn" onclick="setSide(2)">P2 Side</button>
   <span class="side-label" id="side-label">Lee on P1 side — inputs face right</span>
 </div>
 </header>
+<nav class="toc" aria-label="Jump to section">
+  <span class="toc-label">Jump to</span>
+  <a href="#movement">Movement</a>
+  <a href="#standing-block">Standing Block</a>
+  <a href="#low-block">Low Block</a>
+  <a href="#duck-launch">Duck &amp; Launch</a>
+  <a href="#stances">Stances</a>
+  <a href="#heat">Heat</a>
+  <a href="#throws">Throws</a>
+  <a href="#power-crush">Power Crush &amp; Rage</a>
+  <a href="#counterplay">Counter Play</a>
+  <a href="#stance-check">Stance Check</a>
+  <a href="#nuances">Nuances</a>
+  <a href="#sources">Sources</a>
+</nav>
 <script>
   let flipped = true;
 
@@ -400,7 +435,7 @@ function icons(...notations) {
 
 
 <!-- ── MOVEMENT: WHICH WAY TO STEP ── -->
-<h2>Movement — Which Way to Step</h2>
+<h2 id="movement"><span>Movement — Which Way to Step</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="callout callout-key"><strong>Default: Sidestep RIGHT (SSR), up close.</strong> Every Wavu per-move whiff note that picks a side picks the right: <span class="mono">1,2,2,3</span> whiffs vs SSR from 3rd block, <span class="mono">2,2,3</span> vs SSR from 2nd block, <span class="mono">4,3,4</span> vs SSR/SW from 2nd block, <span class="mono">4,u+3</span> vs SSR/SW from 2nd block, <span class="mono">d+4,n,4</span> vs SSR from 1st <em>hit</em> (Wavu: "cannot SSR on block"). The TekkenDocs anti-strat Quick overview (community-written) agrees: <em>"I would SSR close… SSR at -1 &gt; df4, df2, d3, m4, jabs, d2"</em>.<br><br><strong>Exceptions:</strong><br>• <strong><span class="mono">df+1</span></strong> (i13~14, -1): anti-strat — <em>"df1 seems to track both sides after a jab… You have to SSL df1, but can't after a jab anyway."</em> So SSL is the side vs a naked df+1, and after his jab don't step it at all.<br>• <strong>Heat moves:</strong> <span class="mono">H.d+1+2</span> "has good right sidestep tracking" (it catches your SSR); <span class="mono">H.df+3+4</span> "has good left sidestep tracking" (Wavu).<br>• <strong>Homing — don't step:</strong> <span class="mono">1+2</span>, <span class="mono">b,B+4</span>, <span class="mono">HMS.3</span> and both generic throws (list below).<br>• <strong><span class="mono">b+1,1,2</span></strong>: anti-strat — <em>"SWR in neutral beats it."</em><br>• <strong>At range the sources split.</strong> The Wavu counterplay page says <em>"Neutral: Sidewalk left to avoid Lee's main approach options"</em> and <em>"HMS: SSR against his stance pressure"</em>; the @Mezerdie chart (via <span class="mono">sidestep.md</span>) says SSL. Neither names the moves it means, so they don't set the default — but it's a real disagreement: see the evidence note below.<br><br><strong>So the habit is:</strong> SSR after you block a poke up close and vs Hitman pressure; SSL a naked df+1; don't step <span class="mono">1+2</span>, <span class="mono">b,B+4</span> or <span class="mono">HMS.3</span>.</div>
 <div class="table-wrap"><table class="step-table">
   <thead>
@@ -449,7 +484,7 @@ function icons(...notations) {
 <div class="callout "><strong>Evidence tier:</strong> the SSR default is set by <strong>Tier 1</strong> — Wavu's per-move whiff notes (mirrored word for word in the TekkenDocs frame-data notes): five right-side calls, zero left-side calls. <strong>Tier 2</strong>, the TekkenDocs anti-strat Quick overview, agrees ("I would SSR close") and adds the df+1 SSL exception. <strong>Disagreement:</strong> the @Mezerdie sidestep chart says <strong>SSL</strong>, and the Wavu counterplay page's Quick Gameplan says <strong>sidewalk left</strong> in neutral. Both are whole-character calls with no moves named, so Tier 1 wins; the likeliest reading (Theory, untested) is left at range vs his approach, right up close and vs HMS. Nothing in this section is lab-tested.</div>
 
 <!-- ── STANDING BLOCK PUNISHMENT ── -->
-<h2>Standing Block Punishment</h2>
+<h2 id="standing-block"><span>Standing Block Punishment</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="callout callout-warn"><strong>Three traps.</strong> (1) <strong>HMS cancels:</strong> a lot of his punishable moves can go into Hitman Stance with 3 / 4 / 3+4 — usually at the <em>same</em> block frame (1,2,4 → HMS -14; 4,4,4,4 family; ws3,3 → HMS -15), so the punish stays. Where it changes the frame, it's noted. (2) <strong>Magic 4 tree:</strong> <span class="mono">4,3</span> -14 and <span class="mono">4,4</span> / <span class="mono">4,4,4</span> -13, but the just-frame <span class="mono">4,4:4</span> is only -9 and <span class="mono">4,u+3</span> -1 — see Duck and Launch. (3) <strong>Pushback:</strong> the anti-strat flags <span class="mono">1,3:3:3</span> (-17) and <span class="mono">ub+3</span> (-13); <span class="mono">f+2,1</span> is "-10 at wall" and <span class="mono">b+1,1,2</span> "-11 at wall".</div>
 <div class="tier-label t-low"><span class="tier-text">-10 to -12</span></div>
 <div class="entry t-low">
@@ -671,7 +706,7 @@ function icons(...notations) {
 
 
 <!-- ── LOW BLOCK PUNISHMENT ── -->
-<h2>Low Block Punishment</h2>
+<h2 id="low-block"><span>Low Block Punishment</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="callout "><strong>Reactability tag</strong> (Mike's reaction rule, using the low's fastest startup frame): <span class="react r-yes">Reactable</span> 25f or slower · <span class="react r-mostly">Mostly reactable</span> 21–24f · <span class="react r-no">Not reactable — guess or condition</span> 20f or faster. Startups are from the Wavu movelist (for a string's low hit, Wavu's startup for that hit); a low with no stated startup gets no tag.</div>
 <div class="callout callout-key">Lee's everyday lows are fast and unreactable but punishable: <span class="mono">d+4</span> (i12, -13), <span class="mono">db+3</span> (i20, -12), <span class="mono">b+3</span> (i15, -14), and the counter-hit launcher <span class="mono">d+3</span> (i16, <strong>-15</strong>, +17a on CH, high-crushing 6~47 — Wavu counterplay calls it a main threat). Most of his crouch lows (<span class="mono">db+4</span>, <span class="mono">FC.3</span>, <span class="mono">FC.df+4</span>, Slide) recover crouching, so use WS punishes. The slow ones you can see coming are <span class="mono">2,1,4</span> (i25) and <span class="mono">MS.3+4</span> (i25~31).</div>
 <div class="tier-label t-low"><span class="tier-text">-10 to -12</span></div>
@@ -827,7 +862,7 @@ function icons(...notations) {
 
 
 <!-- ── DUCK AND LAUNCH ── -->
-<h2>Duck and Launch</h2>
+<h2 id="duck-launch"><span>Duck and Launch</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="callout callout-key"><strong>Lee is a high-string character.</strong> His Magic 4 tree, his jabs (1,2 / 1,3 / 2,1), <span class="mono">f+1+2</span>, <span class="mono">b+2,4,3</span>, <span class="mono">HMS.1,1,1</span> and both power crushes (<span class="mono">b+3+4</span>, <span class="mono">HMS.3</span>) are highs. The mid-high enders (<span class="mono">1,2,2,3</span>, <span class="mono">2,2,3</span>, <span class="mono">df+4,4</span>, <span class="mono">f+2,1</span>) are -3 to -10 — ducking turns them into launches. The ones that jail (<span class="mono">df+3,2</span> undelayed, <span class="mono">3,3</span> undelayed, <span class="mono">4,4</span>, <span class="mono">1,2,4</span>) can't be ducked after the first block.</div>
 <h3>Magic 4 tree</h3>
 <div class="callout ">Anti-strat: <em>"He now has to commit for his m4 combo. Most players will probably do 4,3 and confirm the CH. If they stop here, it's -14. If they do 4,3,3 as a reaction to no CH, it's -13. If they do 4,3,4 anyway, you can SS both ways and launch, or i10 float. The really good players will probably try 4,4:4. Be ready to duck the JF. 4,4 alone is -13, and 4,4,4 non-JF jails (4,4:4 will hit you)."</em> All Wavu numbers below match.</div>
@@ -983,7 +1018,7 @@ function icons(...notations) {
 <div class="callout ">Both power crushes — <span class="mono">b+3+4</span> and <span class="mono">HMS.3</span> — are <strong>highs</strong>. Ducking beats them. His Heat Burst, Heat Smash and Rage Art are not.</div>
 
 <!-- ── STANCE COUNTERPLAY ── -->
-<h2>Stance Counterplay</h2>
+<h2 id="stances"><span>Stance Counterplay</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <h3>HMS — Hitman Stance (3+4)</h3>
 <div class="callout callout-key"><strong>Entry:</strong> manual 3+4, or as a follow-up from almost everything. <strong>Plus entries on block:</strong> <span class="mono">uf+3+4~3+4</span> +8, <span class="mono">f,f,F+3,4~3</span> +6, <span class="mono">H.d+1+2~3+4</span> +6, <span class="mono">b,B+4~3</span> +5, <span class="mono">1+2~3+4</span> +2. Most others go in at -1 to -15. <strong>Can he block?</strong> No source says he blocks in HMS; Wavu lists cancels out — b/db to standing or FC (can block from frame 16), or the HMS sidestep (u/d) then back (block from frame 1). <strong>Lows:</strong> one — <span class="mono">HMS.4</span> (i22~24, -13, crouching 6~54, CH launch). <strong>Fastest:</strong> <span class="mono">HMS.1</span> (i12, high, +2) and his throw <span class="mono">HMS.uf+1+2</span> (i12~14). <strong>Power crush:</strong> <span class="mono">HMS.3</span> (high, armor 8~17, homing). <strong>Parry:</strong> <span class="mono">HMS.b+1+3</span> catches highs and mids. <strong>Answer:</strong> his checks are a high jab, a high power crush and a high launcher… so <strong>a low or a crouch beats most of HMS</strong>, but <span class="mono">HMS.2</span> (mid launcher, high evasion) and <span class="mono">HMS.1+2</span> (mid) punish that. Wavu counterplay: <em>"SSR against his stance pressure."</em></div>
 <div class="entry">
@@ -1068,7 +1103,7 @@ function icons(...notations) {
 
 
 <!-- ── HEAT ── -->
-<h2>Heat</h2>
+<h2 id="heat"><span>Heat</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="entry">
   <script>document.write(icons('H.2+3'))</script>
   <span class="frame-data">i20, i27~28, i25 | -14 | Low (throw), Mid (M), Mid | +0d on hit | Heat Smash | Attack throw on 1st hit</span>
@@ -1125,7 +1160,7 @@ function icons(...notations) {
 <div class="callout ">Anti-strat: <em>"Heat powers: Always just frame versions of moves. Actual just frame inputs restore heat."</em> Wavu agrees: in Heat the Cardinal (just-frame) versions — 4,4:4, f+4:1, b+1:1,2, 1,2:4, f+3…:4, ws1:4, f:F+2, the just-frame Slide — don't need the perfect input, and cost Heat time without it.</div>
 
 <!-- ── THROWS ── -->
-<h2>Throws</h2>
+<h2 id="throws"><span>Throws</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="callout ">Generic throws are <strong>homing</strong>; Wavu lists both as "Throw break 1 or 2". Back throw is unbreakable. Command throw uf+1+2 breaks with 1+2 (also from HMS). Two hit-throws can't be broken: <span class="mono">3~3:4</span> after Mist Trap hits, and HMS.3 on hit from the front.</div>
 <div class="entry">
   <script>document.write(icons('1+3'))</script>
@@ -1164,7 +1199,7 @@ function icons(...notations) {
 
 
 <!-- ── POWER CRUSH & RAGE ART ── -->
-<h2>Power Crush &amp; Rage Art</h2>
+<h2 id="power-crush"><span>Power Crush &amp; Rage Art</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="entry">
   <script>document.write(icons('b3+4'))</script>
   <span class="frame-data">i20 | -9 | High | +15a (+6) on hit | Power crush 7 (TekkenDocs) | Balcony Break</span>
@@ -1191,7 +1226,7 @@ function icons(...notations) {
 
 
 <!-- ── GENERAL COUNTER PLAY ── -->
-<h2>General Counter Play</h2>
+<h2 id="counterplay"><span>General Counter Play</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="callout "><strong>Mike's drills (14 Nov 2026)</strong>, checked against Wavu Wiki (re-checked against the fresh 15 Nov download: no changes). ⚠️ = Wavu disagrees or doesn't list it.<br>
 ✅ <span class="mono">4,4~4</span> — crouch and launch. <em>Wavu: 4,4:4 · high ×3 · −9.</em> Victor: Duck → <b>ws1</b>.<br>
 ✅ <span class="mono">4,3,3</span> — crouch, block and punish. <em>Wavu: high, high, mid · −13 · can't be interrupted.</em> Victor: Duck the highs, stand for the mid → <b>uf+1,1</b>.<br>
@@ -1272,7 +1307,7 @@ Can't be interrupted (Wavu): <span class="mono">4,3</span>, <span class="mono">4
 <strong>Infinite kick chains</strong> (<span class="mono">ws3,3</span> then D+3,3… low/high or DF+3,3… mid/high): anti-strat — <em>"LP the low OR block mid then duck the high. … RA after first two hits beats followups but loses to ws3,3 block."</em> Every ender is -16 or worse.</div>
 
 <!-- ── STANCE CHECK ── -->
-<h2>Stance Check — can a jab interrupt his plus stance entries?</h2>
+<h2 id="stance-check"><span>Stance Check — can a jab interrupt his plus stance entries?</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="callout ">Arithmetic only, all from Wavu. <strong>Effective startup = his raw startup − his frame advantage.</strong> Your jab is 10f, so effective i9 or faster → <em>jab can't interrupt</em>; exactly i10 → <em>trades</em>; i11 or slower → <em>a 10f jab interrupts</em>. Where Wavu gives a range, the fastest frame is used. Only entries with a <strong>stated plus</strong> advantage are covered.<br>Mike's rule: a character can't block in a unique stance unless a source says otherwise. No source says Lee blocks in HMS or Mist Step (Wavu lists cancels <em>out</em> of HMS, the fastest via the HMS sidestep).<br><strong>State changes the read:</strong> your jab is a high. <span class="mono">HMS.3</span> power crushes 8~17 (it absorbs the jab) and is homing; <span class="mono">HMS.2</span> has high evasion and <span class="mono">HMS.4</span> is crouching from frame 6 — a high jab can whiff on both whatever the arithmetic says. <span class="mono">HMS.u+3</span> / <span class="mono">HMS.u+4</span> are airborne. Mist Step itself is crouching (TekkenDocs: high crush). Check these with a mid.</div>
 <h3>HMS — on block: 1+2~3+4 (+2), b,B+4~3 (+5), f,f,F+3,4~3 and H.d+1+2~3+4 (+6), uf+3+4~3+4 (+8)</h3>
 <div class="table-wrap"><table class="step-table">
@@ -1321,7 +1356,7 @@ Can't be interrupted (Wavu): <span class="mono">4,3</span>, <span class="mono">4
 <div class="note">Wavu says Mist Step "can perform standing actions except for 3 and 3+4?" — with a question mark and no frame data, so those aren't tabled. Other Mist Step entries with stated frames are minus on block (1,2 -2, b+2 -1, ws1,2 -3, b+1,1 -5, b+3,3 -7, 4,u+3 -9) or on hit only (ws1,2 +6, b+2 +5, b+3,3 +4, 4,u+3 +40, f,F+2 +21cg).</div>
 <div class="note">Summary: at +2 into HMS (after 1+2), only HMS.1 and the HMS throw beat a jab by timing (they trade at i10); at +6 into HMS, HMS.1, the throw and HMS.1+2 do, and HMS.3 armors through anyway. At +5 into Mist Step (after f,F+2~F), MS.3 trades; both MS lows are jab-able by timing.</div>
 
-<section id="nuances"><h2 id="nuances-h"><span>Defensive Nuances</span></h2><p class="nuance-intro">Every Lab (Mike) and Theory (Ledger) note in this guide, in page order. Each link jumps to the note in place.</p><ul class="nuance-list"><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov 2026): crouch, block and punish. Victor: Duck it, or block it all → uf+1,1. <a href="#nu-1">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov 2026): crouch, block and punish. Victor: Duck the highs, stand for the mid → uf+1,1. <a href="#nu-2">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov 2026): −13 punish. Victor: uf+1,1. <a href="#nu-3">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill ⚠️ (14 Nov 2026): hold d/f + launch. Victor: The 4th hit is a mid: crouch-block the lows, stand for the mid → df+2 launch. (Notes file: Wavu lists… <a href="#nu-4">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Low Block Punishment</span>Mike's drill ⚠️ (14 Nov 2026): hold d/f + launch (d+4~4). Victor: Check the input. (Wavu has no d+4~4; the nearest entries are d+4,4 — "must hold D to input" — and d+4,n,4) <a href="#nu-5">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Low Block Punishment</span>Mike's drill ⚠️ (14 Nov 2026): hold d/f + launch (d+4,4,3,3). Victor: Check the input. (Wavu has no d+4,4,3,3; the d+4 strings it lists are d+4,4 / d+4,4,4 /… <a href="#nu-6">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Duck and Launch</span>Mike's drill (14 Nov 2026): crouch and launch (4,4~4). Victor: Duck → ws1. <a href="#nu-7">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Duck and Launch</span>Mike's drill (14 Nov 2026): crouch, stand block. Victor: Duck the 4, block the u+3. Not punishable. <a href="#nu-8">Go to note →</a></li></ul></section><div class="sources">
+<section id="nuances"><h2 id="nuances-h"><span>Defensive Nuances</span><a class="to-top" href="#top">↑ Return to Top</a></h2><p class="nuance-intro">Every Lab (Mike) and Theory (Ledger) note in this guide, in page order. Each link jumps to the note in place.</p><ul class="nuance-list"><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov 2026): crouch, block and punish. Victor: Duck it, or block it all → uf+1,1. <a href="#nu-1">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov 2026): crouch, block and punish. Victor: Duck the highs, stand for the mid → uf+1,1. <a href="#nu-2">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov 2026): −13 punish. Victor: uf+1,1. <a href="#nu-3">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill ⚠️ (14 Nov 2026): hold d/f + launch. Victor: The 4th hit is a mid: crouch-block the lows, stand for the mid → df+2 launch. (Notes file: Wavu lists… <a href="#nu-4">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Low Block Punishment</span>Mike's drill ⚠️ (14 Nov 2026): hold d/f + launch (d+4~4). Victor: Check the input. (Wavu has no d+4~4; the nearest entries are d+4,4 — "must hold D to input" — and d+4,n,4) <a href="#nu-5">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Low Block Punishment</span>Mike's drill ⚠️ (14 Nov 2026): hold d/f + launch (d+4,4,3,3). Victor: Check the input. (Wavu has no d+4,4,3,3; the d+4 strings it lists are d+4,4 / d+4,4,4 /… <a href="#nu-6">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Duck and Launch</span>Mike's drill (14 Nov 2026): crouch and launch (4,4~4). Victor: Duck → ws1. <a href="#nu-7">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Duck and Launch</span>Mike's drill (14 Nov 2026): crouch, stand block. Victor: Duck the 4, block the u+3. Not punishable. <a href="#nu-8">Go to note →</a></li></ul></section><div class="sources" id="sources">
   <strong>Sources</strong><br>
   Frame data from <a href="https://wavu.wiki/t/Lee_movelist">Wavu Wiki — Lee movelist</a> (173 entries) and <a href="https://wavu.wiki/t/Lee_counterplay">Wavu Wiki — Lee counterplay</a> (29 buckets, 81 moves; 3 prose sections — Quick Gameplan, Main Threats, Flowchart 1), downloaded and parsed with the repo's <span class="mono">scripts/fetch_sources.py</span> on 15 November 2026. <a href="https://tekkendocs.com/t8/lee">TekkenDocs — Lee</a> frame data (156 rows) was parsed by the same script and compared to Wavu: 151 moves matched, <strong>no block-frame disagreements</strong>. TekkenDocs notes supplied the high-crush / low-crush / power-crush wording (e.g. b+3+4 power crush 7, HMS.3 8~17, f,f,F+3,4 low crush 1~22).<br>
   <strong>TekkenDocs anti-strat page</strong> (<a href="https://tekkendocs.com/t8/lee/antistrat">community-written</a>), parsed by the script: used for the SSR-close and df+1 SSL advice, the Magic 4 and kick-chain string handling, and the punishment / duckable / plus-on-block checklists. Its frame numbers are claims; Wavu wins. Differences found: df3,2,3 (page -16; Wavu -14); Heat Smash in the punish list (page -15; Wavu and the page's own HEAT section -14); HIT u4 (page "-5c"; Wavu HMS.u+4 <strong>+5c</strong>); 2,1,3 (page -3; Wavu -4); FC df4 into HMS (page "-3oH"; Wavu +3c); WR3 (page +3 on block; Wavu f,f,F+3 -9, f,f,F+3,4 +3); Mist Step low "~i23" (Wavu MS.b,n,4 i21); Heat engagers (page lists b3+4 and HIT u3; Wavu tags df+3,2,3 and HMS.1,1,1 instead); "d,db4 (-17)" has no matching Wavu entry.<br>

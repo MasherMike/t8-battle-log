@@ -124,10 +124,30 @@
   }
   .sources a { color: var(--accent); text-decoration: none; }
 
+  .toc { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: -0.5rem 0 1.5rem; }
+  .toc-label { font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); margin-right: 4px; }
+  .toc a {
+    font-size: 12px; font-weight: 600; letter-spacing: 0.04em; color: var(--accent); text-decoration: none;
+    background: var(--bg2); border: 0.5px solid var(--border); border-radius: 4px; padding: 3px 9px;
+  }
+  .toc a:hover, .toc a:focus-visible { border-color: var(--accent); outline: none; }
+  .toc a.toc-key { color: var(--green); }
+  h2[id], h3[id], .callout[id], .sources[id] { scroll-margin-top: 12px; }
+  html { scroll-behavior: smooth; }
+
+  h2[id], .sources-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .to-top {
+    font-size: 11px; font-weight: 600; letter-spacing: 0.04em; text-transform: none; white-space: nowrap;
+    color: var(--text-muted); text-decoration: none; border: 0.5px solid var(--border);
+    border-radius: 4px; padding: 1px 8px; background: var(--bg2);
+  }
+  .to-top:hover, .to-top:focus-visible { color: var(--accent); border-color: var(--accent); outline: none; }
+  h1[id] { scroll-margin-top: 12px; }
+
   @media print {
     body { background: white; color: black; padding: 1rem; }
     .entry:hover { background: none; }
-    .toggle-bar { display: none; }
+    .toggle-bar, .toc, .to-top { display: none; }
   }
 </style>
 <style id="f-theme">
@@ -272,13 +292,28 @@
 </head>
 <body>
 <header class="guide-head">
-<h1>Anti-Kuma &nbsp;|&nbsp; SSR Default &nbsp;|&nbsp; Mid-Check HBS &nbsp;|&nbsp; Low Parry db2+3</h1>
+<h1 id="top">Anti-Kuma &nbsp;|&nbsp; SSR Default &nbsp;|&nbsp; Mid-Check HBS &nbsp;|&nbsp; Low Parry db2+3</h1>
 <div class="toggle-bar">
   <button class="toggle-btn active" id="p1btn" onclick="setSide(1)">P1 Side</button>
   <button class="toggle-btn" id="p2btn" onclick="setSide(2)">P2 Side</button>
   <span class="side-label" id="side-label">Kuma on P1 side — inputs face right</span>
 </div>
 </header>
+<nav class="toc" aria-label="Jump to section">
+  <span class="toc-label">Jump to</span>
+  <a href="#movement">Movement</a>
+  <a href="#standing-block">Standing Block</a>
+  <a href="#low-block">Low Block</a>
+  <a href="#duck-launch">Duck &amp; Launch</a>
+  <a href="#stances">Stances</a>
+  <a href="#heat">Heat</a>
+  <a href="#throws">Throws</a>
+  <a href="#power-crush">Power Crush &amp; Rage</a>
+  <a href="#counterplay">Counter Play</a>
+  <a href="#stance-check">Stance Check</a>
+  <a href="#nuances">Nuances</a>
+  <a href="#sources">Sources</a>
+</nav>
 <script>
   let flipped = true;
 
@@ -401,7 +436,7 @@ function icons(...notations) {
 
 <!-- ── MOVEMENT: WHICH WAY TO STEP ── -->
 
-<h2>Movement — Which Way to Step</h2>
+<h2 id="movement"><span>Movement — Which Way to Step</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="callout callout-key"><strong>Default: Sidestep RIGHT (SSR).</strong> The TekkenDocs anti-strat Quick overview (community-written) opens with one word: <em>"SSR"</em>. The @Mezerdie sidestep chart (via <span class="mono">sidestep.md</span>) also says <strong>SSR</strong>. Wavu's own per-move notes are thin for Kuma — most of them say <em>either side</em> — and the one clear SSR call is his wake-up. No source contradicts SSR.<br><br><strong>Exceptions:</strong><br>• <strong>Charge moves</strong> (<span class="mono">db+1,2</span>, <span class="mono">ws1,2</span>, <span class="mono">HBS.1,2</span> held): anti-strat says <em>"Full charge extremely linear, SS both ways. Medium charge: SSL seems the most consistent. Smaller charge might require SWL. Tiny delay will hit everything."</em> So against a held charge, step <strong>LEFT</strong>, not right. The anti-strat page also says punishing the <em>first</em> hit (<span class="mono">db+1</span> -10, <span class="mono">ws1</span> -11, <span class="mono">HBS.1</span> -13) beats medium and max hold.<br>• <span class="mono">SS.1+2</span>: Wavu counterplay — <em>"SSL after SS 1+2, or sidewalk the charged second hit."</em><br>• <span class="mono">b,f+2</span> (i15 high, CH launcher): Wavu — <em>"Tracks very well. Duck it when possible."</em> Don't step it.<br>• Four moves are <strong>homing</strong> (list below), and both generic throws home too.<br><br><strong>So the habit is:</strong> SSR in neutral and on his wake-up; SSL when you see him hold a charge; duck <span class="mono">b,f+2</span>.</div>
 <div class="table-wrap"><table class="step-table">
   <thead>
@@ -448,7 +483,7 @@ function icons(...notations) {
 
 <!-- ── STANDING BLOCK PUNISHMENT ── -->
 
-<h2>Standing Block Punishment</h2>
+<h2 id="standing-block"><span>Standing Block Punishment</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="callout callout-warn"><strong>Two traps.</strong> (1) <strong>Bait stops:</strong> Wavu counterplay — <em>"Kuma can stop after 1,1 to bait a punish"</em>, and <span class="mono">uf+3</span> has two extensions with different frames. Confirm the string ended. (2) <strong>Charge levels:</strong> <span class="mono">db+1,2</span>, <span class="mono">ws1,2</span> and <span class="mono">HBS.1,2</span> are punishable uncharged (-13) and half-charged (-12) but <strong>+3</strong> fully charged (**). Many strings can also cancel to HBS with D; Wavu gives no block frame for most of those cancels. Anti-strat flags <strong>pushback</strong> on <span class="mono">f,F+2</span>, <span class="mono">b+3+4</span>, <span class="mono">f+3+4,1+2</span>, <span class="mono">HBS.1+2</span> and <span class="mono">HBS.df+2</span> — use a long-range punisher.</div>
 <div class="tier-label t-low"><span class="tier-text">-10 to -12</span></div>
 <div class="entry t-low">
@@ -656,7 +691,7 @@ function icons(...notations) {
 
 <!-- ── LOW BLOCK PUNISHMENT ── -->
 
-<h2>Low Block Punishment</h2>
+<h2 id="low-block"><span>Low Block Punishment</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="callout "><strong>Reactability tag</strong> (Mike's reaction rule, using the low's fastest startup frame): <span class="react r-yes">Reactable</span> 25f or slower · <span class="react r-mostly">Mostly reactable</span> 21–24f · <span class="react r-no">Not reactable — guess or condition</span> 20f or faster. Startups are from the Wavu movelist (for a string's low hit, Wavu's startup for that hit); a low with no stated startup gets no tag.</div>
 <div class="callout callout-key">Kuma's big lows are slow and very minus: <span class="mono">db+2+3</span> (i32, low-parryable), <span class="mono">f+3+4</span> (i28, -23), <span class="mono">ub+1+2</span> (i31, -17), <span class="mono">qcf+2,2</span> (-18c). His fast ones — <span class="mono">d+4</span>, <span class="mono">db+2</span>, <span class="mono">d+3</span> — are still -15 to -17 and recover crouching, so use WS punishes. Wavu counterplay: <em>"Be ready to low parry his powerful lows and react to his more telegraphed mix-ups."</em> Anti-strat: <em>"Lows are harder to hit on bears, be careful not to whiff."</em></div>
 <div class="tier-label t-low"><span class="tier-text">-10 to -12</span></div>
@@ -799,7 +834,7 @@ function icons(...notations) {
 
 <!-- ── DUCK AND LAUNCH ── -->
 
-<h2>Duck and Launch</h2>
+<h2 id="duck-launch"><span>Duck and Launch</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <h3>String enders — duck the high after blocking the first hit(s)</h3>
 <div class="entry">
   <script>document.write(icons('b2','1'))</script>
@@ -864,7 +899,7 @@ function icons(...notations) {
 
 <!-- ── STANCE COUNTERPLAY ── -->
 
-<h2>Stance Counterplay</h2>
+<h2 id="stances"><span>Stance Counterplay</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <h3>HBS — Hunting Bear Stance</h3>
 <div class="callout callout-key"><strong>Entries (Wavu):</strong> <span class="mono">3+4</span> directly (r15). Plus — <span class="mono">f,F+1+2</span> <strong>+8</strong> on block; <span class="mono">f,f,F+1+2~D</span> +3 on block / +9c on hit; <span class="mono">u+1+2~D</span> and <span class="mono">b+2,1~D</span> +7 on hit; <span class="mono">FUFA.1+2</span> / <span class="mono">FDFA.1+2</span> +6 on hit. Minus — <span class="mono">b+2,1~D</span> -4, <span class="mono">u+1+2~D</span> -7, <span class="mono">FDFA.1+2</span> -12, <span class="mono">b+1~D</span> -13, <span class="mono">db+2~D</span> -17. Also from <span class="mono">b+1+2</span>, <span class="mono">db+1,2</span>, <span class="mono">ws1,2</span>, <span class="mono">uf+3,4,1+2</span> with D (no frames stated). Anti-strat agrees on <span class="mono">ff1+2</span> +8.<br><strong>Can he block?</strong> No source says he can. Wavu: <em>"Can low parry in HBS with F"</em>, and anti-strat: <em>"HBS dash has auto low parry."</em> Wavu counterplay calls HBS low-profile.<br><strong>Lows:</strong> <span class="mono">HBS.2</span> (i21, -15), <span class="mono">HBS.f+3+4</span> (i16, -11), <span class="mono">HBS.b+1+2</span> (i26, -20c).<br><strong>Fastest:</strong> <span class="mono">HBS.1</span> i12 mid (-13). <strong>Power crush:</strong> <span class="mono">HBS.3+4</span> (armor 7~19). <strong>Unbreakable throw:</strong> <span class="mono">HBS.f+1+2</span> i26.<br><strong>Wavu counterplay, "Typical Mix-up":</strong> <em>"Challenge with mid attacks, as the options are relatively slow."</em> Warning: <span class="mono">HBS.d+1+2</span> (i16, -3, launches on CH) is how he checks those challenges.</div>
 <div class="entry">
@@ -961,7 +996,7 @@ function icons(...notations) {
 
 <!-- ── HEAT ── -->
 
-<h2>Heat</h2>
+<h2 id="heat"><span>Heat</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="entry">
   <script>document.write(icons('H.2+3'))</script>
   <span class="frame-data">i13~15 | <strong>±0</strong> | Mid, Mid | Heat Smash | Attack throw on 1st hit | 10 chip</span>
@@ -1009,7 +1044,7 @@ function icons(...notations) {
 
 <!-- ── THROWS ── -->
 
-<h2>Throws</h2>
+<h2 id="throws"><span>Throws</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="entry">
   <script>document.write(icons('1+3'))</script>
   <span class="frame-data">i12~14 | Break 1 or 2 (Wavu) | Homing | 35 dmg</span>
@@ -1038,7 +1073,7 @@ function icons(...notations) {
 
 <!-- ── POWER CRUSH & RAGE ART ── -->
 
-<h2>Power Crush &amp; Rage Art</h2>
+<h2 id="power-crush"><span>Power Crush &amp; Rage Art</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="entry">
   <script>document.write(icons('b1'))</script>
   <span class="frame-data">i22~23 | -13 (-3 after absorbing) | Mid | Power crush 7~21</span>
@@ -1060,7 +1095,7 @@ function icons(...notations) {
 
 <!-- ── GENERAL COUNTER PLAY ── -->
 
-<h2>General Counter Play</h2>
+<h2 id="counterplay"><span>General Counter Play</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="callout callout-key"><strong>Mike's drills (14 Nov 2026)</strong>, checked against Wavu Wiki. Panda shares these moves. ⚠️ = Wavu disagrees or doesn't list it.<br>
 ✅ <span class="mono">d/b+4</span> — block and launch. <em>Wavu: low · −23 · he recovers crouching.</em> Victor: <b>ws1</b>.<br>
 ✅ <span class="mono">f+2,1</span> — crouch and launch. <em>Wavu: high, high · −5.</em> Victor: Duck → launch the whiff (<b>ws1</b>).<br>
@@ -1134,7 +1169,7 @@ function icons(...notations) {
 
 <!-- ── STANCE CHECK ── -->
 
-<h2>Stance Check — can a jab interrupt his plus stance entries?</h2>
+<h2 id="stance-check"><span>Stance Check — can a jab interrupt his plus stance entries?</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="callout ">Arithmetic only, all from Wavu. <strong>Effective startup = his raw startup − his frame advantage.</strong> Your jab is 10f, so effective i9 or faster → <em>jab can't interrupt</em>; exactly i10 → <em>trades</em>; i11 or slower → <em>a 10f jab interrupts</em>. Where Wavu gives a range, the fastest frame is used (and the lower advantage of an advantage range). Only entries with a <strong>stated plus</strong> advantage are covered.<br>Mike's rule: a character can't block in a unique stance unless a source says otherwise. No source says Kuma can block in HBS, ROL or SIT — but Wavu says he <strong>can low parry in HBS</strong> with F.<br><strong>State changes the read:</strong> a standing jab is a high, so it whiffs against crouching moves — {m("HBS.1+2")} (1~18), {m("HBS.2")} (1~), {m("HBS.b+1+2")} (1~67). {m("HBS.3+4")} is a <strong>power crush</strong> (7~19) and absorbs the jab. Wavu counterplay calls HBS low-profile and says to <strong>challenge with mids</strong>.</div>
 <h3>HBS — f,F+1+2 (+8 on block), f,f,F+1+2~D (+3 on block, +9c on hit), u+1+2~D and b+2,1~D (+7 on hit), FUFA.1+2 / FDFA.1+2 (+6 on hit)</h3>
 <div class="table-wrap"><table class="step-table">
@@ -1181,7 +1216,7 @@ function icons(...notations) {
 <div class="note">Not tabled: SS.1+2 ("Transition to +12 +3 HBS with D" — Wavu doesn't say which number is block and which is hit), and the Heat rolls from FC/SIT (+1~+6, too small to matter against i10+ roll moves except ROL.1+2).</div>
 <div class="note">Summary: in HBS at any plus, HBS.1 (i12) beats a jab. At +3 the rest are jab-able by timing — but HBS.1+2, HBS.2 and HBS.b+1+2 crouch and HBS.3+4 armors. At +8 HBS.df+2, HBS.d+1+2 and HBS.f+3+4 also beat it, and at +9 HBS.1+2 trades. From ROL at +5, ROL.1+2 beats a jab and ROL.1 trades; after a Heat roll at +14, everything except ROL.4 does. After u+3+4 (+10), SIT.1 and SIT.3+4 are jab-able by timing but SIT.2 (eff. i9) is not; after the wake-up get-up punch (+18), none are.</div>
 
-<section id="nuances"><h2 id="nuances-h"><span>Defensive Nuances</span></h2><p class="nuance-intro">Every Lab (Mike) and Theory (Ledger) note in this guide, in page order. Each link jumps to the note in place.</p><ul class="nuance-list"><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov): −10 punish. Victor: 1,2. <a href="#nu-1">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov): −13 punish. Victor: uf+1,1. <a href="#nu-2">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov): launch or best punish. Victor: df+2 (i15) launch. <a href="#nu-3">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov): launch or best punish. Victor: df+2 launch. <a href="#nu-4">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Low Block Punishment</span>Mike's drill (14 Nov): block and launch or best punish. Victor: ws1. <a href="#nu-5">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Low Block Punishment</span>Mike's drill (14 Nov): react, block and launch. Victor: Crouch-block the low → ws1. <a href="#nu-6">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Low Block Punishment</span>Mike's drill (14 Nov): block and launch. Victor: ws1. <a href="#nu-7">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Duck and Launch</span>Mike's drill (14 Nov): crouch and launch. Victor: Duck → launch the whiff (ws1). <a href="#nu-8">Go to note →</a></li><li><span class="theory-badge">Theory</span><span class="nuance-sec">Throws</span>Theory (Ledger): Wavu marks it th(h) — a high throw — so crouching should beat it, and i26 gives time to see it. Anti-strat: "Practice reacting." The… <a href="#nu-9">Go to note →</a></li></ul></section><div class="sources">
+<section id="nuances"><h2 id="nuances-h"><span>Defensive Nuances</span><a class="to-top" href="#top">↑ Return to Top</a></h2><p class="nuance-intro">Every Lab (Mike) and Theory (Ledger) note in this guide, in page order. Each link jumps to the note in place.</p><ul class="nuance-list"><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov): −10 punish. Victor: 1,2. <a href="#nu-1">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov): −13 punish. Victor: uf+1,1. <a href="#nu-2">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov): launch or best punish. Victor: df+2 (i15) launch. <a href="#nu-3">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov): launch or best punish. Victor: df+2 launch. <a href="#nu-4">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Low Block Punishment</span>Mike's drill (14 Nov): block and launch or best punish. Victor: ws1. <a href="#nu-5">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Low Block Punishment</span>Mike's drill (14 Nov): react, block and launch. Victor: Crouch-block the low → ws1. <a href="#nu-6">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Low Block Punishment</span>Mike's drill (14 Nov): block and launch. Victor: ws1. <a href="#nu-7">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Duck and Launch</span>Mike's drill (14 Nov): crouch and launch. Victor: Duck → launch the whiff (ws1). <a href="#nu-8">Go to note →</a></li><li><span class="theory-badge">Theory</span><span class="nuance-sec">Throws</span>Theory (Ledger): Wavu marks it th(h) — a high throw — so crouching should beat it, and i26 gives time to see it. Anti-strat: "Practice reacting." The… <a href="#nu-9">Go to note →</a></li></ul></section><div class="sources" id="sources">
   <strong>Sources</strong><br>
   Frame data from <a href="https://wavu.wiki/t/Kuma_movelist">Wavu Wiki — Kuma movelist</a> (142 unique entries) and <a href="https://wavu.wiki/t/Kuma_counterplay">Wavu Wiki — Kuma counterplay</a> (22 buckets incl. 3 standing punishment buckets; prose: Quick Gameplan, Neutral Hurtbox, Combo Hurtbox, plus per-move Property/Counterplay notes read from the saved page), downloaded and parsed with the repo's <span class="mono">scripts/fetch_sources.py</span> on 13 November 2026. <a href="https://tekkendocs.com/t8/kuma">TekkenDocs — Kuma</a> frame data (142 rows) was parsed by the same script and compared to Wavu: 142 moves matched, <strong>no block-frame disagreements</strong>.<br>
   <strong>TekkenDocs anti-strat page</strong> (<a href="https://tekkendocs.com/t8/kuma/antistrat">community-written</a>), parsed by the script: used for the Tier 2 Movement default ("SSR"), the charge-move step notes, string notes and the punishment / plus / duckable checklists. Its frame numbers are claims; Wavu wins. Differences found: Heat Smash (page "+10oB", Wavu ±0); f+3+4 (page -28, Wavu -23); HBS.3+4 (page -12~-7, Wavu -14); HBS d+1+2 (page "-9 HBS", Wavu -3); SIT.2 and SIT.1 (page -15~-14, Wavu -12); HBS.b+1+2 (page -25~-22, Wavu -20c); ws1 (page -12, Wavu -11); H.df+2+3 (page "+5 / +9 charged", Wavu ±0 / +5); Heat Engager list (page: 1+2, b1, b1+2, WR1+2, HBS d1+2; Wavu tags: 1+2, b+1+2, qcf+2,1, f,f,F+1+2, HBS.3+4); the page calls the unbreakable HBS throw "HBS1+2", which is HBS.f+1+2 on Wavu. It also lists 2,1 as a "low minus" move; Wavu has 2,1 as high, mid.<br>

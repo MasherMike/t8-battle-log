@@ -117,10 +117,30 @@
   }
   .sources a { color: var(--accent); text-decoration: none; }
 
+  .toc { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: -0.5rem 0 1.5rem; }
+  .toc-label { font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); margin-right: 4px; }
+  .toc a {
+    font-size: 12px; font-weight: 600; letter-spacing: 0.04em; color: var(--accent); text-decoration: none;
+    background: var(--bg2); border: 0.5px solid var(--border); border-radius: 4px; padding: 3px 9px;
+  }
+  .toc a:hover, .toc a:focus-visible { border-color: var(--accent); outline: none; }
+  .toc a.toc-key { color: var(--green); }
+  h2[id], h3[id], .callout[id], .sources[id] { scroll-margin-top: 12px; }
+  html { scroll-behavior: smooth; }
+
+  h2[id], .sources-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .to-top {
+    font-size: 11px; font-weight: 600; letter-spacing: 0.04em; text-transform: none; white-space: nowrap;
+    color: var(--text-muted); text-decoration: none; border: 0.5px solid var(--border);
+    border-radius: 4px; padding: 1px 8px; background: var(--bg2);
+  }
+  .to-top:hover, .to-top:focus-visible { color: var(--accent); border-color: var(--accent); outline: none; }
+  h1[id] { scroll-margin-top: 12px; }
+
   @media print {
     body { background: white; color: black; padding: 1rem; }
     .entry:hover { background: none; }
-    .toggle-bar { display: none; }
+    .toggle-bar, .toc, .to-top { display: none; }
   }
 </style>
 <style id="f-theme">
@@ -263,12 +283,26 @@
 </style>
 </head>
 <body>
-<h1>Anti-Eddy  |  SSR  |  Mids Beat RLX  |  HSP Can't Block</h1>
+<h1 id="top">Anti-Eddy  |  SSR  |  Mids Beat RLX  |  HSP Can't Block</h1>
 <div class="toggle-bar">
 <button class="toggle-btn active" id="p1btn" onclick="setSide(1)">P1 Side</button>
 <button class="toggle-btn" id="p2btn" onclick="setSide(2)">P2 Side</button>
 <span class="side-label" id="side-label">Eddy on P1 side — inputs face right</span>
 </div>
+<nav class="toc" aria-label="Jump to section">
+  <span class="toc-label">Jump to</span>
+  <a href="#movement">Movement</a>
+  <a href="#standing-block">Standing Block</a>
+  <a href="#low-block">Low Block</a>
+  <a href="#duck-launch">Duck &amp; Launch</a>
+  <a href="#stances">Stances</a>
+  <a href="#heat">Heat</a>
+  <a href="#throws">Throws</a>
+  <a href="#power-crush">Power Crush &amp; Rage</a>
+  <a href="#counterplay">Counter Play</a>
+  <a href="#nuances">Nuances</a>
+  <a href="#sources">Sources</a>
+</nav>
 <script>
   let flipped = true;
 
@@ -382,7 +416,7 @@ function icons(...notations) {
 }
 </script>
 <!-- ── MOVEMENT: WHICH WAY TO STEP ── -->
-<h2>Movement — Which Way to Step</h2>
+<h2 id="movement"><span>Movement — Which Way to Step</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="callout callout-key"><strong>Default: Sidestep / sidewalk RIGHT (SSR / SWR).</strong> The @Mezerdie sidestep chart calls SSR for Eddy, and the little per-move data that exists leans the same way: every string Wavu documents as whiffing to a step loses to <em>SWR</em> — <span class="mono">RLX.2,4</span>, <span class="mono">1,2,4~3</span> and <span class="mono">1,2,4~4</span>. Wavu's counterplay page adds the general rule: "Eddy's moves are usually as evasive as they are punishable" — if something isn't punishable on block, it's usually steppable.<br/><br/><strong>The exception is his sweep.</strong> <span class="mono">db+3</span> (Rasteira Forte, i28 low) "has good right sidestep tracking" — it's the one move noted to catch your SSR. It's slow and -14c, so the fix is to crouch-block it rather than step it. <strong>Also don't step his homing tools</strong> — <span class="mono">f+3</span>, <span class="mono">uf+4</span> and <span class="mono">qcb+4</span> (list below). Two of the three are highs: duck them instead.</div>
 <div class="table-wrap"><table class="step-table">
 <thead>
@@ -418,7 +452,7 @@ function icons(...notations) {
 <span class="frame-data">Generic throws 1+3 and 2+4 are homing | Break 1 or 2</span>
 </div>
 <!-- ── STANDING BLOCK PUNISHMENT ── -->
-<h2>Standing Block Punishment</h2>
+<h2 id="standing-block"><span>Standing Block Punishment</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="tier-label t-low"><span class="tier-text">-10 to -12</span></div>
 <div class="entry">
 <script>document.write(icons('uf3'))</script>
@@ -568,7 +602,7 @@ function icons(...notations) {
 <span class="frame-data">i20 | -18 | Rage Art | Power Crush (pc8~)</span>
 </div>
 <!-- ── LOW BLOCK PUNISHMENT ── -->
-<h2>Low Block Punishment</h2>
+<h2 id="low-block"><span>Low Block Punishment</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="callout">Almost every Eddy low recovers crouching (<span class="mono">c</span> suffix) — punish with your WS launcher, not a standing one.</div>
 <div class="tier-label t-low"><span class="tier-text">-10 to -12</span></div>
 <div class="entry">
@@ -670,7 +704,7 @@ function icons(...notations) {
 </div>
 <div class="note">Without the ,3 follow-up, this is a full launch</div>
 <!-- ── DUCK AND LAUNCH ── -->
-<h2>Duck and Launch</h2>
+<h2 id="duck-launch"><span>Duck and Launch</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <h3>String enders — duck the high after blocking the first hit(s)</h3>
 <div class="entry">
 <script>document.write(icons('RLX.2','4'))</script>
@@ -762,7 +796,7 @@ function icons(...notations) {
 <span class="frame-data">i16~18 | -5 | Homing</span>
 </div>
 <!-- ── STANCE COUNTERPLAY ── -->
-<h2>Stance Counterplay</h2>
+<h2 id="stances"><span>Stance Counterplay</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="callout callout-key"><strong>The rule for the whole matchup:</strong> Wavu — "It is crucial to not let him loop his stance pressure." HSP and RLX feed into each other (<span class="mono">HSP.n,d</span> → RLX, <span class="mono">RLX.n,d</span> → HSP). Your job is to find the turn each time he enters one.</div>
 <h3>HSP — Bananeira (handstand)</h3>
 <div class="callout">Entered raw with <span class="mono">f+1+2</span> / <span class="mono">b+1+2</span>, or from strings: <span class="mono">2,3</span> (-8, per Wavu counterplay), <span class="mono">3,3</span>, <span class="mono">b+1,4</span> (-8), <span class="mono">1,2</span>+F (-5), <span class="mono">f,F+4</span> (-12), <span class="mono">f,f,F+3</span> (<strong>+8</strong> on block), <span class="mono">H.3+4</span> (+5), and cancels off <span class="mono">f+3,4</span> (-14), <span class="mono">uf+3</span> (-14), <span class="mono">RLX.4,3+4</span> (-21), <span class="mono">b+4,4</span> (-26), <span class="mono">ws4,4,4</span> (-28).<br/><strong>Can he block?</strong> <strong>No</strong> — Wavu: "Cannot block in stance"; he must drop to RLX to block. <strong>Lows:</strong> none, except <span class="mono">MD.HSP.3+4</span> once he has Mandinga (-14). <strong>Fastest move:</strong> <span class="mono">HSP.4</span> at i12 (-1). <strong>Watch:</strong> <span class="mono">HSP.1+2</span> power crush (pc7~21), <span class="mono">HSP.3</span> crushes highs 6~18, and the <span class="mono">HSP.1+3</span> throw is unbreakable.</div>
@@ -841,7 +875,7 @@ function icons(...notations) {
 <h3>Mandinga — his level-up</h3>
 <div class="callout">Mandinga level rises on hit of <span class="mono">db+4,4</span>, <span class="mono">uf+1,3</span>, <span class="mono">qcb+4</span>, <span class="mono">HSP.2,3</span> and <span class="mono">RLX.3,3</span>. At level 1+ his <span class="mono">f+1+2</span> / <span class="mono">b+1+2</span> handstand entries <strong>auto-parry lows</strong> and go to Ogum Mandinga, and the <span class="mono">MD.HSP.3+4</span> / <span class="mono">MD.HSP.b+4</span> moves unlock (the HSP low, and a +5 mid). Once he's leveled, stop throwing lows at his handstand.</div>
 <!-- ── HEAT ── -->
-<h2>Heat</h2>
+<h2 id="heat"><span>Heat</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="entry">
 <script>document.write(icons('H.2+3'))</script>
 <span class="frame-data">Heat Smash | Mid | i18~19 | <strong>+6 oB</strong> | 55 dmg | Goes to RLX on block</span>
@@ -885,7 +919,7 @@ function icons(...notations) {
 </div>
 <div class="note">Very plus but high — duck it on read</div>
 <!-- ── THROWS ── -->
-<h2>Throws</h2>
+<h2 id="throws"><span>Throws</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="callout">Generic throws are i12~14 and homing. <strong>Three of his throws can't be broken at all</strong> — d+1+3, d+2+4 (both mid-level throws) and HSP.1+3 (high).</div>
 <div class="entry">
 <script>document.write(icons('1+3'))</script>
@@ -919,7 +953,7 @@ function icons(...notations) {
 <span class="frame-data">High throw | 26 | i23~24 | <strong>No break</strong> — duck it</span>
 </div>
 <!-- ── POWER CRUSH & RAGE ── -->
-<h2>Power Crush &amp; Rage Art</h2>
+<h2 id="power-crush"><span>Power Crush &amp; Rage Art</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="entry">
 <script>document.write(icons('b3+4'))</script>
 <span class="frame-data"><strong>HIGH</strong> power crush | i20~21 | -9 | pc7~19 | Balcony Break | +0 and 10 chip after absorbing</span>
@@ -939,7 +973,7 @@ function icons(...notations) {
 </div>
 <div class="callout">His standing power crush (<span class="mono">b+3+4</span>) is a <strong>high</strong> — ducking beats it clean. His handstand power crush and Rage Art are mids — block and punish those.</div>
 <!-- ── GENERAL COUNTER PLAY ── -->
-<h2>General Counter Play</h2>
+<h2 id="counterplay"><span>General Counter Play</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="callout callout-key"><strong>Mike's Eddy drills (14 Nov 2026)</strong> — frames checked against Wavu Wiki:<br/>
 <span class="mono">4,4</span> SSR → launch the whiff · <span class="mono">ws4,4</span> SSR → launch (or duck the ,4) · <span class="mono">b+1,4,3,3+4</span> SSR → punish (−12 on block)<br/>
 <span class="mono">df+1,3</span> crouch the ,3 → <span class="mono">ws1</span> · <span class="mono">df+3</span> −16~−18 → <span class="mono">df+2</span> launch · <span class="mono">u+2</span> −13 → <span class="mono">uf+1,1</span><br/>
@@ -1024,7 +1058,7 @@ function icons(...notations) {
 <div class="entry"><span class="stance" style="margin-right:6px;">FUFT.b+3+4</span><span class="frame-data">Wake-up kick | i16~28 | <strong>-15~-27</strong> | Mid</span></div>
 <div class="note">His getup kick from face-up — block it and punish</div>
 <div class="callout"><strong>Also from the anti-strat page:</strong> float him out of handstand whenever you can, fast lows are a decent answer to it, and use <em>mids</em> to punish moves that end in RLX (Negativa ducks highs). <em>TekkenDocs-only notes.</em></div>
-<section id="nuances"><h2 id="nuances-h"><span>Defensive Nuances</span></h2><p class="nuance-intro">Every Lab (Mike) and Theory (Ledger) note in this guide, in page order. Each link jumps to the note in place.</p><ul class="nuance-list"><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov): SSR, react and punish. On block it's −12 → 2,2,2 or 2,1~F; Wavu also lists an i8 interrupt from the 3rd block. Wavu has no step note for… <a href="#nu-1">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov): −13 → uf+1,1 (i13). <a href="#nu-2">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov): launch it. −16 to −18 depending on distance, so your i15 df+2 launcher is guaranteed either way. <a href="#nu-3">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Low Block Punishment</span>Mike's drill (14 Nov): 21f low, −14c → ws1+2 or uf+1,1. Same answer as f,F+3. <a href="#nu-4">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Low Block Punishment</span>Mike's drill (14 Nov): 21f low, −14 and he recovers crouching → ws1+2 (safe) or uf+1,1 (calm). Wavu lists it as f,F+3. <a href="#nu-5">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Duck and Launch</span>Mike's drill (14 Nov): crouch the ,3 and launch: ws1. <a href="#nu-6">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Duck and Launch</span>Mike's drill (14 Nov): SSR, react and launch. If you block the first hit instead, the ,4 is high: duck it and ws1. Wavu has no step note — the SSR is from your… <a href="#nu-7">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">General Counter Play</span>Mike's drill (14 Nov): SSR, then launch the whiff. On block it's only −7 (no launch), so the step is the punish. Wavu has no step note for 4,4 — the SSR is… <a href="#nu-8">Go to note →</a></li></ul></section><div class="sources">
+<section id="nuances"><h2 id="nuances-h"><span>Defensive Nuances</span><a class="to-top" href="#top">↑ Return to Top</a></h2><p class="nuance-intro">Every Lab (Mike) and Theory (Ledger) note in this guide, in page order. Each link jumps to the note in place.</p><ul class="nuance-list"><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov): SSR, react and punish. On block it's −12 → 2,2,2 or 2,1~F; Wavu also lists an i8 interrupt from the 3rd block. Wavu has no step note for… <a href="#nu-1">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov): −13 → uf+1,1 (i13). <a href="#nu-2">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Standing Block Punishment</span>Mike's drill (14 Nov): launch it. −16 to −18 depending on distance, so your i15 df+2 launcher is guaranteed either way. <a href="#nu-3">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Low Block Punishment</span>Mike's drill (14 Nov): 21f low, −14c → ws1+2 or uf+1,1. Same answer as f,F+3. <a href="#nu-4">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Low Block Punishment</span>Mike's drill (14 Nov): 21f low, −14 and he recovers crouching → ws1+2 (safe) or uf+1,1 (calm). Wavu lists it as f,F+3. <a href="#nu-5">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Duck and Launch</span>Mike's drill (14 Nov): crouch the ,3 and launch: ws1. <a href="#nu-6">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">Duck and Launch</span>Mike's drill (14 Nov): SSR, react and launch. If you block the first hit instead, the ,4 is high: duck it and ws1. Wavu has no step note — the SSR is from your… <a href="#nu-7">Go to note →</a></li><li><span class="lab-badge">Lab</span><span class="nuance-sec">General Counter Play</span>Mike's drill (14 Nov): SSR, then launch the whiff. On block it's only −7 (no launch), so the step is the punish. Wavu has no step note for 4,4 — the SSR is… <a href="#nu-8">Go to note →</a></li></ul></section><div class="sources" id="sources">
 <strong>Sources</strong><br/>
   Frame data from <a href="https://wavu.wiki/t/Eddy_movelist">Wavu Wiki — Eddy movelist</a> (generic, directional, Heat and motion-input sections) and <a href="https://wavu.wiki/t/Eddy_counterplay">Wavu Wiki — Eddy counterplay</a>, including its prose on 1,3, 2,3, 3,3, b1, RLX.3,3, RLX.2,4 and stance looping. The Wavu movelist read was truncated at its Crouch section, so while-standing, full-crouch, sidestep, HSP, RLX, Mandinga, throw and power-crush rows come from <a href="https://tekkendocs.com/t8/eddy">TekkenDocs — Eddy</a>.<br/>
 <strong>Movement section:</strong> the SSR default is Tier 2 — the <a href="https://tekkendocs.com/t8/sidestep-chart.webp">TekkenDocs sidestep chart</a> (community chart by @Mezerdie), entry labelled "Season 1". The table rows are Tier 1, quoted from per-move whiff/tracking notes on Wavu and TekkenDocs; they agree with the chart. Nothing on this page is lab-tested.<br/>
