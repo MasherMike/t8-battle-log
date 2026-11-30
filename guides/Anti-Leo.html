@@ -1228,7 +1228,7 @@ function icons(...notations) {
   <strong>Movement section:</strong> Tier 1 (Wavu per-move whiff notes) sets the SSR default; Tier 2 (anti-strat "Weak to SSR") and the <a href="https://tekkendocs.com/t8/sidestep-chart.webp">TekkenDocs sidestep chart</a> (community chart by @Mezerdie, via sidestep.md) agree.<br>
   <strong>Low reactability tags:</strong> Mike's reaction rule (25f+ reactable, 21–24f mostly, ≤20f not), applied to Wavu's fastest startup frame of the low hit.<br>
   <strong>Stance Check:</strong> arithmetic on Wavu startup and stated block advantage; KNK blocking from the Wavu counterplay page, BOK/CD "cannot block" from the Wavu movelist.<br>
-  <strong>Lab (Mike):</strong> nothing in this guide is lab-tested yet. Ranked record at queue time: 2-6.<br>
+  <strong>Lab (Mike):</strong> nothing in this guide is lab-tested yet. Ranked record at queue time: 2-6. Ranked record check, 30 November 2026 (<span class="mono">data/battles.jsonl</span>, ranked only, games through 28 Nov): 5-15 as Victor, 8-18 across all characters; last 90 days 5-11 (Victor 3-9, King 2-2).<br>
   <strong>Lab drill — training wheels:</strong> (1) Stage 1 — dummy throws a standalone <span class="mono">d+4</span>; block it low, then SSR right away, 20-rep sets, until 18/20 on three straight sets (direction only, timing untested). (2) Same with a standalone <span class="mono">uf+2</span> → SSR. Stage 2 — the real <span class="mono">d+4,2</span> and <span class="mono">uf+2,1</span> with randomized timing, one branch at a time. Stage 3 — mix <span class="mono">uf+2,1</span> with plain <span class="mono">uf+2</span> (-14~-11, punish instead) and <span class="mono">uf+2~BOK</span> (-11, BOK can't block), and add <span class="mono">b+1,4</span> (SSL) vs <span class="mono">b+1,1+2</span> (tracks — block and punish) so the step becomes a read. Leo can cancel many strings into a stance, so Stage 3 is where the real decision lives. Weaknesses: a standalone opener has no follow-up on a clock, recovers differently from the same hit inside a string, and knowing it's coming removes the read. Rep counts are a heuristic. Cap a session at around 100–150 reps, stop if accuracy falls 15 points, and go back a stage if a stage drops under 60% for two sets.<br>
   <strong>To test — Theory (Ledger):</strong><br>
   • KNK.1 at +9: Wavu counterplay says a 10f jab beats it; the arithmetic (i18 − 9 = i9) says it doesn't. Which is right?<br>
@@ -1237,7 +1237,8 @@ function icons(...notations) {
   • b+4,1~4 17f gap: does an i10–i15 move cleanly interrupt the knee?<br>
   • db+1+2~BOK (-12) and uf+2~BOK (-11): BOK can't block — does a normal -12 / -11 punish land, or does BOK's crouch make highs whiff?<br>
   • b+1,4 SSL from 1st block — and does that SSL lose to b+1,1+2 (tracks)?<br>
-  <strong>Revision, 14 November 2026:</strong> added Mike's 8 drill notes, each checked against Wavu Wiki and paired with a Victor answer from his punish table; ⚠️ marks where Wavu disagrees or doesn't list the move.
+  <strong>Revision, 14 November 2026:</strong> added Mike's 8 drill notes, each checked against Wavu Wiki and paired with a Victor answer from his punish table; ⚠️ marks where Wavu disagrees or doesn't list the move.<br>
+  <strong>Revision, 30 November 2026 (refresh):</strong> frame data unchanged. Re-fetched all four sources with <span class="mono">scripts/fetch_sources.py</span> and checked every row against the Wavu movelist (still 148 entries; counterplay still 4 buckets and 1 prose section): startup, block, hit level and notes all match. TekkenDocs now has 142 rows (was 140); still 131 matched with Wavu and no block-frame disagreements. Mike's 8 drills re-checked: no new ⚠️. Ranked record check added above.
 </div>
 </body>
 </html>
