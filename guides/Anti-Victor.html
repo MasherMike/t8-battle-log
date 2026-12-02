@@ -534,7 +534,7 @@ function icons(...notations) {
   </tbody>
 </table>
 
-<div class="callout">The SSR default is sourced from the TekkenDocs sidestep chart. Every per-move row above is <strong>lab-tested, not wiki-verified</strong> — Wavu's Left/Right Tracking columns are blank across Victor's entire movelist, and neither Wavu's nor TekkenDocs' frame data carries a single "whiffs vs SSR/SSL" note on him. Re-confirm in practice before trusting a row in a set.</div>
+<div class="callout">The SSR default is sourced from the TekkenDocs sidestep chart. Every per-move row above is <strong>lab-tested, not wiki-verified</strong> — Wavu's Left/Right Tracking columns are blank across Victor's entire movelist, and neither Wavu's nor TekkenDocs' frame data carries a single "whiffs vs SSR/SSL" note on him. The one step note either source now carries is on <span class="mono">ub2</span> (and charged ub2): "Has good right sidestep tracking" (Wavu and TekkenDocs, checked 2 December 2026), which agrees with the ub2 row. Re-confirm in practice before trusting a row in a set.</div>
 
 <h3>Homing — don't step these at all</h3>
 <div class="entry">
@@ -1072,11 +1072,13 @@ function icons(...notations) {
 <div class="sources">
   <strong>Sources</strong><br>
   Frame data verified against <a href="https://wavu.wiki/t/Victor_movelist">Wavu Wiki — Victor movelist</a> and <a href="https://wavu.wiki/t/Victor_counterplay">Wavu Wiki — Victor counterplay</a>, cross-checked against <a href="https://tekkendocs.com/t8/victor">TekkenDocs — Victor</a>.<br>
-  <strong>Movement section:</strong> the SSR default is from the <a href="https://tekkendocs.com/t8/sidestep-chart.webp">TekkenDocs sidestep chart</a> (community chart by @Mezerdie). The homing list is wiki-sourced. Every per-move SSR / SSL / SWR / SWL row is <strong>lab-tested and not wiki-verified</strong> — Wavu's Left/Right Tracking columns are blank across Victor's entire movelist, and neither source carries a "whiffs vs step" note on him.<br>
+  <strong>Movement section:</strong> the SSR default is from the <a href="https://tekkendocs.com/t8/sidestep-chart.webp">TekkenDocs sidestep chart</a> (community chart by @Mezerdie). The homing list is wiki-sourced. Every per-move SSR / SSL / SWR / SWL row is <strong>lab-tested and not wiki-verified</strong> — Wavu's Left/Right Tracking columns are blank across Victor's entire movelist, and neither source carries a "whiffs vs step" note on him; since then both list ub2 and charged ub2 as "Has good right sidestep tracking," matching the lab row.<br>
+  <strong>Ranked record:</strong> 7-4 when the guide was built (3 October 2026; that figure predates the ranked-only rule). Ranked record check, 2 December 2026 (<span class="mono">data/battles.jsonl</span>, ranked only, games through 28 Nov): 12-7 as Victor, 19-11 across all characters; last 90 days 4-7 (Victor 0-4, King 4-3).<br>
   Heat-time restore notes on IAI.3 and IAI.d1+2 are from the in-game movelist.<br>
   Re-verified against Wavu on 3 October 2026 — the movelist is unchanged since its 17 September 2026 edit, and every hit level here matches it (Wavu's capital M means a mid that hits grounded opponents, not a special mid; this doc's only special mids — df+3,4,2, ws3,2 and the IAI.d+2 projectiles — are lowercase sm or SM on Wavu).<br>
   Further reading: Spag's Anti-Victor Tutorial · Joey Fury's Block and Punish Guide: Anti-Victor (both linked from the Wavu counterplay page).<br>
-  <strong>Revision, 16 October 2026:</strong> read the <a href="https://tekkendocs.com/t8/victor/antistrat">TekkenDocs Victor anti-strat page</a> for the first time and added its notes that weren't already here (IAI throw rule, the IAI.3 check-and-block plan, the IAI.1,2,2 punish, 2,2 vs 2,1) plus uf+3. Every existing entry re-checked against the full Wavu movelist; no frame changes needed.
+  <strong>Revision, 16 October 2026:</strong> read the <a href="https://tekkendocs.com/t8/victor/antistrat">TekkenDocs Victor anti-strat page</a> for the first time and added its notes that weren't already here (IAI throw rule, the IAI.3 check-and-block plan, the IAI.1,2,2 punish, 2,2 vs 2,1) plus uf+3. Every existing entry re-checked against the full Wavu movelist; no frame changes needed.<br>
+  <strong>Revision, 2 December 2026 (refresh):</strong> frame data unchanged. Re-fetched all four sources with <span class="mono">scripts/fetch_sources.py</span> and checked every row against the Wavu movelist (129 entries; counterplay 3 buckets and 1 prose section): startup, block, hit level and notes all match. TekkenDocs has 122 rows, all matched with Wavu, no block-frame disagreements. New since the last check: Wavu and TekkenDocs both note ub2 "Has good right sidestep tracking" (Movement evidence callout updated; the lab rows are unchanged). No notes file for Victor, so no drills to re-check. Ranked record check added above.
 </div>
 
 
