@@ -480,11 +480,11 @@ function icons(...notations) {
 <div class="note">Block and punish at −13</div>
 <div class="entry">
   <script>document.write(icons('1+3'))</script>
-  <span class="frame-data">Throw | i12 | Homing | Break 1</span>
+  <span class="frame-data">Throw | i12~14 | Homing | Break 1 or 2</span>
 </div>
 <div class="entry">
   <script>document.write(icons('2+4'))</script>
-  <span class="frame-data">Throw | i12 | Homing | Break 2</span>
+  <span class="frame-data">Throw | i12~14 | Homing | Break 1 or 2</span>
 </div>
 
 <!-- ── STANDING BLOCK PUNISHMENT ── -->
@@ -599,7 +599,7 @@ function icons(...notations) {
 
 <h2 id="low-block"><span>Low Block Punishment</span><a class="to-top" href="#top">↑ Return to Top</a></h2>
 <div class="callout ">After a blocked low you're crouching, so use the crouching rows of your <a href="https://claude.ai/artifact/71mLdDboC8WMRivXQd5qXt" style="color:var(--accent)">Victor Punish Sheet</a>: −11/−12 <span class="mono">ws4</span> · −13/−14 <span class="mono">ws1+2</span> or <span class="mono">uf+1,1</span> · −15+ <span class="mono">ws1</span> launch.<br><br>
-<strong>Every Shaheen low is punishable.</strong> None of them is safer than −12, and most of them are slow (i16–i22). Several of his lows can cancel into SNK with DF; that changes the number, not the answer, since the cancel still leaves him at −10 or worse.</div>
+<strong>Every Shaheen low is punishable.</strong> None of them is safer than −12, and most of them are slow (i16–i22); the exception is <span class="mono">d+3+4</span> at i12, and it's −15. Several of his lows can cancel into SNK with DF; that changes the number, not the answer, since the cancel still leaves him at −10 or worse.</div>
 <div class="tier-label t-low"><span class="tier-text">-10 to -12</span></div>
 <div class="entry t-low">
   <script>document.write(icons('d4'))</script>
@@ -638,6 +638,11 @@ function icons(...notations) {
   <span class="frame-data">Heat Smash | Low, hit-throw | i20~21 | <span class="blk">-14</span> | 8 chip</span>
 </div>
 <div class="tier-label t-high"><span class="tier-pill">-15+</span></div>
+<div class="entry t-high">
+  <script>document.write(icons('d3+4'))</script>
+  <span class="frame-data">Low | i12 | <span class="blk">-15</span> | Crouches from frame 4 | Recovers crouching</span>
+</div>
+<div class="note">His fastest low (6 damage, −4 on hit), too fast to react to | Punish with your WS launcher when you do block it</div>
 <div class="entry t-high">
   <script>document.write(icons('db3'))</script>
   <span class="frame-data">Low | i20~21 | <span class="blk">-17</span></span>
@@ -960,7 +965,8 @@ function icons(...notations) {
   <strong>Strategy notes</strong> (step directions, SNK entry list, Heat notes, string handling, duckable highs, plus-on-block list, the "−15 pushback" note on b+4) from the <a href="https://tekkendocs.com/t8/shaheen/antistrat">TekkenDocs Shaheen anti-strat page</a>, community-written. Its frame numbers were checked against Wavu.<br>
   <strong>Known disagreement:</strong> the anti-strat page describes a Heat Smash as "i16 mid → +6 SNK, or i20 low from SNK". Wavu and TekkenDocs both list <span class="mono">H.2+3</span> as the Heat Smash (a low, i20~21, −14) and the i16 mid as the Heat move <span class="mono">H.f+1+2</span> at +4c. This guide follows Wavu.<br>
   <strong>Movement section:</strong> Tier 2, Wavu's per-move whiff and tracking notes (4,3, f+2,4,4, FC.df+4,1, df+1, f+3, SNK.df+1). Tier 3, the TekkenDocs anti-strat Quick overview. Tier 4, the <a href="https://tekkendocs.com/t8/sidestep-chart.webp">TekkenDocs sidestep chart</a> (community chart by @Mezerdie): SSR. All three agree. Nothing in this guide is lab-tested.<br>
-  <strong>Battle log:</strong> ranked games vs Shaheen from your repo's <span class="mono">data/battles.jsonl</span> (1 January to 16 November 2026). Baseline game-one rate is every other Victor ranked set in the same log, split the same way.<br>
+  <strong>Battle log:</strong> ranked games vs Shaheen from your repo's <span class="mono">data/battles.jsonl</span> (1 January to 16 November 2026). Baseline game-one rate is every other Victor ranked set in the same log, split the same way. Ranked record check, 3 December 2026 (<span class="mono">data/battles.jsonl</span>, ranked only, games through 28 Nov): 8-13 as Victor (no new games since the practice priorities were written), 8-16 across all characters; last 90 days 4-10 (Victor 4-8, King 0-2).<br>
+  <strong>Revision, 3 December 2026 (refresh):</strong> re-fetched all four sources with <span class="mono">scripts/fetch_sources.py</span>, this time straight from Wavu (96 movelist entries; counterplay 4 buckets) rather than the TekkenDocs repo copy. Every existing row's startup, block, hit level and notes match the Wavu movelist. Added <span class="mono">d+3+4</span> (i12 low, −15) to Low Block Punishment, which the guide had missed. Fixed the two throw rows in the Movement homing list to "Break 1 or 2" (i12~14), matching Wavu and this guide's Throws section. TekkenDocs now 90 rows, all matched with Wavu, no block-frame disagreements. Ranked record check added above.<br>
   <strong>Lab drill — training wheels:</strong> have the dummy throw the standalone poke, then step. Stage 1 (direction only, timing untested): dummy alternates <span class="mono">df+2</span> and <span class="mono">f+3</span> on fixed timing; SSR the df+2, SSL the f+3, 20-rep sets, graduate at 18/20 on 3 straight sets. Stage 2: random playback of the two, 16/20 on 3 straight sets. Stage 3: add <span class="mono">df+1</span> (block it, don't step), <span class="mono">f+4</span> (homing high, duck it) and <span class="mono">4,3</span> (SSR right after blocking the 4), 25-rep sets, 75% correct decisions on 2 straight sets. Stage 4: log what holds in real matches as Lab (Mike). Why Stage 3 matters for him: his most-used mid tracks the SSR habit and his homing high punishes any step, so the read has to come back in. Weaknesses: a standalone poke has no follow-up on a clock, and knowing it's coming removes the read. Cap a session around 100–150 reps; stop if accuracy drops 15 points from where you started; go back a stage if you're under 60% for two sets. Rep counts are a rule of thumb, not research.<br>
   <strong>To test — Theory (Ledger):</strong><br>
   1. Which way to step: record df+2, 1,2, b+1, uf+4 and uf+3 and check each loses to SSR; then df+1 and f+3 against SSL.<br>
