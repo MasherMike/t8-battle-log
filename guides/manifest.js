@@ -231,8 +231,8 @@ window.GUIDES = [
     character: 'Reina',
     file: 'guides/Anti-Reina.html',
     artifact: 'https://claude.ai/artifact/6rsmupTaUPqyeVoK5BUpF9',
-    tags: ['Lean SSR, df1 SSL', 'Jab or Duck Empty SEN', 'Heat Smash +8'],
-    step: 'SSR',
+    tags: ['Sidewalk Left vs Her Pokes', 'Jab or Duck Empty SEN', 'Heat Smash +8'],
+    step: 'SWL',
     record: { w: 11, l: 6 },
     added: '2026-11-17'
   },
